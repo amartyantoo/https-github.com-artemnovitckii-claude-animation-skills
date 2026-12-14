@@ -29,7 +29,10 @@ def chunks(words, maxw=3, maxc=18):
 def main():
     if len(sys.argv) < 2:
         sys.exit(__doc__)
-    words = json.load(open(sys.argv[1]))
+    with open(sys.argv[1], encoding='utf-8') as f:
+        words = json.load(f)
+    if not words:
+        sys.exit(f'no words in {sys.argv[1]}')
     print('export const CAPTIONS = [')
     groups = chunks(words)
     for i, g in enumerate(groups):

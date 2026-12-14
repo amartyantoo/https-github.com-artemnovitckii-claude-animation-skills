@@ -8,13 +8,18 @@
 #   make.sh ~/reels/pirate ~/take.mp3      # your own recording
 #   AUDIO_ONLY=1 make.sh ~/reels/pirate    # remix the sound only (reuses the last picture)
 set -euo pipefail
-ENGINE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
-KIT="$(cd "$ENGINE/../../../kit" && pwd)"
-DIR="$(cd "${1:?usage: make.sh <reel-folder> [kokoro|elevenlabs|file]}" && pwd)"
+ENGINE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd -P)"
+KIT="$(cd "$ENGINE/../../../kit" && pwd -P)"
+DIR="$(cd "${1:?usage: make.sh <reel-folder> [kokoro|elevenlabs|file]}" && pwd -P)"
 VOICE="${2:-keep}"
+case "$VOICE" in
+  keep|kokoro|elevenlabs|/*|[A-Za-z]:/*|[A-Za-z]:\\*) ;;
+  *) [ -e "$VOICE" ] && VOICE="$PWD/$VOICE" ;;
+esac
 WORKERS="${WORKERS:-4}"
 PY="$KIT/.venv/bin/python"
-[ -x "$PY" ] || { echo "the voice tools aren't set up: run  bash $KIT/setup.sh --voice"; exit 1; }
+[ -x "$PY" ] || PY="$KIT/.venv/Scripts/python.exe"
+[ -x "$PY" ] || { echo "the voice tools aren't set up: run  bash \"$KIT/setup.sh\" --voice"; exit 1; }
 export NODE_PATH="$KIT/node_modules"
 NAME="$(basename "$DIR")"
 cd "$DIR"; mkdir -p audio
@@ -39,15 +44,22 @@ echo "== music + sfx mix"
 if [ "${AUDIO_ONLY:-0}" != "1" ] || [ ! -f silent.mp4 ]; then
   echo "== rendering shots with $WORKERS workers"
   rm -rf seg; mkdir -p seg
-  N=$(grep -c "SHOTS.push" web/shots.js)
+  N=$(grep -c '^[[:space:]]*SHOTS\.push' web/shots.js)
   pids=()
   for ((w = 0; w < WORKERS; w++)); do
     ids=""; for ((i = w; i < N; i += WORKERS)); do ids="${ids:+$ids,}$i"; done
     [ -n "$ids" ] && { node "$ENGINE/tools/render.js" segments "$ids" > "seg/log$w.txt" 2>&1 & pids+=($!); }
   done
-  for p in "${pids[@]}"; do wait "$p"; done
-  [ "$(ls seg/shot_??.mp4 | wc -l)" -eq "$N" ] || { echo "a shot failed to render, see $DIR/seg/log*.txt"; exit 1; }
-  for f in seg/shot_??.mp4; do echo "file '$PWD/$f'"; done > seg/list.txt
+  failed=0
+  for p in "${pids[@]}"; do wait "$p" || failed=1; done
+  shopt -s nullglob
+  shots=(seg/shot_??.mp4)
+  shopt -u nullglob
+  if [ "$failed" -ne 0 ] || [ "${#shots[@]}" -ne "$N" ]; then
+    echo "a shot failed to render, see $DIR/seg/log*.txt"
+    exit 1
+  fi
+  for f in "${shots[@]}"; do echo "file '$(basename "$f")'"; done > seg/list.txt
   ffmpeg -v error -y -f concat -safe 0 -i seg/list.txt -c copy silent.mp4
 fi
 
