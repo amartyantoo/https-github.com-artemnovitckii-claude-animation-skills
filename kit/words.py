@@ -94,11 +94,12 @@ def main():
     path = sys.argv[1]
     script = None
     if len(sys.argv) > 2:
-        raw = open(sys.argv[2]).read()
+        with open(sys.argv[2], encoding='utf-8') as f:
+            raw = f.read()
         script = ' '.join(json.loads(raw)) if sys.argv[2].endswith('.json') else raw
     ws = timings(path, script)
     out = os.path.splitext(path)[0] + '.words.json'
-    with open(out, 'w') as f:
+    with open(out, 'w', encoding='utf-8') as f:
         json.dump(ws, f, indent=0)
     line = []
     for w in ws:

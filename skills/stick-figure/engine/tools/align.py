@@ -19,8 +19,11 @@ for tok, ts in zip(r.tokens, r.timestamps):
     if tok.startswith(' ') or tok.startswith('▁') or not asr: asr.append([tok.strip(' ▁'), ts])
     else: asr[-1][0] += tok
 norm = lambda w: re.sub(r"[^a-z0-9]", "", w.lower())
-lines = json.load(open('script.json'))
-REPL = json.load(open('captions.json')) if os.path.exists('captions.json') else {}
+with open('script.json', encoding='utf-8') as f: lines = json.load(f)
+if os.path.exists('captions.json'):
+    with open('captions.json', encoding='utf-8') as f: REPL = json.load(f)
+else:
+    REPL = {}
 script = []
 for li, L in enumerate(lines):
     for k, v in REPL.items(): L = L.replace(k, v)
@@ -46,18 +49,19 @@ words = []
 for i, (w, li) in enumerate(script):
     e = start[i + 1] if i + 1 < len(script) else dur
     words.append({'w': w, 's': round(start[i], 3), 'e': round(min(e, start[i] + 1.2), 3), 'line': li})
-json.dump(words, open('audio/words_new.json', 'w'), indent=0)
+with open('audio/words_new.json', 'w', encoding='utf-8') as f: json.dump(words, f, indent=0)
 if not os.path.exists('audio/words_ref.json'): shutil.copy('audio/words_new.json', 'audio/words_ref.json')  # new reel: this voice becomes the timing reference
-old = json.load(open('audio/words_ref.json'))
+with open('audio/words_ref.json', encoding='utf-8') as f: old = json.load(f)
 assert len(old) == len(words), f'script changed since the animation was timed ({len(old)} vs {len(words)} words): re-time shots.js or delete audio/words_ref.json'
 anchors = [[o['s'], n['s']] for o, n in zip(old, words)]
 # keep strictly increasing
 clean = [anchors[0]]
 for p in anchors[1:]:
     if p[0] > clean[-1][0] + 1e-3 and p[1] > clean[-1][1] + 1e-3: clean.append(p)
-json.dump({'anchors': clean, 'old_end': old[-1]['e'], 'new_end': dur}, open('audio/warp.json', 'w'))
+warp = {'anchors': clean, 'old_end': old[-1]['e'], 'new_end': dur}
+with open('audio/warp.json', 'w', encoding='utf-8') as f: json.dump(warp, f)
 print('matched', sum(1 for b in sm.get_matching_blocks() for _ in range(b.size)), 'of', len(script), 'dur', round(dur, 2))
 print(' '.join(f"{w['w']}@{w['s']:.2f}" for w in words[:20]))
 
-open('web/words.js', 'w').write('const WORDS=' + json.dumps(words) + ';')
-open('web/warp.js', 'w').write('window.WARP=' + json.dumps(json.load(open('audio/warp.json'))) + ';')
+with open('web/words.js', 'w', encoding='utf-8') as f: f.write('const WORDS=' + json.dumps(words) + ';')
+with open('web/warp.js', 'w', encoding='utf-8') as f: f.write('window.WARP=' + json.dumps(warp) + ';')

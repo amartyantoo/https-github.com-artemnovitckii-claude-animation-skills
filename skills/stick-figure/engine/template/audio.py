@@ -2,7 +2,10 @@ import numpy as np, soundfile as sf, json
 from scipy import signal
 SR = 44100
 import json as _j, os as _os
-WARP = _j.load(open('audio/warp.json')) if _os.path.exists('audio/warp.json') else None
+WARP = None
+if _os.path.exists('audio/warp.json'):
+    with open('audio/warp.json', encoding='utf-8') as _f:
+        WARP = _j.load(_f)
 def toNew(x):
     if not WARP: return x
     A = WARP['anchors']

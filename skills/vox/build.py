@@ -15,7 +15,7 @@ import anim  # noqa: E402
 DEFAULTS = {
     'title': ['Why planes', 'avoid Tibet'], 'highlight': 'Tibet', 'label': 'avg 14,800 ft',
     'region': 'TIBET', 'from': 'EUROPE', 'to': 'EAST ASIA', 'accent': '#ffd800', 'line': '#e0261c',
-    'world': json.loads((HERE / 'world.json').read_text()),      # coastlines + relief for paperMap(); the template reads it as SPEC.world
+    'world': json.loads((HERE / 'world.json').read_text(encoding='utf-8')),      # coastlines + relief for paperMap(); the template reads it as SPEC.world
 }
 
 

@@ -9,9 +9,10 @@ import json, os, sys, urllib.request, urllib.error
 
 env_file = os.path.join(os.getcwd(), '.env')
 if os.path.exists(env_file):
-    for line in open(env_file):
-        if '=' in line and not line.strip().startswith('#'):
-            k, v = line.strip().split('=', 1); os.environ.setdefault(k.strip(), v.strip().strip('"').strip("'"))
+    with open(env_file, encoding='utf-8') as f:
+        for line in f:
+            if '=' in line and not line.strip().startswith('#'):
+                k, v = line.strip().split('=', 1); os.environ.setdefault(k.strip(), v.strip().strip('"').strip("'"))
 
 key = os.environ.get('ELEVENLABS_API_KEY')
 if not key:
@@ -20,7 +21,8 @@ voice = os.environ.get('ELEVEN_VOICE_ID', '5gaEGrWSk4v20HMfIhgC')
 model = os.environ.get('ELEVEN_MODEL', 'eleven_multilingual_v2')
 out = sys.argv[1] if len(sys.argv) > 1 else 'audio/vo_el.mp3'
 
-text = ' '.join(json.load(open('script.json')))
+with open('script.json', encoding='utf-8') as f:
+    text = ' '.join(json.load(f))
 body = json.dumps({
     'text': text,
     'model_id': model,
@@ -37,7 +39,8 @@ req = urllib.request.Request(
 try:
     with urllib.request.urlopen(req, timeout=180) as r:
         os.makedirs(os.path.dirname(out) or '.', exist_ok=True)
-        open(out, 'wb').write(r.read())
+        with open(out, 'wb') as f:
+            f.write(r.read())
 except urllib.error.HTTPError as e:
     sys.exit(f'ElevenLabs error {e.code}: {e.read().decode(errors="replace")[:500]}')
 print(f'wrote {out} ({len(text)} characters, model {model}, voice {voice})')
