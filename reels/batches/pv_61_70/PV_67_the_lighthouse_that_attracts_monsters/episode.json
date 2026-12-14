@@ -1,0 +1,34 @@
+{
+  "episode_id": "PV_67_the_lighthouse_that_attracts_monsters",
+  "brand": "perilvote",
+  "internal_title": "The Lighthouse That Attracts Monsters",
+  "source_number": 67,
+  "genre": "Creature horror · Duty versus family",
+  "narration": "Every time your lighthouse flashes, something crawls closer to your house.\nYou're responsible for guiding ships through a dangerous reef.\nTonight, dozens of creatures have emerged from the sea.\nThey follow the lighthouse beam whenever it sweeps across the cliffs.\nYour family is trapped inside the keeper's cottage.\nTurning off the light would draw the creatures away, but a passenger ship is approaching.\nYour radio was damaged during the storm.\nYou could redirect the lamp toward an abandoned quarry, drawing the creatures inland while leaving the ship without guidance.\nOr maintain the light until the ship passes.\nSomething reaches your front door.",
+  "decision": {
+    "question": "WHAT WOULD YOU DO?",
+    "choices": [
+      "Extinguish the lighthouse.",
+      "Redirect the beam inland.",
+      "Guide the ship to safety first."
+    ]
+  },
+  "characters": [
+    {
+      "id": "c0",
+      "description": "keeper — work jacket"
+    },
+    {
+      "id": "c1",
+      "description": "partner — civilian coat"
+    },
+    {
+      "id": "c2",
+      "description": "child — child pale coat"
+    }
+  ],
+  "story_beats": [],
+  "dialogue": [],
+  "visual_instructions": "Native Canvas, corrected rig, story-specific set and prop assets, no outcomes. Unapproved review.",
+  "approved": false
+}

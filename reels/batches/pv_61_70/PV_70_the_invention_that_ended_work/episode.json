@@ -1,0 +1,38 @@
+{
+  "episode_id": "PV_70_the_invention_that_ended_work",
+  "brand": "perilvote",
+  "internal_title": "The Invention That Ended Work",
+  "source_number": 70,
+  "genre": "Economic science fiction · Family versus humanity",
+  "narration": "Your son's invention could make your entire profession disappear.\nHe's developed a machine capable of building houses almost without human labor.\nYou've worked in construction for thirty years.\nThe machine could provide affordable homes for millions.\nIt could also destroy millions of existing jobs.\nA corporation offers your son enough money to secure your family's future.\nBut it plans to introduce the machines as quickly as possible.\nYour son could instead release the designs freely, allowing anyone to build them.\nOr license the technology gradually while funding worker retraining.\nCompetitors are already developing similar machines.\nHe asks for your advice.",
+  "decision": {
+    "question": "WHAT WOULD YOU DO?",
+    "choices": [
+      "Accept the corporate offer.",
+      "Release the designs freely.",
+      "License gradually. Fund retraining."
+    ]
+  },
+  "characters": [
+    {
+      "id": "c0",
+      "description": "construction parent — work jacket"
+    },
+    {
+      "id": "c1",
+      "description": "son — engineer"
+    },
+    {
+      "id": "c2",
+      "description": "corporate representative — uniform"
+    },
+    {
+      "id": "c3",
+      "description": "worker — work jacket"
+    }
+  ],
+  "story_beats": [],
+  "dialogue": [],
+  "visual_instructions": "Native Canvas, corrected rig, story-specific set and prop assets, no outcomes. Unapproved review.",
+  "approved": false
+}

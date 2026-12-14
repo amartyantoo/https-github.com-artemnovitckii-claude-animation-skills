@@ -1,0 +1,150 @@
+{
+  "episode_id": "PV_60_the_hotel_for_the_dead",
+  "brand": "perilvote",
+  "internal_title": "The Hotel for the Dead",
+  "source_number": 60,
+  "genre": "Supernatural horror · Emotional dilemma",
+  "narration": "Your dead daughter is waiting inside a hotel room.\nThe receptionist explains that the hotel exists between life and death.\nGuests can remain until someone they love visits them one final time.\nYou open her door.\nShe's exactly as you remember.\nBut she tells you something unexpected.\nShe's been waiting for seventeen years.\nTime inside the hotel moves differently.\nYou could say goodbye and allow her to move on.\nYou could stay with her permanently, leaving your living family behind.\nOr you could postpone the farewell and visit again, knowing she might experience decades of waiting.\nShe takes your hand.",
+  "decision": {
+    "question": "WHAT WOULD YOU DO?",
+    "choices": [
+      "Say goodbye forever.",
+      "Stay with her permanently.",
+      "Return to visit her again."
+    ]
+  },
+  "duration": 44,
+  "characters": [
+    {
+      "id": "character_1",
+      "description": "parent — charcoal coat"
+    },
+    {
+      "id": "character_2",
+      "description": "daughter — child, pale dress"
+    },
+    {
+      "id": "character_3",
+      "description": "receptionist — dark uniform"
+    },
+    {
+      "id": "character_4",
+      "description": "living family — photograph"
+    }
+  ],
+  "story_beats": [
+    {
+      "text": "Your dead daughter is waiting inside a hotel room.",
+      "description": "Parent holds a faded family photograph beside a hotel door; small familiar silhouette behind frosted glass.",
+      "environment": "hotel_corridor",
+      "camera_brief": "Close-up",
+      "sound": []
+    },
+    {
+      "text": "The receptionist explains that the hotel exists between life and death.",
+      "description": "Empty ornate lobby, receptionist gestures to an impossible clock with two uneven hands; luggage and keys establish hotel.",
+      "environment": "hotel_lobby",
+      "camera_brief": "Wide",
+      "sound": [
+        {
+          "at": 0.15,
+          "cue": "tick"
+        }
+      ]
+    },
+    {
+      "text": "Guests can remain until someone they love visits them one final time.",
+      "description": "Receptionist points to guest register with visit/farewell marks and slides room key across counter.",
+      "environment": "hotel_lobby",
+      "camera_brief": "Over shoulder",
+      "sound": [
+        {
+          "at": 0.15,
+          "cue": "metal"
+        }
+      ]
+    },
+    {
+      "text": "You open her door.",
+      "description": "Parent turns key and slowly opens door with proper hand attachment and hinge movement.",
+      "environment": "hotel_corridor",
+      "camera_brief": "Hand insert",
+      "sound": [
+        {
+          "at": 0.15,
+          "cue": "hinge"
+        }
+      ]
+    },
+    {
+      "text": "She's exactly as you remember.",
+      "description": "Daughter sits on bed in same clothes as photograph; she stands and turns toward parent.",
+      "environment": "hotel_room",
+      "camera_brief": "Reveal",
+      "sound": []
+    },
+    {
+      "text": "But she tells you something unexpected.",
+      "description": "Daughter looks up, then gestures to stacked calendars; parent kneels to her height.",
+      "environment": "hotel_room",
+      "camera_brief": "Two-shot",
+      "sound": []
+    },
+    {
+      "text": "She's been waiting for seventeen years.",
+      "description": "Seventeen year markers in the room's dated calendar sequence; parent slowly absorbs the count.",
+      "environment": "hotel_room",
+      "camera_brief": "Evidence insert",
+      "sound": [
+        {
+          "at": 0.15,
+          "cue": "tick"
+        }
+      ]
+    },
+    {
+      "text": "Time inside the hotel moves differently.",
+      "description": "Two clocks progress at distinct rates in a symbolic comparison, no invented conversion ratio.",
+      "environment": "hotel_room",
+      "camera_brief": "Clock close-up",
+      "sound": []
+    },
+    {
+      "text": "You could say goodbye and allow her to move on.",
+      "description": "Parent sees open doorway to soft neutral light; daughter holds hand, no farewell enacted.",
+      "environment": "hotel_room",
+      "camera_brief": "Medium",
+      "sound": []
+    },
+    {
+      "text": "You could stay with her permanently, leaving your living family behind.",
+      "description": "Living family photograph inside parent's coat and two untouched room chairs; parent looks between them.",
+      "environment": "hotel_room",
+      "camera_brief": "Insert",
+      "sound": []
+    },
+    {
+      "text": "Or you could postpone the farewell and visit again, knowing she might experience decades of waiting.",
+      "description": "Calendar and room key frame the risk of another long wait; no future shown.",
+      "environment": "hotel_room",
+      "camera_brief": "Over shoulder",
+      "sound": []
+    },
+    {
+      "text": "She takes your hand.",
+      "description": "Child's small hand closes around parent's hand with stable wrist alignment; hold before vote.",
+      "environment": "hotel_room",
+      "camera_brief": "Extreme close-up",
+      "sound": []
+    }
+  ],
+  "environment": "hotel_corridor",
+  "required_environments": [
+    "hotel_corridor",
+    "hotel_lobby",
+    "hotel_room"
+  ],
+  "visual_instructions": "Author original native Canvas sets, character rigs and assets for this exact story. Do not use relay-room fallback. Use corrected rig motion and socket contacts; obey hazard red palette, progressive reveals, 7-second equal voting card. Do not render until missing native sets are implemented.",
+  "preproduction_status": "blocked_missing_native_assets",
+  "approved": false
+}

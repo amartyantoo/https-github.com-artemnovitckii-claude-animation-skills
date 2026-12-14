@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "brand": "Perilvote",
+  "brand_slug": "perilvote",
+  "video_id": "PV_63_your_brother_s_wedding",
+  "story_id": "PV_63_your_brother_s_wedding",
+  "sequence": 63,
+  "source_number": 63,
+  "internal_title": "Your Brother's Wedding",
+  "language": "en",
+  "category": "interactive fiction",
+  "hook": "Your wedding could prevent a war.",
+  "summary": "Your wedding could prevent a war. But you're marrying the person your brother loves. Two kingdoms have agreed to peace through a royal marriage.",
+  "keywords": [
+    "Your Brother's Wedding",
+    "Medieval political thriller",
+    "Family versus peace",
+    "interactive dilemma"
+  ],
+  "part": 1,
+  "total_parts": 1,
+  "approved": false,
+  "ai_generated": true,
+  "commercial_content": false,
+  "id_status": "provisional_source_number_not_reconciled",
+  "status": "unapproved_review",
+  "hashtags": [
+    "#Perilvote",
+    "#InteractiveStory",
+    "#MoralDilemma",
+    "#Fantasy"
+  ],
+  "instagram": {
+    "caption": "Your wedding could prevent a war. Which cost could you accept? Vote A, B or C and explain why.",
+    "hashtags": [
+      "#Perilvote",
+      "#InteractiveStory",
+      "#MoralDilemma",
+      "#Fantasy"
+    ],
+    "pinned_comment": "A, B or C — which cost could you live with?",
+    "cover_text": "YOUR BROTHER'S WEDDING"
+  },
+  "tiktok": {
+    "caption": "Your wedding could prevent a war. A, B or C?",
+    "hashtags": [
+      "#Perilvote",
+      "#InteractiveStory",
+      "#MoralDilemma",
+      "#Fantasy"
+    ],
+    "pinned_comment": "Explain your choice.",
+    "cover_text": "YOUR BROTHER'S WEDDING"
+  },
+  "youtube": {
+    "title": "Your Brother's Wedding — What Would You Do?",
+    "description": "Your wedding could prevent a war. But you're marrying the person your brother loves. Two kingdoms have agreed to peace through a royal marriage.\n\nAn original fictional interactive dilemma. Vote A, B or C and explain your choice.\n#Perilvote #InteractiveStory #MoralDilemma #Fantasy",
+    "hashtags": [
+      "#Perilvote",
+      "#InteractiveStory",
+      "#MoralDilemma",
+      "#Fantasy"
+    ],
+    "search_tags": [
+      "Your Brother's Wedding",
+      "Perilvote",
+      "Medieval political thriller · Family versus peace"
+    ],
+    "pinned_comment": "Which option would you choose?",
+    "category": "Entertainment"
+  },
+  "instagram_caption": "Your wedding could prevent a war. Which cost could you accept? Vote A, B or C and explain why.",
+  "tiktok_caption": "Your wedding could prevent a war. A, B or C?",
+  "youtube_title": "Your Brother's Wedding — What Would You Do?",
+  "youtube_description": "Your wedding could prevent a war. But you're marrying the person your brother loves. Two kingdoms have agreed to peace through a royal marriage.\n\nAn original fictional interactive dilemma. Vote A, B or C and explain your choice.\n#Perilvote #InteractiveStory #MoralDilemma #Fantasy"
+}

@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "brand": "Perilvote",
+  "brand_slug": "perilvote",
+  "video_id": "PV_64_the_prison_without_walls",
+  "story_id": "PV_64_the_prison_without_walls",
+  "sequence": 64,
+  "source_number": 64,
+  "internal_title": "The Prison Without Walls",
+  "language": "en",
+  "category": "interactive fiction",
+  "hook": "Your brother served twelve years in prison during his lunch break.",
+  "summary": "Your brother served twelve years in prison during his lunch break. An experimental technology simulates imprisonment inside the human mind. His body never entered a cell.",
+  "keywords": [
+    "The Prison Without Walls",
+    "Science fiction",
+    "Justice versus rehabilitation",
+    "interactive dilemma"
+  ],
+  "part": 1,
+  "total_parts": 1,
+  "approved": false,
+  "ai_generated": true,
+  "commercial_content": false,
+  "id_status": "provisional_source_number_not_reconciled",
+  "status": "unapproved_review",
+  "hashtags": [
+    "#Perilvote",
+    "#InteractiveStory",
+    "#MoralDilemma",
+    "#ScienceFiction"
+  ],
+  "instagram": {
+    "caption": "Your brother served twelve years in prison during his lunch break. Which cost could you accept? Vote A, B or C and explain why.",
+    "hashtags": [
+      "#Perilvote",
+      "#InteractiveStory",
+      "#MoralDilemma",
+      "#ScienceFiction"
+    ],
+    "pinned_comment": "A, B or C — which cost could you live with?",
+    "cover_text": "THE PRISON WITHOUT WALLS"
+  },
+  "tiktok": {
+    "caption": "Your brother served twelve years in prison during his lunch break. A, B or C?",
+    "hashtags": [
+      "#Perilvote",
+      "#InteractiveStory",
+      "#MoralDilemma",
+      "#ScienceFiction"
+    ],
+    "pinned_comment": "Explain your choice.",
+    "cover_text": "THE PRISON WITHOUT WALLS"
+  },
+  "youtube": {
+    "title": "The Prison Without Walls — What Would You Do?",
+    "description": "Your brother served twelve years in prison during his lunch break. An experimental technology simulates imprisonment inside the human mind. His body never entered a cell.\n\nAn original fictional interactive dilemma. Vote A, B or C and explain your choice.\n#Perilvote #InteractiveStory #MoralDilemma #ScienceFiction",
+    "hashtags": [
+      "#Perilvote",
+      "#InteractiveStory",
+      "#MoralDilemma",
+      "#ScienceFiction"
+    ],
+    "search_tags": [
+      "The Prison Without Walls",
+      "Perilvote",
+      "Science fiction · Justice versus rehabilitation"
+    ],
+    "pinned_comment": "Which option would you choose?",
+    "category": "Entertainment"
+  },
+  "instagram_caption": "Your brother served twelve years in prison during his lunch break. Which cost could you accept? Vote A, B or C and explain why.",
+  "tiktok_caption": "Your brother served twelve years in prison during his lunch break. A, B or C?",
+  "youtube_title": "The Prison Without Walls — What Would You Do?",
+  "youtube_description": "Your brother served twelve years in prison during his lunch break. An experimental technology simulates imprisonment inside the human mind. His body never entered a cell.\n\nAn original fictional interactive dilemma. Vote A, B or C and explain your choice.\n#Perilvote #InteractiveStory #MoralDilemma #ScienceFiction"
+}

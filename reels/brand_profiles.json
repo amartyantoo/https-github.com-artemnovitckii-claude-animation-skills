@@ -1,0 +1,123 @@
+{
+  "schema_version": 1,
+  "status": "candidate_art_directions_pending_user_approval",
+  "export": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "codec": "h264",
+    "pixel_format": "yuv420p",
+    "audio_codec": "aac",
+    "audio_sample_rate": 48000,
+    "target_lufs": -14,
+    "true_peak_dbtp": -1
+  },
+  "captions": {
+    "words_per_chunk": [
+      1,
+      3
+    ],
+    "word_alignment": "actual_voice_required",
+    "active_word": "brand_accent",
+    "pop_ms_max": 145,
+    "clean_master_required": true
+  },
+  "audio": {
+    "separate_music_and_effects": true,
+    "substitute_tracks_must_be_disclosed": true,
+    "voice": "am_onyx",
+    "voice_speed": 1.05,
+    "paid_api_required": false
+  },
+  "publishing": {
+    "auto_publish": false,
+    "metadata_approved_default": true,
+    "require_qa_before_handoff": true,
+    "matching_mp4_json_basenames": true
+  },
+  "brands": {
+    "whyomaly": {
+      "label": "Whyomaly",
+      "palette": {
+        "navy": "#10243E",
+        "lime": "#C9F65A",
+        "ivory": "#F5F4E3"
+      },
+      "caption_accent": "#C9F65A",
+      "duration_seconds": [
+        25,
+        40
+      ],
+      "shots": [
+        12,
+        18
+      ],
+      "parts": 1,
+      "score": "PG01 Clear Current",
+      "candidate_primary": "zach-d-films",
+      "candidate_secondary": [
+        "kurzgesagt",
+        "breakdown",
+        "graph",
+        "stick-figure"
+      ],
+      "direction": "Dimensional science demonstration with navy studio and lime mechanism overlays; original props and figures."
+    },
+    "clue_after_dark": {
+      "label": "Clue After Dark",
+      "palette": {
+        "teal": "#273A43",
+        "amber": "#D8AA65",
+        "ivory": "#F5F4E3"
+      },
+      "caption_accent": "#D8AA65",
+      "duration_seconds": [
+        30,
+        40
+      ],
+      "target_duration_seconds": 35,
+      "parts": 1,
+      "score": "CAD01 Hidden Trace",
+      "candidate_primary": "low-poly",
+      "candidate_secondary": [
+        "stick-figure"
+      ],
+      "direction": "Atmospheric retro 3D mystery, or cinematic illustrated stick figures; hard cuts, clue inserts, complete reveal, no Part 2 CTA.",
+      "no_part_two_cta": true
+    },
+    "perilvote": {
+      "label": "Perilvote",
+      "palette": {
+        "hazard_red": "#FF3B30",
+        "obsidian": "#101114",
+        "off_white": "#F5F5EF",
+        "steel_grey": "#777D87"
+      },
+      "caption_accent": "#FF3B30",
+      "duration_seconds": [
+        30,
+        45
+      ],
+      "target_duration_seconds": 40,
+      "target_shots": 12,
+      "parts": 1,
+      "score": "Slow Uncertainty (D minor)",
+      "candidate_primary": "stick-figure",
+      "candidate_secondary": [
+        "low-poly",
+        "zach-d-films"
+      ],
+      "direction": "Graphic cinematic stick figures in red and obsidian, with balanced decision composition.",
+      "choices": 3,
+      "decision_hold_seconds": 7,
+      "decision_hold_range": [
+        6,
+        8
+      ],
+      "simultaneous_choices": true,
+      "no_outcome": true,
+      "no_rain_audio": true,
+      "no_noise_sweeps": true
+    }
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "brand": "Perilvote",
+  "brand_slug": "perilvote",
+  "video_id": "PV_106_the_captain_who_broke_the_rules",
+  "story_id": "PV_106_the_captain_who_broke_the_rules",
+  "sequence": 106,
+  "source_number": 106,
+  "internal_title": "The Captain Who Broke the Rules",
+  "language": "en",
+  "category": "interactive fiction",
+  "hook": "Your best captain saved forty passengers by disobeying your orders.",
+  "summary": "Your best captain saved forty passengers by disobeying your orders. But his rescue ship is now destroyed. You had ordered him to wait for safer conditions.",
+  "keywords": [
+    "The Captain Who Broke the Rules",
+    "Maritime rescue ethics",
+    "interactive dilemma"
+  ],
+  "part": 1,
+  "total_parts": 1,
+  "approved": false,
+  "ai_generated": true,
+  "commercial_content": false,
+  "id_status": "provisional_source_number_not_reconciled",
+  "status": "unapproved_preflight",
+  "decision": {
+    "question": "WHAT WOULD YOU DO?",
+    "choices": [
+      "Publicly reward his decision.",
+      "Suspend him for disobedience.",
+      "Retain him under stricter oversight."
+    ]
+  },
+  "show_outcome": false,
+  "hashtags": [
+    "#Perilvote",
+    "#InteractiveStory",
+    "#MoralDilemma",
+    "#EthicalChoice"
+  ],
+  "instagram": {
+    "caption": "Your best captain saved forty passengers by disobeying your orders. Which responsibility comes first? Vote A, B or C and explain why.",
+    "hashtags": [
+      "#Perilvote",
+      "#InteractiveStory",
+      "#MoralDilemma",
+      "#EthicalChoice"
+    ],
+    "pinned_comment": "A, B or C — which cost could you live with?",
+    "cover_text": "THE CAPTAIN WHO BROKE THE RULES"
+  },
+  "tiktok": {
+    "caption": "Your best captain saved forty passengers by disobeying your orders. Your decision: A, B or C?",
+    "hashtags": [
+      "#Perilvote",
+      "#InteractiveStory",
+      "#MoralDilemma",
+      "#EthicalChoice"
+    ],
+    "pinned_comment": "Explain your choice.",
+    "cover_text": "THE CAPTAIN WHO BROKE THE RULES"
+  },
+  "youtube": {
+    "title": "The Captain Who Broke the Rules — What Would You Do?",
+    "description": "Your best captain saved forty passengers by disobeying your orders. But his rescue ship is now destroyed. You had ordered him to wait for safer conditions.\n\nAn original fictional interactive dilemma. Choose A, B or C and explain your decision.\n#Perilvote #InteractiveStory #MoralDilemma #EthicalChoice",
+    "hashtags": [
+      "#Perilvote",
+      "#InteractiveStory",
+      "#MoralDilemma",
+      "#EthicalChoice"
+    ],
+    "search_tags": [
+      "The Captain Who Broke the Rules",
+      "Perilvote",
+      "Maritime rescue ethics"
+    ],
+    "pinned_comment": "Which option would you choose?",
+    "category": "Entertainment"
+  },
+  "instagram_caption": "Your best captain saved forty passengers by disobeying your orders. Which responsibility comes first? Vote A, B or C and explain why.",
+  "tiktok_caption": "Your best captain saved forty passengers by disobeying your orders. Your decision: A, B or C?",
+  "youtube_title": "The Captain Who Broke the Rules — What Would You Do?",
+  "youtube_description": "Your best captain saved forty passengers by disobeying your orders. But his rescue ship is now destroyed. You had ordered him to wait for safer conditions.\n\nAn original fictional interactive dilemma. Choose A, B or C and explain your decision.\n#Perilvote #InteractiveStory #MoralDilemma #EthicalChoice"
+}

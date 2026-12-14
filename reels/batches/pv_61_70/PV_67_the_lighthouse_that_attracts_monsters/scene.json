@@ -1,0 +1,664 @@
+{
+  "episode_id": "PV_67_the_lighthouse_that_attracts_monsters",
+  "brand": "perilvote",
+  "title": "The Lighthouse That Attracts Monsters",
+  "duration": 48,
+  "characters": [
+    {
+      "id": "c0",
+      "description": "keeper — work jacket"
+    },
+    {
+      "id": "c1",
+      "description": "partner — civilian coat"
+    },
+    {
+      "id": "c2",
+      "description": "child — child pale coat"
+    }
+  ],
+  "shots": [
+    {
+      "start": 0,
+      "end": 4.433333333333334,
+      "environment": "lighthouse_cliff",
+      "transition": "cut",
+      "camera": {
+        "preset": "wide"
+      },
+      "assets": [
+        {
+          "id": "lighthouse"
+        }
+      ],
+      "actors": [
+        {
+          "id": "c0",
+          "action": "look"
+        }
+      ],
+      "caption": {
+        "text": "Every time your lighthouse flashes, something crawls closer to your house."
+      },
+      "sound": [
+        {
+          "at": 0.12,
+          "cue": "motor"
+        }
+      ],
+      "effects": [],
+      "visual": {
+        "asset": "lighthouse",
+        "label": "",
+        "layout": "wide",
+        "intensity": 0.38,
+        "side": -1
+      },
+      "source_direction": "Show lighthouse in lighthouse cliff to communicate: Every time your lighthouse flashes, something crawls closer to your house."
+    },
+    {
+      "start": 4.433333333333334,
+      "end": 8.033333333333333,
+      "environment": "lighthouse_cliff",
+      "transition": "cut",
+      "camera": {
+        "preset": "wide"
+      },
+      "assets": [
+        {
+          "id": "reef_ship"
+        }
+      ],
+      "actors": [
+        {
+          "id": "c0",
+          "action": "look"
+        }
+      ],
+      "caption": {
+        "text": "You're responsible for guiding ships through a dangerous reef."
+      },
+      "sound": [],
+      "effects": [],
+      "visual": {
+        "asset": "reef_ship",
+        "label": "",
+        "layout": "wide",
+        "intensity": 0.38,
+        "side": 1
+      },
+      "source_direction": "Show reef ship in lighthouse cliff to communicate: You're responsible for guiding ships through a dangerous reef."
+    },
+    {
+      "start": 8.033333333333333,
+      "end": 11.666666666666666,
+      "environment": "sea_cliff",
+      "transition": "cut",
+      "camera": {
+        "preset": "wide"
+      },
+      "assets": [
+        {
+          "id": "sea_creatures"
+        }
+      ],
+      "actors": [],
+      "caption": {
+        "text": "Tonight, dozens of creatures have emerged from the sea."
+      },
+      "sound": [],
+      "effects": [],
+      "visual": {
+        "asset": "sea_creatures",
+        "label": "",
+        "layout": "wide",
+        "intensity": 0.38,
+        "side": -1
+      },
+      "source_direction": "Show sea creatures in sea cliff to communicate: Tonight, dozens of creatures have emerged from the sea."
+    },
+    {
+      "start": 11.666666666666666,
+      "end": 16.066666666666666,
+      "environment": "lighthouse_cliff",
+      "transition": "cut",
+      "camera": {
+        "preset": "wide"
+      },
+      "assets": [
+        {
+          "id": "lighthouse"
+        }
+      ],
+      "actors": [
+        {
+          "id": "c0",
+          "action": "look"
+        }
+      ],
+      "caption": {
+        "text": "They follow the lighthouse beam whenever it sweeps across the cliffs."
+      },
+      "sound": [
+        {
+          "at": 0.12,
+          "cue": "motor"
+        }
+      ],
+      "effects": [],
+      "visual": {
+        "asset": "lighthouse",
+        "label": "",
+        "layout": "wide",
+        "intensity": 0.38,
+        "side": 1
+      },
+      "source_direction": "Show lighthouse in lighthouse cliff to communicate: They follow the lighthouse beam whenever it sweeps across the cliffs."
+    },
+    {
+      "start": 16.066666666666666,
+      "end": 19.3,
+      "environment": "keeper_cottage",
+      "transition": "cut",
+      "camera": {
+        "preset": "medium"
+      },
+      "assets": [
+        {
+          "id": "door_leaf"
+        }
+      ],
+      "actors": [
+        {
+          "id": "c1",
+          "action": "look"
+        },
+        {
+          "id": "c2",
+          "action": "look"
+        }
+      ],
+      "caption": {
+        "text": "Your family is trapped inside the keeper's cottage."
+      },
+      "sound": [],
+      "effects": [],
+      "visual": {
+        "asset": "door_leaf",
+        "label": "",
+        "layout": "medium",
+        "intensity": 0.38,
+        "side": -1
+      },
+      "source_direction": "Show door leaf in keeper cottage to communicate: Your family is trapped inside the keeper's cottage."
+    },
+    {
+      "start": 19.3,
+      "end": 25.333333333333332,
+      "environment": "sea_cliff",
+      "transition": "cut",
+      "camera": {
+        "preset": "wide"
+      },
+      "assets": [
+        {
+          "id": "reef_ship"
+        }
+      ],
+      "actors": [
+        {
+          "id": "c0",
+          "action": "look"
+        }
+      ],
+      "caption": {
+        "text": "Turning off the light would draw the creatures away, but a passenger ship is approaching."
+      },
+      "sound": [],
+      "effects": [],
+      "visual": {
+        "asset": "reef_ship",
+        "label": "",
+        "layout": "wide",
+        "intensity": 0.38,
+        "side": 1
+      },
+      "source_direction": "Show reef ship in sea cliff to communicate: Turning off the light would draw the creatures away, but a passenger ship is approaching."
+    },
+    {
+      "start": 25.333333333333332,
+      "end": 28.133333333333333,
+      "environment": "lamp_room",
+      "transition": "cut",
+      "camera": {
+        "preset": "macro"
+      },
+      "assets": [
+        {
+          "id": "broken_radio"
+        }
+      ],
+      "actors": [
+        {
+          "id": "c0",
+          "action": "point"
+        }
+      ],
+      "caption": {
+        "text": "Your radio was damaged during the storm."
+      },
+      "sound": [
+        {
+          "at": 0.12,
+          "cue": "relay"
+        }
+      ],
+      "effects": [],
+      "visual": {
+        "asset": "broken_radio",
+        "label": "NO SIGNAL",
+        "layout": "macro",
+        "intensity": 0.38,
+        "side": -1
+      },
+      "source_direction": "Show broken radio in lamp room to communicate: Your radio was damaged during the storm."
+    },
+    {
+      "start": 28.133333333333333,
+      "end": 35.766666666666666,
+      "environment": "lamp_room",
+      "transition": "cut",
+      "camera": {
+        "preset": "over"
+      },
+      "assets": [
+        {
+          "id": "lamp_control"
+        }
+      ],
+      "actors": [
+        {
+          "id": "c0",
+          "action": "point"
+        }
+      ],
+      "caption": {
+        "text": "You could redirect the lamp toward an abandoned quarry, drawing the creatures inland while leaving the ship without guidance."
+      },
+      "sound": [
+        {
+          "at": 0.12,
+          "cue": "tick"
+        }
+      ],
+      "effects": [],
+      "visual": {
+        "asset": "lamp_control",
+        "label": "QUARRY DIRECTION",
+        "layout": "over",
+        "intensity": 0.38,
+        "side": 1
+      },
+      "source_direction": "Show lamp control in lamp room to communicate: You could redirect the lamp toward an abandoned quarry, drawing the creatures inland while leaving the ship without guidance."
+    },
+    {
+      "start": 35.766666666666666,
+      "end": 39,
+      "environment": "lighthouse_cliff",
+      "transition": "cut",
+      "camera": {
+        "preset": "wide"
+      },
+      "assets": [
+        {
+          "id": "reef_ship"
+        }
+      ],
+      "actors": [
+        {
+          "id": "c0",
+          "action": "look"
+        }
+      ],
+      "caption": {
+        "text": "Or maintain the light until the ship passes."
+      },
+      "sound": [],
+      "effects": [],
+      "visual": {
+        "asset": "reef_ship",
+        "label": "",
+        "layout": "wide",
+        "intensity": 0.38,
+        "side": -1
+      },
+      "source_direction": "Show reef ship in lighthouse cliff to communicate: Or maintain the light until the ship passes."
+    },
+    {
+      "start": 39,
+      "end": 41,
+      "environment": "keeper_cottage",
+      "transition": "cut",
+      "camera": {
+        "preset": "evidence"
+      },
+      "assets": [
+        {
+          "id": "claw_door"
+        }
+      ],
+      "actors": [
+        {
+          "id": "c1",
+          "action": "look"
+        },
+        {
+          "id": "c2",
+          "action": "look"
+        }
+      ],
+      "caption": {
+        "text": "Something reaches your front door."
+      },
+      "sound": [
+        {
+          "at": 0.12,
+          "cue": "metal"
+        }
+      ],
+      "effects": [],
+      "visual": {
+        "asset": "claw_door",
+        "label": "",
+        "layout": "evidence",
+        "intensity": 0.38,
+        "side": 1
+      },
+      "source_direction": "Show claw door in keeper cottage to communicate: Something reaches your front door."
+    },
+    {
+      "start": 41,
+      "end": 48,
+      "environment": "keeper_cottage",
+      "transition": "cut",
+      "camera": {
+        "preset": "decision"
+      },
+      "assets": [
+        {
+          "id": "claw_door"
+        }
+      ],
+      "actors": [
+        {
+          "id": "c1",
+          "action": "look"
+        },
+        {
+          "id": "c2",
+          "action": "look"
+        }
+      ],
+      "caption": {
+        "text": ""
+      },
+      "sound": [],
+      "effects": [],
+      "visual": {
+        "asset": "claw_door",
+        "label": "",
+        "layout": "wide",
+        "intensity": 0.38,
+        "side": 1
+      },
+      "source_direction": "Show claw door in keeper cottage to communicate: Something reaches your front door."
+    }
+  ],
+  "decision": {
+    "question": "WHAT WOULD YOU DO?",
+    "choices": [
+      "Extinguish the lighthouse.",
+      "Redirect the beam inland.",
+      "Guide the ship to safety first."
+    ]
+  },
+  "native_compiler": "perilvote_production_v1",
+  "registry": {
+    "worlds": {
+      "tv_archive": {
+        "family": "gallery",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "film_archive"
+      },
+      "renovation_house": {
+        "family": "home",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "renovation"
+      },
+      "studio_street": {
+        "family": "city",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "studio_street"
+      },
+      "child_bedroom": {
+        "family": "home",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "child_room"
+      },
+      "tv_control": {
+        "family": "office",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "broadcast_wall"
+      },
+      "enchanted_gate": {
+        "family": "landscape",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "enchanted_gate"
+      },
+      "monster_valley": {
+        "family": "landscape",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "monster_valley"
+      },
+      "healer_room": {
+        "family": "ward",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "healer_room"
+      },
+      "aqueduct": {
+        "family": "corridor",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "aqueduct"
+      },
+      "wedding_hall": {
+        "family": "palace",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "wedding_hall"
+      },
+      "palace_garden": {
+        "family": "landscape",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "palace_garden"
+      },
+      "treaty_chamber": {
+        "family": "palace",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "treaty_chamber"
+      },
+      "wedding_square": {
+        "family": "city",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "wedding_square"
+      },
+      "simulation_lab": {
+        "family": "lab",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "simulation_lab"
+      },
+      "virtual_cell": {
+        "family": "corridor",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "virtual_cell"
+      },
+      "home_entry": {
+        "family": "home",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "home_entry"
+      },
+      "policy_office": {
+        "family": "office",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "policy_office"
+      },
+      "release_yard": {
+        "family": "landscape",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "release_yard"
+      },
+      "farm_field": {
+        "family": "landscape",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "farm_field"
+      },
+      "wildfire_ridge": {
+        "family": "landscape",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "wildfire_ridge"
+      },
+      "farm_fence": {
+        "family": "landscape",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "farm_fence"
+      },
+      "farm_kitchen": {
+        "family": "home",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "farm_kitchen"
+      },
+      "neighbor_fields": {
+        "family": "landscape",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "neighbor_fields"
+      },
+      "voice_studio": {
+        "family": "vault",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "voice_studio"
+      },
+      "ad_street": {
+        "family": "city",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "ad_street"
+      },
+      "school_corridor": {
+        "family": "corridor",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "school_corridor"
+      },
+      "legal_office": {
+        "family": "office",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "legal_office"
+      },
+      "lighthouse_cliff": {
+        "family": "landscape",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "lighthouse_cliff"
+      },
+      "sea_cliff": {
+        "family": "landscape",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "sea_cliff"
+      },
+      "keeper_cottage": {
+        "family": "home",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "keeper_cottage"
+      },
+      "lamp_room": {
+        "family": "vault",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "lamp_room"
+      },
+      "career_school": {
+        "family": "office",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "career_school"
+      },
+      "art_room": {
+        "family": "home",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "art_room"
+      },
+      "pain_lab": {
+        "family": "lab",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "pain_lab"
+      },
+      "boardroom": {
+        "family": "office",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "boardroom"
+      },
+      "construction_site": {
+        "family": "landscape",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "construction_site"
+      },
+      "housing_estate": {
+        "family": "city",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "housing_estate"
+      },
+      "design_workshop": {
+        "family": "warehouse",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "design_workshop"
+      },
+      "hospital_room": {
+        "family": "ward",
+        "light": "#5f6267",
+        "dark": "#2d333b",
+        "feature": "bedside"
+      }
+    }
+  }
+}

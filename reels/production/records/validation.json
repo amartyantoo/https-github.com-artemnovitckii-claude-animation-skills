@@ -1,0 +1,599 @@
+{
+  "schema_version": 1,
+  "render_commit": "63f0baaa198212c88437b530a461a6f67fb4a4d3",
+  "workflow_run": 48013529251,
+  "workflow_runs_by_episode": {
+    "PV_51_the_second_sunrise": 48013529251,
+    "PV_52_the_dragon_beneath_the_city": 48013529251,
+    "PV_53_the_broadcast": 48013529251,
+    "PV_54_the_crown_of_obedience": 48013529251,
+    "PV_55_the_passenger_who_cannot_land": 48013529251,
+    "PV_56_the_city_of_borrowed_luck": 48013529251,
+    "PV_57_the_match_you_must_lose": 48013529251,
+    "PV_58_the_last_seed": 48013529251,
+    "PV_59_the_soldier_who_remembers_tomorrow": 48013529251,
+    "PV_60_the_hotel_for_the_dead": 48013529251,
+    "AUTO-perilvote-a-voice-from-tomorrow": 48013529251
+  },
+  "approved": false,
+  "assets": {
+    "acoustic_archive": {
+      "technical": "tested_in_native_export",
+      "visual": "reviewed_in_unapproved_preview",
+      "episode_ids": [
+        "AUTO-perilvote-a-voice-from-tomorrow"
+      ]
+    },
+    "alien": {
+      "technical": "tested_in_native_export",
+      "visual": "reviewed_in_unapproved_preview",
+      "episode_ids": [
+        "PV_55_the_passenger_who_cannot_land"
+      ]
+    },
+    "antique_shop": {
+      "technical": "tested_in_native_export",
+      "visual": "reviewed_in_unapproved_preview",
+      "episode_ids": [
+        "PV_56_the_city_of_borrowed_luck"
+      ]
+    },
+    "apartment": {
+      "technical": "tested_in_native_export",
+      "visual": "reviewed_in_unapproved_preview",
+      "episode_ids": [
+        "PV_56_the_city_of_borrowed_luck"
+      ]
+    },
+    "archive_chamber": {
+      "technical": "tested_in_native_export",
+      "visual": "reviewed_in_unapproved_preview",
+      "episode_ids": [
+        "PV_52_the_dragon_beneath_the_city"
+      ]
+    },
+    "arena_concourse": {
+      "technical": "tested_in_native_export",
+      "visual": "reviewed_in_unapproved_preview",
+      "episode_ids": [
+        "PV_57_the_match_you_must_lose"
+      ]
+    },
+    "arena_tunnel": {
+      "technical": "tested_in_native_export",
+      "visual": "reviewed_in_unapproved_preview",
+      "episode_ids": [
+        "PV_57_the_match_you_must_lose"
+      ]
+    },
+    "bag": {
+      "technical": "tested_in_native_export",
+      "visual": "reviewed_in_unapproved_preview",
+      "episode_ids": [
+        "PV_59_the_soldier_who_remembers_tomorrow"
+      ]
+    },
+    "bars": {
+      "technical": "tested_in_native_export",
+      "visual": "reviewed_in_unapproved_preview",
+      "episode_ids": [
+        "PV_53_the_broadcast"
+      ]
+    },
+    "bed": {
+      "technical": "tested_in_native_export",
+      "visual": "reviewed_in_unapproved_preview",
+      "episode_ids": [
+        "PV_51_the_second_sunrise",
+        "PV_56_the_city_of_borrowed_luck",
+        "PV_60_the_hotel_for_the_dead"
+      ]
+    },
+    "belt": {
+      "technical": "tested_in_native_export",
+      "visual": "reviewed_in_unapproved_preview",
+      "episode_ids": [
+        "PV_57_the_match_you_must_lose"
+      ]
+    },
+    "blanket": {
+      "technical": "tested_in_native_export",
+      "visual": "reviewed_in_unapproved_preview",
+      "episode_ids": [
+        "PV_56_the_city_of_borrowed_luck"
+      ]
+    },
+    "bus": {
+      "technical": "tested_in_native_export",
+      "visual": "reviewed_in_unapproved_preview",
+      "episode_ids": [
+        "PV_59_the_soldier_who_remembers_tomorrow"
+      ]
+    },
+    "calendar": {
+      "technical": "tested_in_native_export",
+      "visual": "reviewed_in_unapproved_preview",
+      "episode_ids": [
+        "PV_53_the_broadcast",
+        "PV_59_the_soldier_who_remembers_tomorrow",
+        "PV_60_the_hotel_for_the_dead"
+      ]
+    },
+    "castle_rampart": {
+      "technical": "tested_in_native_export",
+      "visual": "reviewed_in_unapproved_preview",
+      "episode_ids": [
+        "PV_54_the_crown_of_obedience"
+      ]
+    },
+    "city_essential_services": {
+      "technical": "tested_in_native_export",
+      "visual": "reviewed_in_unapproved_preview",
+      "episode_ids": [
+        "PV_52_the_dragon_beneath_the_city"
+      ]
+    },
+    "clock": {
+      "technical": "tested_in_native_export",
+      "visual": "reviewed_in_unapproved_preview",
+      "episode_ids": [
+        "PV_51_the_second_sunrise",
+        "PV_59_the_soldier_who_remembers_tomorrow",
+        "PV_60_the_hotel_for_the_dead"
+      ]
+    },
+    "coin": {
+      "technical": "tested_in_native_export",
+      "visual": "reviewed_in_unapproved_preview",
+      "episode_ids": [
+        "PV_56_the_city_of_borrowed_luck"
+      ]
+    },
+    "command_post": {
+      "technical": "tested_in_native_export",
+      "visual": "reviewed_in_unapproved_preview",
+      "episode_ids": [
+        "PV_59_the_soldier_who_remembers_tomorrow"
+      ]
+    },
+    "compare": {
+      "technical": "tested_in_native_export",
+      "visual": "reviewed_in_unapproved_preview",
+      "episode_ids": [
+        "PV_53_the_broadcast",
+        "PV_59_the_soldier_who_remembers_tomorrow"
+      ]
+    },
+    "contained_greenhouse": {
+      "technical": "tested_in_native_export",
+      "visual": "reviewed_in_unapproved_preview",
+      "episode_ids": [
+        "PV_58_the_last_seed"
+      ]
+    },
+    "council_chamber": {
+      "technical": "tested_in_native_export",
+      "visual": "reviewed_in_unapproved_preview",
+      "episode_ids": [
+        "PV_54_the_crown_of_obedience"
+      ]
+    },
+    "crate": {
+      "technical": "tested_in_native_export",
+      "visual": "reviewed_in_unapproved_preview",
+      "episode_ids": [
+        "PV_58_the_last_seed"
+      ]
+    },
+    "crown": {
+      "technical": "tested_in_native_export",
+      "visual": "reviewed_in_unapproved_preview",
+      "episode_ids": [
+        "PV_54_the_crown_of_obedience"
+      ]
+    },
+    "dragon": {
+      "technical": "tested_in_native_export",
+      "visual": "reviewed_in_unapproved_preview",
+      "episode_ids": [
+        "PV_52_the_dragon_beneath_the_city"
+      ]
+    },
+    "dragon_eye": {
+      "technical": "tested_in_native_export",
+      "visual": "reviewed_in_unapproved_preview",
+      "episode_ids": [
+        "PV_52_the_dragon_beneath_the_city"
+      ]
+    },
+    "dragon_vault": {
+      "technical": "tested_in_native_export",
+      "visual": "reviewed_in_unapproved_preview",
+      "episode_ids": [
+        "PV_52_the_dragon_beneath_the_city"
+      ]
+    },
+    "evacuation_staging": {
+      "technical": "tested_in_native_export",
+      "visual": "reviewed_in_unapproved_preview",
+      "episode_ids": [
+        "PV_59_the_soldier_who_remembers_tomorrow"
+      ]
+    },
+    "fictional_detention_recording": {
+      "technical": "tested_in_native_export",
+      "visual": "reviewed_in_unapproved_preview",
+      "episode_ids": [
+        "PV_53_the_broadcast"
+      ]
+    },
+    "field_quarters": {
+      "technical": "tested_in_native_export",
+      "visual": "reviewed_in_unapproved_preview",
+      "episode_ids": [
+        "PV_59_the_soldier_who_remembers_tomorrow"
+      ]
+    },
+    "flag": {
+      "technical": "tested_in_native_export",
+      "visual": "reviewed_in_unapproved_preview",
+      "episode_ids": [
+        "PV_54_the_crown_of_obedience",
+        "PV_57_the_match_you_must_lose"
+      ]
+    },
+    "food_distribution": {
+      "technical": "tested_in_native_export",
+      "visual": "reviewed_in_unapproved_preview",
+      "episode_ids": [
+        "PV_58_the_last_seed"
+      ]
+    },
+    "fruit": {
+      "technical": "tested_in_native_export",
+      "visual": "reviewed_in_unapproved_preview",
+      "episode_ids": [
+        "PV_58_the_last_seed"
+      ]
+    },
+    "future_vision": {
+      "technical": "tested_in_native_export",
+      "visual": "reviewed_in_unapproved_preview",
+      "episode_ids": [
+        "PV_59_the_soldier_who_remembers_tomorrow"
+      ]
+    },
+    "glacier_sample_site": {
+      "technical": "tested_in_native_export",
+      "visual": "reviewed_in_unapproved_preview",
+      "episode_ids": [
+        "PV_58_the_last_seed"
+      ]
+    },
+    "glove": {
+      "technical": "tested_in_native_export",
+      "visual": "reviewed_in_unapproved_preview",
+      "episode_ids": [
+        "PV_57_the_match_you_must_lose"
+      ]
+    },
+    "grid": {
+      "technical": "tested_in_native_export",
+      "visual": "reviewed_in_unapproved_preview",
+      "episode_ids": [
+        "PV_52_the_dragon_beneath_the_city"
+      ]
+    },
+    "hands": {
+      "technical": "tested_in_native_export",
+      "visual": "reviewed_in_unapproved_preview",
+      "episode_ids": [
+        "PV_60_the_hotel_for_the_dead"
+      ]
+    },
+    "helmet": {
+      "technical": "tested_in_native_export",
+      "visual": "reviewed_in_unapproved_preview",
+      "episode_ids": [
+        "PV_59_the_soldier_who_remembers_tomorrow"
+      ]
+    },
+    "hospital_room": {
+      "technical": "tested_in_native_export",
+      "visual": "reviewed_in_unapproved_preview",
+      "episode_ids": [
+        "PV_51_the_second_sunrise"
+      ]
+    },
+    "hotel_corridor": {
+      "technical": "tested_in_native_export",
+      "visual": "reviewed_in_unapproved_preview",
+      "episode_ids": [
+        "PV_60_the_hotel_for_the_dead"
+      ]
+    },
+    "hotel_lobby": {
+      "technical": "tested_in_native_export",
+      "visual": "reviewed_in_unapproved_preview",
+      "episode_ids": [
+        "PV_60_the_hotel_for_the_dead"
+      ]
+    },
+    "hotel_room": {
+      "technical": "tested_in_native_export",
+      "visual": "reviewed_in_unapproved_preview",
+      "episode_ids": [
+        "PV_60_the_hotel_for_the_dead"
+      ]
+    },
+    "key": {
+      "technical": "tested_in_native_export",
+      "visual": "reviewed_in_unapproved_preview",
+      "episode_ids": [
+        "PV_60_the_hotel_for_the_dead"
+      ]
+    },
+    "ledger": {
+      "technical": "tested_in_native_export",
+      "visual": "reviewed_in_unapproved_preview",
+      "episode_ids": [
+        "PV_52_the_dragon_beneath_the_city",
+        "PV_56_the_city_of_borrowed_luck",
+        "PV_60_the_hotel_for_the_dead"
+      ]
+    },
+    "letter": {
+      "technical": "tested_in_native_export",
+      "visual": "reviewed_in_unapproved_preview",
+      "episode_ids": [
+        "AUTO-perilvote-a-voice-from-tomorrow",
+        "PV_53_the_broadcast",
+        "PV_59_the_soldier_who_remembers_tomorrow"
+      ]
+    },
+    "locker_room": {
+      "technical": "tested_in_native_export",
+      "visual": "reviewed_in_unapproved_preview",
+      "episode_ids": [
+        "PV_57_the_match_you_must_lose"
+      ]
+    },
+    "map": {
+      "technical": "tested_in_native_export",
+      "visual": "reviewed_in_unapproved_preview",
+      "episode_ids": [
+        "PV_54_the_crown_of_obedience",
+        "PV_55_the_passenger_who_cannot_land",
+        "PV_58_the_last_seed"
+      ]
+    },
+    "memory_hospital": {
+      "technical": "tested_in_native_export",
+      "visual": "reviewed_in_unapproved_preview",
+      "episode_ids": [
+        "PV_56_the_city_of_borrowed_luck"
+      ]
+    },
+    "memory_office": {
+      "technical": "tested_in_native_export",
+      "visual": "reviewed_in_unapproved_preview",
+      "episode_ids": [
+        "PV_56_the_city_of_borrowed_luck"
+      ]
+    },
+    "mirror": {
+      "technical": "tested_in_native_export",
+      "visual": "reviewed_in_unapproved_preview",
+      "episode_ids": [
+        "PV_56_the_city_of_borrowed_luck"
+      ]
+    },
+    "monitor": {
+      "technical": "tested_in_native_export",
+      "visual": "reviewed_in_unapproved_preview",
+      "episode_ids": [
+        "PV_53_the_broadcast"
+      ]
+    },
+    "newsroom": {
+      "technical": "tested_in_native_export",
+      "visual": "reviewed_in_unapproved_preview",
+      "episode_ids": [
+        "PV_53_the_broadcast"
+      ]
+    },
+    "panel": {
+      "technical": "tested_in_native_export",
+      "visual": "reviewed_in_unapproved_preview",
+      "episode_ids": [
+        "PV_51_the_second_sunrise",
+        "PV_52_the_dragon_beneath_the_city",
+        "PV_53_the_broadcast"
+      ]
+    },
+    "paper": {
+      "technical": "tested_in_native_export",
+      "visual": "reviewed_in_unapproved_preview",
+      "episode_ids": [
+        "PV_56_the_city_of_borrowed_luck",
+        "PV_57_the_match_you_must_lose",
+        "PV_59_the_soldier_who_remembers_tomorrow"
+      ]
+    },
+    "phone": {
+      "technical": "tested_in_native_export",
+      "visual": "reviewed_in_unapproved_preview",
+      "episode_ids": [
+        "AUTO-perilvote-a-voice-from-tomorrow",
+        "PV_51_the_second_sunrise",
+        "PV_53_the_broadcast",
+        "PV_57_the_match_you_must_lose"
+      ]
+    },
+    "photo": {
+      "technical": "tested_in_native_export",
+      "visual": "reviewed_in_unapproved_preview",
+      "episode_ids": [
+        "PV_51_the_second_sunrise",
+        "PV_53_the_broadcast",
+        "PV_56_the_city_of_borrowed_luck",
+        "PV_60_the_hotel_for_the_dead"
+      ]
+    },
+    "pipe": {
+      "technical": "tested_in_native_export",
+      "visual": "reviewed_in_unapproved_preview",
+      "episode_ids": [
+        "PV_52_the_dragon_beneath_the_city"
+      ]
+    },
+    "plant": {
+      "technical": "tested_in_native_export",
+      "visual": "reviewed_in_unapproved_preview",
+      "episode_ids": [
+        "PV_58_the_last_seed"
+      ]
+    },
+    "plant_lab": {
+      "technical": "tested_in_native_export",
+      "visual": "reviewed_in_unapproved_preview",
+      "episode_ids": [
+        "PV_58_the_last_seed"
+      ]
+    },
+    "rail_disaster": {
+      "technical": "tested_in_native_export",
+      "visual": "reviewed_in_unapproved_preview",
+      "episode_ids": [
+        "PV_51_the_second_sunrise"
+      ]
+    },
+    "reversal_lab": {
+      "technical": "tested_in_native_export",
+      "visual": "reviewed_in_unapproved_preview",
+      "episode_ids": [
+        "PV_51_the_second_sunrise"
+      ]
+    },
+    "root": {
+      "technical": "tested_in_native_export",
+      "visual": "reviewed_in_unapproved_preview",
+      "episode_ids": [
+        "PV_58_the_last_seed"
+      ]
+    },
+    "royal_archive": {
+      "technical": "tested_in_native_export",
+      "visual": "reviewed_in_unapproved_preview",
+      "episode_ids": [
+        "PV_54_the_crown_of_obedience"
+      ]
+    },
+    "sample": {
+      "technical": "tested_in_native_export",
+      "visual": "reviewed_in_unapproved_preview",
+      "episode_ids": [
+        "PV_55_the_passenger_who_cannot_land",
+        "PV_58_the_last_seed"
+      ]
+    },
+    "scope": {
+      "technical": "tested_in_native_export",
+      "visual": "reviewed_in_unapproved_preview",
+      "episode_ids": [
+        "PV_55_the_passenger_who_cannot_land"
+      ]
+    },
+    "screen": {
+      "technical": "tested_in_native_export",
+      "visual": "reviewed_in_unapproved_preview",
+      "episode_ids": [
+        "PV_55_the_passenger_who_cannot_land"
+      ]
+    },
+    "scroll": {
+      "technical": "tested_in_native_export",
+      "visual": "reviewed_in_unapproved_preview",
+      "episode_ids": [
+        "PV_52_the_dragon_beneath_the_city",
+        "PV_54_the_crown_of_obedience"
+      ]
+    },
+    "seed": {
+      "technical": "tested_in_native_export",
+      "visual": "reviewed_in_unapproved_preview",
+      "episode_ids": [
+        "PV_58_the_last_seed"
+      ]
+    },
+    "spacecraft_bridge": {
+      "technical": "tested_in_native_export",
+      "visual": "reviewed_in_unapproved_preview",
+      "episode_ids": [
+        "PV_55_the_passenger_who_cannot_land"
+      ]
+    },
+    "spacecraft_lab": {
+      "technical": "tested_in_native_export",
+      "visual": "reviewed_in_unapproved_preview",
+      "episode_ids": [
+        "PV_55_the_passenger_who_cannot_land"
+      ]
+    },
+    "spool": {
+      "technical": "tested_in_native_export",
+      "visual": "reviewed_in_unapproved_preview",
+      "episode_ids": [
+        "AUTO-perilvote-a-voice-from-tomorrow"
+      ]
+    },
+    "station": {
+      "technical": "tested_in_native_export",
+      "visual": "reviewed_in_unapproved_preview",
+      "episode_ids": [
+        "PV_55_the_passenger_who_cannot_land"
+      ]
+    },
+    "switch": {
+      "technical": "tested_in_native_export",
+      "visual": "reviewed_in_unapproved_preview",
+      "episode_ids": [
+        "PV_52_the_dragon_beneath_the_city"
+      ]
+    },
+    "thread": {
+      "technical": "tested_in_native_export",
+      "visual": "reviewed_in_unapproved_preview",
+      "episode_ids": [
+        "PV_54_the_crown_of_obedience"
+      ]
+    },
+    "throne_hall": {
+      "technical": "tested_in_native_export",
+      "visual": "reviewed_in_unapproved_preview",
+      "episode_ids": [
+        "PV_54_the_crown_of_obedience"
+      ]
+    },
+    "trace": {
+      "technical": "tested_in_native_export",
+      "visual": "reviewed_in_unapproved_preview",
+      "episode_ids": [
+        "AUTO-perilvote-a-voice-from-tomorrow",
+        "PV_51_the_second_sunrise",
+        "PV_52_the_dragon_beneath_the_city",
+        "PV_55_the_passenger_who_cannot_land",
+        "PV_58_the_last_seed"
+      ]
+    },
+    "train": {
+      "technical": "tested_in_native_export",
+      "visual": "reviewed_in_unapproved_preview",
+      "episode_ids": [
+        "PV_51_the_second_sunrise"
+      ]
+    }
+  },
+  "evidence_scope": "Rendering the registered assets in declared shots and visually reviewing sampled frames. Asset-level approval remains pending.",
+  "superseded_workflow_run": 47926427047
+}

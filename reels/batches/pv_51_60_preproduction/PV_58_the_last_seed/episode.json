@@ -1,0 +1,154 @@
+{
+  "episode_id": "PV_58_the_last_seed",
+  "brand": "perilvote",
+  "internal_title": "The Last Seed",
+  "source_number": 58,
+  "genre": "Science fiction · Environmental dilemma",
+  "narration": "A single seed could end world hunger.\nOr destroy agriculture forever.\nYou're studying an ancient plant discovered beneath a glacier.\nIt grows rapidly in extremely poor soil.\nIts fruit contains nearly everything humans need to survive.\nThen researchers discover its roots release chemicals that prevent competing plants from growing nearby.\nReleasing it could save starving communities.\nBut if it spreads uncontrollably, entire ecosystems could disappear.\nContained farms offer a safer alternative, although production would be much slower.\nScientists could modify the plant before distributing it, but that might take years.\nFood reserves in several countries are already running out.",
+  "decision": {
+    "question": "WHAT WOULD YOU DO?",
+    "choices": [
+      "Release the plant immediately.",
+      "Grow it in contained farms.",
+      "Delay release for genetic research."
+    ]
+  },
+  "duration": 43,
+  "characters": [
+    {
+      "id": "character_1",
+      "description": "botanist — laboratory coat"
+    },
+    {
+      "id": "character_2",
+      "description": "research assistant — work jacket"
+    },
+    {
+      "id": "character_3",
+      "description": "farm workers — silhouettes"
+    },
+    {
+      "id": "character_4",
+      "description": "food distribution worker"
+    }
+  ],
+  "story_beats": [
+    {
+      "text": "A single seed could end world hunger.",
+      "description": "Seed in gloved palm, agricultural crisis report reflected behind it.",
+      "environment": "plant_lab",
+      "camera_brief": "Macro",
+      "sound": []
+    },
+    {
+      "text": "Or destroy agriculture forever.",
+      "description": "Controlled experiment with adjacent withering seedlings; label risk, no global outcome depicted.",
+      "environment": "plant_lab",
+      "camera_brief": "Match cut",
+      "sound": [
+        {
+          "at": 0.15,
+          "cue": "tick"
+        }
+      ]
+    },
+    {
+      "text": "You're studying an ancient plant discovered beneath a glacier.",
+      "description": "Research team retrieves sealed sample from ice excavation; non-procedural discovery shot.",
+      "environment": "glacier_sample_site",
+      "camera_brief": "Wide",
+      "sound": [
+        {
+          "at": 0.15,
+          "cue": "metal"
+        }
+      ]
+    },
+    {
+      "text": "It grows rapidly in extremely poor soil.",
+      "description": "Contained test plant sprouts and leaf growth accelerates beside visibly sparse soil, presented as fictional experiment.",
+      "environment": "plant_lab",
+      "camera_brief": "Time-lapse",
+      "sound": []
+    },
+    {
+      "text": "Its fruit contains nearly everything humans need to survive.",
+      "description": "Researcher cuts fictional fruit in lab and reviews hypothetical nutrient profile, no medical guarantee.",
+      "environment": "plant_lab",
+      "camera_brief": "Insert",
+      "sound": []
+    },
+    {
+      "text": "Then researchers discover its roots release chemicals that prevent competing plants from growing nearby.",
+      "description": "Transparent root chamber shows inhibitory zone and suppressed neighboring seedlings in test conditions.",
+      "environment": "plant_lab",
+      "camera_brief": "Root cross-section",
+      "sound": [
+        {
+          "at": 0.15,
+          "cue": "relay"
+        }
+      ]
+    },
+    {
+      "text": "Releasing it could save starving communities.",
+      "description": "Food distribution queue and nearly empty warehouse; show stakes without sensational suffering.",
+      "environment": "food_distribution",
+      "camera_brief": "Wide",
+      "sound": []
+    },
+    {
+      "text": "But if it spreads uncontrollably, entire ecosystems could disappear.",
+      "description": "Model map depicts uncertain spread zones and native vegetation risk; not actual destruction.",
+      "environment": "plant_lab",
+      "camera_brief": "Simulation insert",
+      "sound": [
+        {
+          "at": 0.15,
+          "cue": "tick"
+        }
+      ]
+    },
+    {
+      "text": "Contained farms offer a safer alternative, although production would be much slower.",
+      "description": "Sealed greenhouse rows with limited capacity; worker scans finite harvest bins.",
+      "environment": "contained_greenhouse",
+      "camera_brief": "Tracking shot",
+      "sound": [
+        {
+          "at": 0.15,
+          "cue": "motor"
+        }
+      ]
+    },
+    {
+      "text": "Scientists could modify the plant before distributing it, but that might take years.",
+      "description": "Assistant points to multiyear research timeline; botanist checks dwindling reserve counter.",
+      "environment": "plant_lab",
+      "camera_brief": "Medium",
+      "sound": []
+    },
+    {
+      "text": "Food reserves in several countries are already running out.",
+      "description": "Inventory shelf empties as last crates are loaded; cut back to botanist holding seed, uncommitted.",
+      "environment": "food_distribution",
+      "camera_brief": "Close-up",
+      "sound": [
+        {
+          "at": 0.15,
+          "cue": "metal"
+        }
+      ]
+    }
+  ],
+  "environment": "plant_lab",
+  "required_environments": [
+    "plant_lab",
+    "glacier_sample_site",
+    "food_distribution",
+    "contained_greenhouse"
+  ],
+  "visual_instructions": "Author original native Canvas sets, character rigs and assets for this exact story. Do not use relay-room fallback. Use corrected rig motion and socket contacts; obey hazard red palette, progressive reveals, 7-second equal voting card. Do not render until missing native sets are implemented.",
+  "preproduction_status": "blocked_missing_native_assets",
+  "approved": false
+}

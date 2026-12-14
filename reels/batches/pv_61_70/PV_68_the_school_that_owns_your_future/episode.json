@@ -1,0 +1,38 @@
+{
+  "episode_id": "PV_68_the_school_that_owns_your_future",
+  "brand": "perilvote",
+  "internal_title": "The School That Owns Your Future",
+  "source_number": 68,
+  "genre": "Dystopian psychological thriller · Freedom versus security",
+  "narration": "Your twelve-year-old daughter has been assigned her lifelong career.\nShe wants to become an artist.\nBut the government's aptitude system selected her for deep-sea engineering.\nThe system guarantees employment, housing and financial security.\nRefusing means losing those guarantees.\nThen her teacher shows you a confidential report.\nYour daughter is exceptionally creative.\nThe system deliberately assigns creative children to industries experiencing labor shortages.\nYou can accept her placement.\nYou can withdraw her and personally finance her education.\nOr challenge the assignment publicly, potentially changing the system but putting your family's existing benefits at risk.\nShe has already received her uniform.",
+  "decision": {
+    "question": "WHAT WOULD YOU DO?",
+    "choices": [
+      "Accept her assigned career.",
+      "Withdraw her from the system.",
+      "Publicly challenge the assignment."
+    ]
+  },
+  "characters": [
+    {
+      "id": "c0",
+      "description": "parent — civilian coat"
+    },
+    {
+      "id": "c1",
+      "description": "daughter — child pale uniform"
+    },
+    {
+      "id": "c2",
+      "description": "teacher — pale work jacket"
+    },
+    {
+      "id": "c3",
+      "description": "administrator — uniform"
+    }
+  ],
+  "story_beats": [],
+  "dialogue": [],
+  "visual_instructions": "Native Canvas, corrected rig, story-specific set and prop assets, no outcomes. Unapproved review.",
+  "approved": false
+}

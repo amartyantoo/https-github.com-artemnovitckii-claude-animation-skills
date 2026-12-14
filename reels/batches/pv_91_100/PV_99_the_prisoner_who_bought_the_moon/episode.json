@@ -1,0 +1,34 @@
+{
+  "episode_id": "PV_99_the_prisoner_who_bought_the_moon",
+  "brand": "perilvote",
+  "internal_title": "The Prisoner Who Bought the Moon",
+  "source_number": 99,
+  "genre": "Space justice",
+  "narration": "The world’s richest prisoner owns humanity’s only lunar settlement.\nHe was convicted of stealing billions from ordinary citizens.\nBefore his arrest, he invested the money in building a self-sustaining colony.\nThousands now live there.\nSelling its infrastructure could compensate his victims, but disrupt the settlement’s essential services.\nKeeping everything operational would preserve the colony, although repayment could take decades.\nHe offers to transfer ownership immediately in exchange for a reduced sentence.\nHis victims demand punishment.\nThe colonists demand stability.\nYou’re responsible for negotiating the agreement.",
+  "decision": {
+    "question": "WHAT WOULD YOU DO?",
+    "choices": [
+      "Liquidate assets. Compensate victims.",
+      "Preserve the colony. Repay gradually.",
+      "Trade a reduced sentence for ownership."
+    ]
+  },
+  "characters": [
+    {
+      "id": "c0",
+      "description": "negotiator — officer"
+    },
+    {
+      "id": "c1",
+      "description": "prisoner — civilian uniform"
+    },
+    {
+      "id": "c2",
+      "description": "colonist — engineer"
+    }
+  ],
+  "story_beats": [],
+  "dialogue": [],
+  "visual_instructions": "Original externally supplied script. Native cinematic candidate. No outcome. All three options simultaneous seven seconds.",
+  "approved": false
+}

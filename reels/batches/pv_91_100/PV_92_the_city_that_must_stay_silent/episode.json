@@ -1,0 +1,34 @@
+{
+  "episode_id": "PV_92_the_city_that_must_stay_silent",
+  "brand": "perilvote",
+  "internal_title": "The City That Must Stay Silent",
+  "source_number": 92,
+  "genre": "Creature survival",
+  "narration": "Your entire city has been silent for three days.\nCreatures underground hunt by following vibrations.\nEven starting a car could attract them.\nThen an emergency message arrives.\nA rescue fleet is waiting offshore, but reaching it requires thousands of people to move simultaneously.\nEngineers propose using an abandoned factory to draw the creatures away with machinery.\nUnfortunately, workers would need to remain inside to operate it.\nYou could evacuate small groups quietly instead, but supplies are running out.\nOr wait for military assistance, whose arrival remains uncertain.\nYou’re coordinating the evacuation.",
+  "decision": {
+    "question": "WHAT WOULD YOU DO?",
+    "choices": [
+      "Use the factory as a distraction.",
+      "Evacuate in small, quiet groups.",
+      "Shelter and await military aid."
+    ]
+  },
+  "characters": [
+    {
+      "id": "c0",
+      "description": "evacuation coordinator — officer"
+    },
+    {
+      "id": "c1",
+      "description": "engineer — work jacket"
+    },
+    {
+      "id": "c2",
+      "description": "resident — civilian coat"
+    }
+  ],
+  "story_beats": [],
+  "dialogue": [],
+  "visual_instructions": "Original externally supplied script. Native cinematic candidate. No outcome. All three options simultaneous seven seconds.",
+  "approved": false
+}

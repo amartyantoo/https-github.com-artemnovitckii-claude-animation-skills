@@ -1,0 +1,88 @@
+{
+  "batch": "PV_61_70",
+  "source_commit": "5f9e48ed4b81b6a3c5261b5eed75063b16378513",
+  "episodes": [
+    {
+      "episode": 61,
+      "id": "PV_61_the_town_that_was_never_real",
+      "shots": 12,
+      "words": 92,
+      "editorial_review": "Fictional long-running surveillance show; C risks further privacy harm. Similar to The Truman Show conceptually; distinguish by inherited producer role and child privacy. Full historical originality unavailable.",
+      "approved": false
+    },
+    {
+      "episode": 62,
+      "id": "PV_62_the_city_that_cannot_open_its_gates",
+      "shots": 11,
+      "words": 94,
+      "editorial_review": "Fantasy rules: temporary opening and aqueduct both risk contact with creatures. No depiction of the decision's outcome.",
+      "approved": false
+    },
+    {
+      "episode": 63,
+      "id": "PV_63_your_brother_s_wedding",
+      "shots": 12,
+      "words": 94,
+      "editorial_review": "Fictional medieval treaty; retain the exact wording and gender-neutral spouse. No outcome.",
+      "approved": false
+    },
+    {
+      "episode": 64,
+      "id": "PV_64_the_prison_without_walls",
+      "shots": 12,
+      "words": 95,
+      "editorial_review": "Speculative simulation, not established technology or clinical claim. Voluntary consent remains ethically contested.",
+      "approved": false
+    },
+    {
+      "episode": 65,
+      "id": "PV_65_the_animals_at_your_door",
+      "shots": 12,
+      "words": 97,
+      "editorial_review": "Fictional wildlife corridor; no guaranteed prediction of herd behavior. Show fire at distance, no rain/no noise effects.",
+      "approved": false
+    },
+    {
+      "episode": 66,
+      "id": "PV_66_the_voice_you_sold",
+      "shots": 11,
+      "words": 103,
+      "editorial_review": "Fictional digital rights agreement; no claim about real contracts or legal remedies. Political ad is fictional and neutral, no real candidate.",
+      "approved": false
+    },
+    {
+      "episode": 67,
+      "id": "PV_67_the_lighthouse_that_attracts_monsters",
+      "shots": 11,
+      "words": 102,
+      "editorial_review": "A and B both abandon reef guidance; difference is immediate darkness versus deliberate inland diversion of creatures. Keep this explicit, no new outcome.",
+      "approved": false
+    },
+    {
+      "episode": 68,
+      "id": "PV_68_the_school_that_owns_your_future",
+      "shots": 13,
+      "words": 99,
+      "editorial_review": "Fictional government aptitude system, no real government. Child remains visibly a child.",
+      "approved": false
+    },
+    {
+      "episode": 69,
+      "id": "PV_69_the_hospital_of_shared_pain",
+      "shots": 12,
+      "words": 100,
+      "editorial_review": "Speculative device, no actual clinical claims or instructions. Show transfer as fictional, non-graphic.",
+      "approved": false
+    },
+    {
+      "episode": 70,
+      "id": "PV_70_the_invention_that_ended_work",
+      "shots": 12,
+      "words": 100,
+      "editorial_review": "Speculative automation and economic effects; show possible job displacement, no guarantee. Maintain balanced choice presentation.",
+      "approved": false
+    }
+  ],
+  "approved": false,
+  "notes": "New authored native scene plans; actual Kokoro timing and visual preflight required."
+}

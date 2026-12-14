@@ -1,0 +1,724 @@
+{
+  "episode_id": "PV_63_your_brother_s_wedding",
+  "brand": "perilvote",
+  "title": "Your Brother's Wedding",
+  "duration": 45,
+  "characters": [
+    {
+      "id": "c0",
+      "description": "royal protagonist — formal uniform"
+    },
+    {
+      "id": "c1",
+      "description": "brother — royal armor"
+    },
+    {
+      "id": "c2",
+      "description": "future spouse — pale formal cloak"
+    },
+    {
+      "id": "c3",
+      "description": "father — monarch"
+    }
+  ],
+  "shots": [
+    {
+      "start": 0,
+      "end": 2.433333333333333,
+      "environment": "wedding_hall",
+      "transition": "cut",
+      "camera": {
+        "preset": "wide"
+      },
+      "assets": [
+        {
+          "id": "wedding_arch"
+        }
+      ],
+      "actors": [
+        {
+          "id": "c0",
+          "action": "look"
+        },
+        {
+          "id": "c2",
+          "action": "look"
+        }
+      ],
+      "caption": {
+        "text": "Your wedding could prevent a war."
+      },
+      "sound": [],
+      "effects": [],
+      "visual": {
+        "asset": "wedding_arch",
+        "label": "",
+        "layout": "wide",
+        "intensity": 0.38,
+        "side": -1
+      },
+      "source_direction": "Show wedding arch in wedding hall to communicate: Your wedding could prevent a war."
+    },
+    {
+      "start": 2.433333333333333,
+      "end": 5.666666666666667,
+      "environment": "palace_garden",
+      "transition": "cut",
+      "camera": {
+        "preset": "medium"
+      },
+      "assets": [
+        {
+          "id": "rings"
+        }
+      ],
+      "actors": [
+        {
+          "id": "c1",
+          "action": "hold"
+        },
+        {
+          "id": "c2",
+          "action": "hold"
+        }
+      ],
+      "caption": {
+        "text": "But you're marrying the person your brother loves."
+      },
+      "sound": [],
+      "effects": [],
+      "visual": {
+        "asset": "rings",
+        "label": "",
+        "layout": "medium",
+        "intensity": 0.38,
+        "side": 1
+      },
+      "source_direction": "Show rings in palace garden to communicate: But you're marrying the person your brother loves."
+    },
+    {
+      "start": 5.666666666666667,
+      "end": 9.7,
+      "environment": "treaty_chamber",
+      "transition": "cut",
+      "camera": {
+        "preset": "macro"
+      },
+      "assets": [
+        {
+          "id": "treaty"
+        }
+      ],
+      "actors": [
+        {
+          "id": "c0",
+          "action": "point"
+        },
+        {
+          "id": "c3",
+          "action": "point"
+        }
+      ],
+      "caption": {
+        "text": "Two kingdoms have agreed to peace through a royal marriage."
+      },
+      "sound": [
+        {
+          "at": 0.12,
+          "cue": "metal"
+        }
+      ],
+      "effects": [],
+      "visual": {
+        "asset": "treaty",
+        "label": "PEACE AGREEMENT",
+        "layout": "macro",
+        "intensity": 0.38,
+        "side": -1
+      },
+      "source_direction": "Show treaty in treaty chamber to communicate: Two kingdoms have agreed to peace through a royal marriage."
+    },
+    {
+      "start": 9.7,
+      "end": 15.366666666666667,
+      "environment": "palace_garden",
+      "transition": "cut",
+      "camera": {
+        "preset": "medium"
+      },
+      "assets": [
+        {
+          "id": "letter"
+        }
+      ],
+      "actors": [
+        {
+          "id": "c0",
+          "action": "hold"
+        },
+        {
+          "id": "c2",
+          "action": "hold"
+        }
+      ],
+      "caption": {
+        "text": "Your future spouse privately reveals that they've been secretly meeting your brother for years."
+      },
+      "sound": [],
+      "effects": [],
+      "visual": {
+        "asset": "letter",
+        "label": "PRIVATE LETTER",
+        "layout": "medium",
+        "intensity": 0.38,
+        "side": 1
+      },
+      "source_direction": "Show letter in palace garden to communicate: Your future spouse privately reveals that they've been secretly meeting your brother for years."
+    },
+    {
+      "start": 15.366666666666667,
+      "end": 16.966666666666665,
+      "environment": "palace_garden",
+      "transition": "cut",
+      "camera": {
+        "preset": "medium"
+      },
+      "assets": [
+        {
+          "id": "rings"
+        }
+      ],
+      "actors": [
+        {
+          "id": "c1",
+          "action": "hold"
+        },
+        {
+          "id": "c2",
+          "action": "hold"
+        }
+      ],
+      "caption": {
+        "text": "Neither wanted this arrangement."
+      },
+      "sound": [],
+      "effects": [],
+      "visual": {
+        "asset": "rings",
+        "label": "",
+        "layout": "medium",
+        "intensity": 0.38,
+        "side": -1
+      },
+      "source_direction": "Show rings in palace garden to communicate: Neither wanted this arrangement."
+    },
+    {
+      "start": 16.966666666666665,
+      "end": 19.4,
+      "environment": "treaty_chamber",
+      "transition": "cut",
+      "camera": {
+        "preset": "medium"
+      },
+      "assets": [
+        {
+          "id": "crown"
+        }
+      ],
+      "actors": [
+        {
+          "id": "c0",
+          "action": "point"
+        },
+        {
+          "id": "c3",
+          "action": "point"
+        }
+      ],
+      "caption": {
+        "text": "Your father refuses to cancel it."
+      },
+      "sound": [
+        {
+          "at": 0.12,
+          "cue": "metal"
+        }
+      ],
+      "effects": [],
+      "visual": {
+        "asset": "crown",
+        "label": "",
+        "layout": "medium",
+        "intensity": 0.38,
+        "side": 1
+      },
+      "source_direction": "Show crown in treaty chamber to communicate: Your father refuses to cancel it."
+    },
+    {
+      "start": 19.4,
+      "end": 23.433333333333334,
+      "environment": "treaty_chamber",
+      "transition": "cut",
+      "camera": {
+        "preset": "over"
+      },
+      "assets": [
+        {
+          "id": "treaty"
+        }
+      ],
+      "actors": [
+        {
+          "id": "c0",
+          "action": "point"
+        },
+        {
+          "id": "c3",
+          "action": "point"
+        }
+      ],
+      "caption": {
+        "text": "The opposing kingdom considers a rejected marriage a deliberate humiliation."
+      },
+      "sound": [
+        {
+          "at": 0.12,
+          "cue": "tick"
+        }
+      ],
+      "effects": [],
+      "visual": {
+        "asset": "treaty",
+        "label": "ROYAL SEALS",
+        "layout": "over",
+        "intensity": 0.38,
+        "side": -1
+      },
+      "source_direction": "Show treaty in treaty chamber to communicate: The opposing kingdom considers a rejected marriage a deliberate humiliation."
+    },
+    {
+      "start": 23.433333333333334,
+      "end": 27.5,
+      "environment": "palace_garden",
+      "transition": "cut",
+      "camera": {
+        "preset": "medium"
+      },
+      "assets": [
+        {
+          "id": "bag"
+        }
+      ],
+      "actors": [
+        {
+          "id": "c0",
+          "action": "point"
+        },
+        {
+          "id": "c1",
+          "action": "point"
+        }
+      ],
+      "caption": {
+        "text": "Your brother offers to disappear so the treaty can proceed."
+      },
+      "sound": [],
+      "effects": [],
+      "visual": {
+        "asset": "bag",
+        "label": "",
+        "layout": "medium",
+        "intensity": 0.38,
+        "side": 1
+      },
+      "source_direction": "Show bag in palace garden to communicate: Your brother offers to disappear so the treaty can proceed."
+    },
+    {
+      "start": 27.5,
+      "end": 32.333333333333336,
+      "environment": "treaty_chamber",
+      "transition": "cut",
+      "camera": {
+        "preset": "macro"
+      },
+      "assets": [
+        {
+          "id": "treaty"
+        }
+      ],
+      "actors": [
+        {
+          "id": "c0",
+          "action": "point"
+        }
+      ],
+      "caption": {
+        "text": "Alternatively, you could reveal their relationship and propose a new marriage agreement."
+      },
+      "sound": [],
+      "effects": [],
+      "visual": {
+        "asset": "treaty",
+        "label": "PROPOSED AMENDMENT",
+        "layout": "macro",
+        "intensity": 0.38,
+        "side": -1
+      },
+      "source_direction": "Show treaty in treaty chamber to communicate: Alternatively, you could reveal their relationship and propose a new marriage agreement."
+    },
+    {
+      "start": 32.333333333333336,
+      "end": 36.36666666666667,
+      "environment": "treaty_chamber",
+      "transition": "cut",
+      "camera": {
+        "preset": "medium"
+      },
+      "assets": [
+        {
+          "id": "scroll"
+        }
+      ],
+      "actors": [
+        {
+          "id": "c0",
+          "action": "point"
+        },
+        {
+          "id": "c1",
+          "action": "point"
+        },
+        {
+          "id": "c3",
+          "action": "point"
+        }
+      ],
+      "caption": {
+        "text": "But neither royal court has agreed to accept your brother."
+      },
+      "sound": [],
+      "effects": [],
+      "visual": {
+        "asset": "scroll",
+        "label": "APPROVAL PENDING",
+        "layout": "medium",
+        "intensity": 0.38,
+        "side": 1
+      },
+      "source_direction": "Show scroll in treaty chamber to communicate: But neither royal court has agreed to accept your brother."
+    },
+    {
+      "start": 36.36666666666667,
+      "end": 38,
+      "environment": "wedding_square",
+      "transition": "cut",
+      "camera": {
+        "preset": "wide"
+      },
+      "assets": [
+        {
+          "id": "festival_crowd"
+        }
+      ],
+      "actors": [
+        {
+          "id": "c0",
+          "action": "look"
+        }
+      ],
+      "caption": {
+        "text": "Thousands are celebrating outside."
+      },
+      "sound": [],
+      "effects": [],
+      "visual": {
+        "asset": "festival_crowd",
+        "label": "",
+        "layout": "wide",
+        "intensity": 0.38,
+        "side": -1
+      },
+      "source_direction": "Show festival crowd in wedding square to communicate: Thousands are celebrating outside."
+    },
+    {
+      "start": 38,
+      "end": 45,
+      "environment": "wedding_square",
+      "transition": "cut",
+      "camera": {
+        "preset": "decision"
+      },
+      "assets": [
+        {
+          "id": "festival_crowd"
+        }
+      ],
+      "actors": [
+        {
+          "id": "c0",
+          "action": "look"
+        }
+      ],
+      "caption": {
+        "text": ""
+      },
+      "sound": [],
+      "effects": [],
+      "visual": {
+        "asset": "festival_crowd",
+        "label": "",
+        "layout": "wide",
+        "intensity": 0.38,
+        "side": -1
+      },
+      "source_direction": "Show festival crowd in wedding square to communicate: Thousands are celebrating outside."
+    }
+  ],
+  "decision": {
+    "question": "WHAT WOULD YOU DO?",
+    "choices": [
+      "Complete the arranged marriage.",
+      "Propose your brother as the groom.",
+      "Reject the marriage treaty."
+    ]
+  },
+  "native_compiler": "perilvote_production_v1",
+  "registry": {
+    "worlds": {
+      "tv_archive": {
+        "family": "gallery",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "film_archive"
+      },
+      "renovation_house": {
+        "family": "home",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "renovation"
+      },
+      "studio_street": {
+        "family": "city",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "studio_street"
+      },
+      "child_bedroom": {
+        "family": "home",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "child_room"
+      },
+      "tv_control": {
+        "family": "office",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "broadcast_wall"
+      },
+      "enchanted_gate": {
+        "family": "landscape",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "enchanted_gate"
+      },
+      "monster_valley": {
+        "family": "landscape",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "monster_valley"
+      },
+      "healer_room": {
+        "family": "ward",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "healer_room"
+      },
+      "aqueduct": {
+        "family": "corridor",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "aqueduct"
+      },
+      "wedding_hall": {
+        "family": "palace",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "wedding_hall"
+      },
+      "palace_garden": {
+        "family": "landscape",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "palace_garden"
+      },
+      "treaty_chamber": {
+        "family": "palace",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "treaty_chamber"
+      },
+      "wedding_square": {
+        "family": "city",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "wedding_square"
+      },
+      "simulation_lab": {
+        "family": "lab",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "simulation_lab"
+      },
+      "virtual_cell": {
+        "family": "corridor",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "virtual_cell"
+      },
+      "home_entry": {
+        "family": "home",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "home_entry"
+      },
+      "policy_office": {
+        "family": "office",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "policy_office"
+      },
+      "release_yard": {
+        "family": "landscape",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "release_yard"
+      },
+      "farm_field": {
+        "family": "landscape",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "farm_field"
+      },
+      "wildfire_ridge": {
+        "family": "landscape",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "wildfire_ridge"
+      },
+      "farm_fence": {
+        "family": "landscape",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "farm_fence"
+      },
+      "farm_kitchen": {
+        "family": "home",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "farm_kitchen"
+      },
+      "neighbor_fields": {
+        "family": "landscape",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "neighbor_fields"
+      },
+      "voice_studio": {
+        "family": "vault",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "voice_studio"
+      },
+      "ad_street": {
+        "family": "city",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "ad_street"
+      },
+      "school_corridor": {
+        "family": "corridor",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "school_corridor"
+      },
+      "legal_office": {
+        "family": "office",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "legal_office"
+      },
+      "lighthouse_cliff": {
+        "family": "landscape",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "lighthouse_cliff"
+      },
+      "sea_cliff": {
+        "family": "landscape",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "sea_cliff"
+      },
+      "keeper_cottage": {
+        "family": "home",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "keeper_cottage"
+      },
+      "lamp_room": {
+        "family": "vault",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "lamp_room"
+      },
+      "career_school": {
+        "family": "office",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "career_school"
+      },
+      "art_room": {
+        "family": "home",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "art_room"
+      },
+      "pain_lab": {
+        "family": "lab",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "pain_lab"
+      },
+      "boardroom": {
+        "family": "office",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "boardroom"
+      },
+      "construction_site": {
+        "family": "landscape",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "construction_site"
+      },
+      "housing_estate": {
+        "family": "city",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "housing_estate"
+      },
+      "design_workshop": {
+        "family": "warehouse",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "design_workshop"
+      },
+      "hospital_room": {
+        "family": "ward",
+        "light": "#5f6267",
+        "dark": "#2d333b",
+        "feature": "bedside"
+      }
+    }
+  }
+}

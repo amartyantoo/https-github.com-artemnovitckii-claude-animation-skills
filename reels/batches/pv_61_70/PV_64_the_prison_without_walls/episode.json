@@ -1,0 +1,38 @@
+{
+  "episode_id": "PV_64_the_prison_without_walls",
+  "brand": "perilvote",
+  "internal_title": "The Prison Without Walls",
+  "source_number": 64,
+  "genre": "Science fiction · Justice versus rehabilitation",
+  "narration": "Your brother served twelve years in prison during his lunch break.\nAn experimental technology simulates imprisonment inside the human mind.\nHis body never entered a cell.\nBut he remembers every day of his sentence.\nNow he's terrified of closed doors.\nDoctors discover that the treatment causes serious psychological damage.\nYou're responsible for deciding whether the program continues.\nThousands of prisoners could return to their families almost immediately.\nTraditional prisons are dangerously overcrowded.\nA shorter simulation combined with rehabilitation might reduce the harm, but its effectiveness remains untested.\nYour brother asks you to stop the program.",
+  "decision": {
+    "question": "WHAT WOULD YOU DO?",
+    "choices": [
+      "End simulated imprisonment.",
+      "Keep it as a voluntary option.",
+      "Test shorter sentences with therapy."
+    ]
+  },
+  "characters": [
+    {
+      "id": "c0",
+      "description": "program director — officer"
+    },
+    {
+      "id": "c1",
+      "description": "brother — civilian hoodie"
+    },
+    {
+      "id": "c2",
+      "description": "doctor — pale laboratory coat"
+    },
+    {
+      "id": "c3",
+      "description": "prisoner — uniform"
+    }
+  ],
+  "story_beats": [],
+  "dialogue": [],
+  "visual_instructions": "Native Canvas, corrected rig, story-specific set and prop assets, no outcomes. Unapproved review.",
+  "approved": false
+}

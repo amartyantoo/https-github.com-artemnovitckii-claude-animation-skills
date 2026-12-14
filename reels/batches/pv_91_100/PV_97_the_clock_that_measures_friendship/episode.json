@@ -1,0 +1,38 @@
+{
+  "episode_id": "PV_97_the_clock_that_measures_friendship",
+  "brand": "perilvote",
+  "internal_title": "The Clock That Measures Friendship",
+  "source_number": 97,
+  "genre": "Psychological science fiction",
+  "narration": "You discover a clock that reveals how much time someone would sacrifice for you.\nYour closest friend touches it.\nThe display shows three seconds.\nA stranger touches it.\nIt shows twenty years.\nYou investigate the stranger and discover she’s the daughter of someone you saved during an accident.\nBut the clock measures willingness to sacrifice time, not honesty or loyalty.\nYour lifelong friend has a family depending on him.\nThe stranger has almost nobody.\nA research company offers to install the clocks throughout society.\nThey claim nobody would ever choose the wrong partner again.",
+  "decision": {
+    "question": "WHAT WOULD YOU DO?",
+    "choices": [
+      "Make the clocks publicly available.",
+      "Destroy the discovery.",
+      "Restrict them to voluntary research."
+    ]
+  },
+  "characters": [
+    {
+      "id": "c0",
+      "description": "inventor — civilian coat"
+    },
+    {
+      "id": "c1",
+      "description": "friend — work jacket"
+    },
+    {
+      "id": "c2",
+      "description": "stranger — pale civilian"
+    },
+    {
+      "id": "c3",
+      "description": "researcher — laboratory coat"
+    }
+  ],
+  "story_beats": [],
+  "dialogue": [],
+  "visual_instructions": "Original externally supplied script. Native cinematic candidate. No outcome. All three options simultaneous seven seconds.",
+  "approved": false
+}

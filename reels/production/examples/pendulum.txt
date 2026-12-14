@@ -1,0 +1,1 @@
+A pendulum begins at rest. Gravity speeds it up as it approaches the bottom. In the ideal model it reaches the same height on the other side.

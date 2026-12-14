@@ -1,0 +1,54 @@
+name: Perilvote 61 62 63 69 visual recheck
+on:
+  push:
+    branches: [reels-production]
+    paths:
+      - '.github/workflows/perilvote-61-70-recheck.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  recheck:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        episode: [61,62,63,69]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/download-artifact@v4
+        with:
+          name: PV-Preflight-${{ matrix.episode }}
+          run-id: 48023848891
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/pv-recheck
+      - name: Native render dependencies
+        run: |
+          sudo apt-get -o Acquire::Retries=2 update -qq
+          sudo apt-get install -y ffmpeg fonts-dejavu-core
+          npm ci --prefix kit
+          (cd kit && npx playwright install --with-deps chromium)
+          python -m pip install --retries 5 --timeout 60 torch==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install --retries 5 --timeout 60 'kokoro==0.9.4' 'transformers<5' soundfile numpy
+      - name: Recheck corrected native visuals with existing Kokoro timing
+        env:
+          EPISODE: ${{ matrix.episode }}
+        run: |
+          node --check reels/art_v2/perilvote/production_sets.js
+          node --check reels/art_v2/perilvote/production_scene.js
+          python reels/production/native_kokoro_batch.py recheck --episode "$EPISODE" --output "$RUNNER_TEMP/pv-recheck"
+      - uses: actions/upload-artifact@v4
+        if: success()
+        with:
+          name: PV-Preflight-${{ matrix.episode }}
+          path: ${{ runner.temp }}/pv-recheck/
+          retention-days: 7
+          if-no-files-found: error

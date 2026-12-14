@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "brand": "Perilvote",
+  "brand_slug": "perilvote",
+  "video_id": "PV_105_the_mountain_that_demands_payment",
+  "story_id": "PV_105_the_mountain_that_demands_payment",
+  "sequence": 105,
+  "source_number": 105,
+  "internal_title": "The Mountain That Demands Payment",
+  "language": "en",
+  "category": "interactive fiction",
+  "hook": "Every object made from your city’s gold has started crawling toward the mountains.",
+  "summary": "Every object made from your city’s gold has started crawling toward the mountains. Jewelry slides across tables. Coins disappear from locked vaults.",
+  "keywords": [
+    "The Mountain That Demands Payment",
+    "Fantasy economy",
+    "interactive dilemma"
+  ],
+  "part": 1,
+  "total_parts": 1,
+  "approved": false,
+  "ai_generated": true,
+  "commercial_content": false,
+  "id_status": "provisional_source_number_not_reconciled",
+  "status": "unapproved_preflight",
+  "decision": {
+    "question": "WHAT WOULD YOU DO?",
+    "choices": [
+      "Return all the gold immediately.",
+      "Close the mines permanently.",
+      "Negotiate gradual repayment."
+    ]
+  },
+  "show_outcome": false,
+  "hashtags": [
+    "#Perilvote",
+    "#InteractiveStory",
+    "#MoralDilemma",
+    "#DarkFantasy"
+  ],
+  "instagram": {
+    "caption": "Every object made from your city’s gold has started crawling toward the mountains. Where would you draw the line? Vote A, B or C and explain why.",
+    "hashtags": [
+      "#Perilvote",
+      "#InteractiveStory",
+      "#MoralDilemma",
+      "#DarkFantasy"
+    ],
+    "pinned_comment": "A, B or C — which cost could you live with?",
+    "cover_text": "THE MOUNTAIN THAT DEMANDS PAYMENT"
+  },
+  "tiktok": {
+    "caption": "Every object made from your city’s gold has started crawling toward the mountains. Your decision: A, B or C?",
+    "hashtags": [
+      "#Perilvote",
+      "#InteractiveStory",
+      "#MoralDilemma",
+      "#DarkFantasy"
+    ],
+    "pinned_comment": "Explain your choice.",
+    "cover_text": "THE MOUNTAIN THAT DEMANDS PAYMENT"
+  },
+  "youtube": {
+    "title": "The Mountain That Demands Payment — What Would You Do?",
+    "description": "Every object made from your city’s gold has started crawling toward the mountains. Jewelry slides across tables. Coins disappear from locked vaults.\n\nAn original fictional interactive dilemma. Choose A, B or C and explain your decision.\n#Perilvote #InteractiveStory #MoralDilemma #DarkFantasy",
+    "hashtags": [
+      "#Perilvote",
+      "#InteractiveStory",
+      "#MoralDilemma",
+      "#DarkFantasy"
+    ],
+    "search_tags": [
+      "The Mountain That Demands Payment",
+      "Perilvote",
+      "Fantasy economy"
+    ],
+    "pinned_comment": "Which option would you choose?",
+    "category": "Entertainment"
+  },
+  "instagram_caption": "Every object made from your city’s gold has started crawling toward the mountains. Where would you draw the line? Vote A, B or C and explain why.",
+  "tiktok_caption": "Every object made from your city’s gold has started crawling toward the mountains. Your decision: A, B or C?",
+  "youtube_title": "The Mountain That Demands Payment — What Would You Do?",
+  "youtube_description": "Every object made from your city’s gold has started crawling toward the mountains. Jewelry slides across tables. Coins disappear from locked vaults.\n\nAn original fictional interactive dilemma. Choose A, B or C and explain your decision.\n#Perilvote #InteractiveStory #MoralDilemma #DarkFantasy"
+}

@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "brand": "Perilvote",
+  "brand_slug": "perilvote",
+  "video_id": "PV_95_the_factory_of_dreams",
+  "story_id": "PV_95_the_factory_of_dreams",
+  "sequence": 95,
+  "source_number": 95,
+  "internal_title": "The Factory of Dreams",
+  "language": "en",
+  "category": "interactive fiction",
+  "hook": "Your nightmares are making someone millions.",
+  "summary": "Your nightmares are making someone millions. A company pays volunteers to record their dreams. You joined to escape poverty.",
+  "keywords": [
+    "The Factory of Dreams",
+    "Privacy thriller",
+    "interactive dilemma"
+  ],
+  "part": 1,
+  "total_parts": 1,
+  "approved": false,
+  "ai_generated": true,
+  "commercial_content": false,
+  "id_status": "provisional_source_number_not_reconciled",
+  "status": "unapproved_preflight",
+  "decision": {
+    "question": "WHAT WOULD YOU DO?",
+    "choices": [
+      "Expose the company’s recordings.",
+      "Organize a volunteer boycott.",
+      "Negotiate shared royalties."
+    ]
+  },
+  "show_outcome": false,
+  "hashtags": [
+    "#Perilvote",
+    "#InteractiveStory",
+    "#MoralDilemma",
+    "#Thriller"
+  ],
+  "instagram": {
+    "caption": "Your nightmares are making someone millions. Who would you protect? Vote A, B or C and explain why.",
+    "hashtags": [
+      "#Perilvote",
+      "#InteractiveStory",
+      "#MoralDilemma",
+      "#Thriller"
+    ],
+    "pinned_comment": "A, B or C — which cost could you live with?",
+    "cover_text": "THE FACTORY OF DREAMS"
+  },
+  "tiktok": {
+    "caption": "Your nightmares are making someone millions. Your decision: A, B or C?",
+    "hashtags": [
+      "#Perilvote",
+      "#InteractiveStory",
+      "#MoralDilemma",
+      "#Thriller"
+    ],
+    "pinned_comment": "Explain your choice.",
+    "cover_text": "THE FACTORY OF DREAMS"
+  },
+  "youtube": {
+    "title": "The Factory of Dreams — What Would You Do?",
+    "description": "Your nightmares are making someone millions. A company pays volunteers to record their dreams. You joined to escape poverty.\n\nAn original fictional interactive dilemma. Choose A, B or C and explain your decision.\n#Perilvote #InteractiveStory #MoralDilemma #Thriller",
+    "hashtags": [
+      "#Perilvote",
+      "#InteractiveStory",
+      "#MoralDilemma",
+      "#Thriller"
+    ],
+    "search_tags": [
+      "The Factory of Dreams",
+      "Perilvote",
+      "Privacy thriller"
+    ],
+    "pinned_comment": "Which option would you choose?",
+    "category": "Entertainment"
+  },
+  "instagram_caption": "Your nightmares are making someone millions. Who would you protect? Vote A, B or C and explain why.",
+  "tiktok_caption": "Your nightmares are making someone millions. Your decision: A, B or C?",
+  "youtube_title": "The Factory of Dreams — What Would You Do?",
+  "youtube_description": "Your nightmares are making someone millions. A company pays volunteers to record their dreams. You joined to escape poverty.\n\nAn original fictional interactive dilemma. Choose A, B or C and explain your decision.\n#Perilvote #InteractiveStory #MoralDilemma #Thriller"
+}

@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "brand": "Perilvote",
+  "brand_slug": "perilvote",
+  "video_id": "PV_98_the_city_built_on_a_graveyard",
+  "story_id": "PV_98_the_city_built_on_a_graveyard",
+  "sequence": 98,
+  "source_number": 98,
+  "internal_title": "The City Built on a Graveyard",
+  "language": "en",
+  "category": "interactive fiction",
+  "hook": "An earthquake exposes thousands of graves beneath your city’s streets.",
+  "summary": "An earthquake exposes thousands of graves beneath your city’s streets. That night, the dead begin appearing in people’s homes. They aren’t attacking anyone.",
+  "keywords": [
+    "The City Built on a Graveyard",
+    "Historical supernatural mystery",
+    "interactive dilemma"
+  ],
+  "part": 1,
+  "total_parts": 1,
+  "approved": false,
+  "ai_generated": true,
+  "commercial_content": false,
+  "id_status": "provisional_source_number_not_reconciled",
+  "status": "unapproved_preflight",
+  "decision": {
+    "question": "WHAT WOULD YOU DO?",
+    "choices": [
+      "Publish every surviving record.",
+      "Build an anonymous memorial.",
+      "Reveal the victims’ identities only."
+    ]
+  },
+  "show_outcome": false,
+  "hashtags": [
+    "#Perilvote",
+    "#InteractiveStory",
+    "#MoralDilemma",
+    "#DarkFantasy"
+  ],
+  "instagram": {
+    "caption": "An earthquake exposes thousands of graves beneath your city’s streets. Which responsibility comes first? Vote A, B or C and explain why.",
+    "hashtags": [
+      "#Perilvote",
+      "#InteractiveStory",
+      "#MoralDilemma",
+      "#DarkFantasy"
+    ],
+    "pinned_comment": "A, B or C — which cost could you live with?",
+    "cover_text": "THE CITY BUILT ON A GRAVEYARD"
+  },
+  "tiktok": {
+    "caption": "An earthquake exposes thousands of graves beneath your city’s streets. Your decision: A, B or C?",
+    "hashtags": [
+      "#Perilvote",
+      "#InteractiveStory",
+      "#MoralDilemma",
+      "#DarkFantasy"
+    ],
+    "pinned_comment": "Explain your choice.",
+    "cover_text": "THE CITY BUILT ON A GRAVEYARD"
+  },
+  "youtube": {
+    "title": "The City Built on a Graveyard — What Would You Do?",
+    "description": "An earthquake exposes thousands of graves beneath your city’s streets. That night, the dead begin appearing in people’s homes. They aren’t attacking anyone.\n\nAn original fictional interactive dilemma. Choose A, B or C and explain your decision.\n#Perilvote #InteractiveStory #MoralDilemma #DarkFantasy",
+    "hashtags": [
+      "#Perilvote",
+      "#InteractiveStory",
+      "#MoralDilemma",
+      "#DarkFantasy"
+    ],
+    "search_tags": [
+      "The City Built on a Graveyard",
+      "Perilvote",
+      "Historical supernatural mystery"
+    ],
+    "pinned_comment": "Which option would you choose?",
+    "category": "Entertainment"
+  },
+  "instagram_caption": "An earthquake exposes thousands of graves beneath your city’s streets. Which responsibility comes first? Vote A, B or C and explain why.",
+  "tiktok_caption": "An earthquake exposes thousands of graves beneath your city’s streets. Your decision: A, B or C?",
+  "youtube_title": "The City Built on a Graveyard — What Would You Do?",
+  "youtube_description": "An earthquake exposes thousands of graves beneath your city’s streets. That night, the dead begin appearing in people’s homes. They aren’t attacking anyone.\n\nAn original fictional interactive dilemma. Choose A, B or C and explain your decision.\n#Perilvote #InteractiveStory #MoralDilemma #DarkFantasy"
+}

@@ -1,0 +1,153 @@
+{
+  "episode_id": "PV_54_the_crown_of_obedience",
+  "brand": "perilvote",
+  "internal_title": "The Crown of Obedience",
+  "source_number": 54,
+  "genre": "Dark fantasy · Moral dilemma",
+  "narration": "Every soldier in your kingdom must obey whoever wears the crown.\nToday, you inherit it.\nYou discover that your father's greatest military victories weren't voluntary.\nHis soldiers were magically forced to fight.\nThey couldn't even refuse suicidal orders.\nDestroying the crown would restore their freedom.\nBut an enemy army is approaching, and thousands of exhausted soldiers want to abandon their posts.\nYou could use the crown for one final defense.\nAn ancient ritual could instead transfer its authority to an elected council, although the enchantment would survive.\nYour soldiers are kneeling.\nNot one chose to.",
+  "decision": {
+    "question": "WHAT WOULD YOU DO?",
+    "choices": [
+      "Destroy the crown immediately.",
+      "Use it for one final battle.",
+      "Transfer its power to a council."
+    ]
+  },
+  "duration": 42,
+  "characters": [
+    {
+      "id": "character_1",
+      "description": "new monarch — charcoal royal cloak"
+    },
+    {
+      "id": "character_2",
+      "description": "father — former monarch in archival relief"
+    },
+    {
+      "id": "character_3",
+      "description": "soldier captain — worn armor"
+    },
+    {
+      "id": "character_4",
+      "description": "soldier ranks — helmeted"
+    },
+    {
+      "id": "character_5",
+      "description": "council members"
+    }
+  ],
+  "story_beats": [
+    {
+      "text": "Every soldier in your kingdom must obey whoever wears the crown.",
+      "description": "Crown on throne's pedestal; rows of armored soldiers halt in synchrony at a raised royal hand.",
+      "environment": "throne_hall",
+      "camera_brief": "Extreme low angle",
+      "sound": [
+        {
+          "at": 0.15,
+          "cue": "metal"
+        }
+      ]
+    },
+    {
+      "text": "Today, you inherit it.",
+      "description": "Attendant places crown above monarch's head; monarch accepts carefully, then notices soldiers' rigid poses.",
+      "environment": "throne_hall",
+      "camera_brief": "Medium",
+      "sound": []
+    },
+    {
+      "text": "You discover that your father's greatest military victories weren't voluntary.",
+      "description": "Unroll campaign record beside father's portrait and a magical oath seal; monarch reads with growing concern.",
+      "environment": "royal_archive",
+      "camera_brief": "Evidence insert",
+      "sound": [
+        {
+          "at": 0.15,
+          "cue": "tick"
+        }
+      ]
+    },
+    {
+      "text": "His soldiers were magically forced to fight.",
+      "description": "Archival relief animates into soldiers stepping forward under crown-linked red threads; symbolic, not actual new battle.",
+      "environment": "royal_archive",
+      "camera_brief": "Memory tableau",
+      "sound": []
+    },
+    {
+      "text": "They couldn't even refuse suicidal orders.",
+      "description": "One soldier in remembered tableau attempts to lower weapon, but his arm is pulled back upright; no self-harm depicted.",
+      "environment": "royal_archive",
+      "camera_brief": "Reaction",
+      "sound": []
+    },
+    {
+      "text": "Destroying the crown would restore their freedom.",
+      "description": "Monarch turns crown toward ceremonial anvil; broken-crown inscription explains release, no destruction.",
+      "environment": "throne_hall",
+      "camera_brief": "Macro",
+      "sound": [
+        {
+          "at": 0.15,
+          "cue": "metal"
+        }
+      ]
+    },
+    {
+      "text": "But an enemy army is approaching, and thousands of exhausted soldiers want to abandon their posts.",
+      "description": "Distant enemy banners approach beyond fortress; tired defenders lower shoulders and look toward city gates.",
+      "environment": "castle_rampart",
+      "camera_brief": "Wide",
+      "sound": [
+        {
+          "at": 0.15,
+          "cue": "motor"
+        }
+      ]
+    },
+    {
+      "text": "You could use the crown for one final defense.",
+      "description": "Monarch studies crown and defense map; never issues command.",
+      "environment": "throne_hall",
+      "camera_brief": "Close-up",
+      "sound": []
+    },
+    {
+      "text": "An ancient ritual could instead transfer its authority to an elected council, although the enchantment would survive.",
+      "description": "Ritual scroll depicts crown authority passing to multiple elected seats with binding symbol remaining intact.",
+      "environment": "council_chamber",
+      "camera_brief": "Over shoulder",
+      "sound": [
+        {
+          "at": 0.15,
+          "cue": "tick"
+        }
+      ]
+    },
+    {
+      "text": "Your soldiers are kneeling.",
+      "description": "Ranks kneel in sequence as magical compulsion glows subtly around the crown; no camera shake.",
+      "environment": "throne_hall",
+      "camera_brief": "Wide",
+      "sound": []
+    },
+    {
+      "text": "Not one chose to.",
+      "description": "Captain's reluctant face and clenched hand; monarch looks at the crown in silence.",
+      "environment": "throne_hall",
+      "camera_brief": "Close-up",
+      "sound": []
+    }
+  ],
+  "environment": "throne_hall",
+  "required_environments": [
+    "throne_hall",
+    "royal_archive",
+    "castle_rampart",
+    "council_chamber"
+  ],
+  "visual_instructions": "Author original native Canvas sets, character rigs and assets for this exact story. Do not use relay-room fallback. Use corrected rig motion and socket contacts; obey hazard red palette, progressive reveals, 7-second equal voting card. Do not render until missing native sets are implemented.",
+  "preproduction_status": "blocked_missing_native_assets",
+  "approved": false
+}

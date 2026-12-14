@@ -1,0 +1,185 @@
+{
+  "timing_source": "provisional word-count estimate at 165 words/min; not Kokoro aligned",
+  "duration": 43,
+  "decision_start": 36,
+  "shots": [
+    {
+      "shot": 1,
+      "start": 0,
+      "end": 3.3333333333333335,
+      "environment": "future_vision",
+      "camera": "Wide silhouette",
+      "narration": "You've already watched every soldier under your command die.",
+      "action": "Dream tableau of abandoned helmets and empty formation, no bodies or gore; commander reaches toward fading silhouettes.",
+      "sound": [],
+      "status": "requires_native_asset_and_scene_implementation"
+    },
+    {
+      "shot": 2,
+      "start": 3.3333333333333335,
+      "end": 3.7,
+      "environment": "field_quarters",
+      "camera": "Hard cut",
+      "narration": "Tomorrow.",
+      "action": "Commander wakes abruptly, looks at date on bedside clock; breath catches.",
+      "sound": [
+        {
+          "at": 0.15,
+          "cue": "tick"
+        }
+      ],
+      "status": "requires_native_asset_and_scene_implementation"
+    },
+    {
+      "shot": 3,
+      "start": 3.7,
+      "end": 7.433333333333334,
+      "environment": "field_quarters",
+      "camera": "Match cut",
+      "narration": "Whenever you fall asleep, you experience the following day's events.",
+      "action": "Closed eyes and next-day calendar overlay establish repeating ability, not actual future choice.",
+      "sound": [],
+      "status": "requires_native_asset_and_scene_implementation"
+    },
+    {
+      "shot": 4,
+      "start": 7.433333333333334,
+      "end": 11.133333333333333,
+      "environment": "future_vision",
+      "camera": "Evidence-style montage",
+      "narration": "Tonight, you discover that your planned offensive ends in disaster.",
+      "action": "Fictional distant battlefield flashes, empty formation and ruined equipment; no operational map or attack detail.",
+      "sound": [
+        {
+          "at": 0.15,
+          "cue": "metal"
+        }
+      ],
+      "status": "requires_native_asset_and_scene_implementation"
+    },
+    {
+      "shot": 5,
+      "start": 11.133333333333333,
+      "end": 13.366666666666667,
+      "environment": "command_post",
+      "camera": "Two-shot",
+      "narration": "You request permission to cancel it.",
+      "action": "Commander slides cancellation request to superior; correct hand contact.",
+      "sound": [],
+      "status": "requires_native_asset_and_scene_implementation"
+    },
+    {
+      "shot": 6,
+      "start": 13.366666666666667,
+      "end": 14.466666666666667,
+      "environment": "command_post",
+      "camera": "Close-up",
+      "narration": "Your commander refuses.",
+      "action": "Superior returns request stamped denied; protagonist recoils slightly.",
+      "sound": [
+        {
+          "at": 0.15,
+          "cue": "tick"
+        }
+      ],
+      "status": "requires_native_asset_and_scene_implementation"
+    },
+    {
+      "shot": 7,
+      "start": 14.466666666666667,
+      "end": 17.066666666666666,
+      "environment": "field_quarters",
+      "camera": "Tight reaction",
+      "narration": "Then you remember something from the vision.",
+      "action": "Commander notices civilian evacuation schedule beside dream notes; eyes widen.",
+      "sound": [],
+      "status": "requires_native_asset_and_scene_implementation"
+    },
+    {
+      "shot": 8,
+      "start": 17.066666666666666,
+      "end": 21.533333333333335,
+      "environment": "future_vision",
+      "camera": "Distant wide",
+      "narration": "Your soldiers' attack prevents the enemy from reaching a civilian evacuation convoy.",
+      "action": "Symbolic defensive silhouettes and civilian convoy separated by landscape; no tactical movement or positions detailed.",
+      "sound": [],
+      "status": "requires_native_asset_and_scene_implementation"
+    },
+    {
+      "shot": 9,
+      "start": 21.533333333333335,
+      "end": 25.233333333333334,
+      "environment": "evacuation_staging",
+      "camera": "Medium-wide",
+      "narration": "Retreating would save your troops but expose thousands of families.",
+      "action": "Families board buses carrying bags; commander views headcount on neutral record, no hypothetical attack outcome.",
+      "sound": [],
+      "status": "requires_native_asset_and_scene_implementation"
+    },
+    {
+      "shot": 10,
+      "start": 25.233333333333334,
+      "end": 32.3,
+      "environment": "command_post",
+      "camera": "Over shoulder",
+      "narration": "Changing the battle plan might protect both groups, but your prediction only shows what happens under the original orders.",
+      "action": "Original orders beside blank alternative sheet; only original bears vision marker, no operational plan shown.",
+      "sound": [],
+      "status": "requires_native_asset_and_scene_implementation"
+    },
+    {
+      "shot": 11,
+      "start": 32.3,
+      "end": 34.5,
+      "environment": "field_quarters",
+      "camera": "Tracking medium",
+      "narration": "Your soldiers are preparing their equipment.",
+      "action": "Soldiers fasten packs and check clothing; routine preparation, no weapon details.",
+      "sound": [
+        {
+          "at": 0.15,
+          "cue": "metal"
+        }
+      ],
+      "status": "requires_native_asset_and_scene_implementation"
+    },
+    {
+      "shot": 12,
+      "start": 34.5,
+      "end": 36,
+      "environment": "field_quarters",
+      "camera": "Close-up",
+      "narration": "They trust you completely.",
+      "action": "Soldier offers reassuring nod to commander; commander holds unopened orders, uncertain.",
+      "sound": [],
+      "status": "requires_native_asset_and_scene_implementation"
+    },
+    {
+      "shot": 13,
+      "start": 36,
+      "end": 43,
+      "environment": "field_quarters",
+      "camera": "Stable cinematic decision composition",
+      "action": "Maintain the unresolved final pose and subtle environmental movement. Display all three choices simultaneously, equal typography and emphasis, wrap long text; no outcome.",
+      "decision": {
+        "question": "WHAT WOULD YOU DO?",
+        "choices": [
+          "Follow the original orders.",
+          "Withdraw and protect your soldiers.",
+          "Change the plan. Risk everyone."
+        ]
+      },
+      "sound": [],
+      "status": "requires_visual_QA"
+    }
+  ],
+  "review_note": "Fictional war and supernatural prediction. Keep battle imagery symbolic/non-graphic; avoid tactical operational details. Evacuation stakes must be clear before vote. No new plan selected.",
+  "blocking_missing_environments": [
+    "future_vision",
+    "field_quarters",
+    "command_post",
+    "evacuation_staging"
+  ],
+  "choice_length_blockers": []
+}

@@ -1,0 +1,697 @@
+{
+  "episode_id": "PV_65_the_animals_at_your_door",
+  "brand": "perilvote",
+  "title": "The Animals at Your Door",
+  "duration": 46,
+  "characters": [
+    {
+      "id": "c0",
+      "description": "farmer — work jacket"
+    },
+    {
+      "id": "c1",
+      "description": "partner — civilian coat"
+    },
+    {
+      "id": "c2",
+      "description": "official — uniform"
+    }
+  ],
+  "shots": [
+    {
+      "start": 0,
+      "end": 2.8,
+      "environment": "farm_field",
+      "transition": "cut",
+      "camera": {
+        "preset": "wide"
+      },
+      "assets": [
+        {
+          "id": "animal_herd"
+        }
+      ],
+      "actors": [
+        {
+          "id": "c0",
+          "action": "look"
+        }
+      ],
+      "caption": {
+        "text": "Ten thousand animals are approaching your farm."
+      },
+      "sound": [],
+      "effects": [],
+      "visual": {
+        "asset": "animal_herd",
+        "label": "",
+        "layout": "wide",
+        "intensity": 0.38,
+        "side": -1
+      },
+      "source_direction": "Show animal herd in farm field to communicate: Ten thousand animals are approaching your farm."
+    },
+    {
+      "start": 2.8,
+      "end": 4.433333333333334,
+      "environment": "wildfire_ridge",
+      "transition": "cut",
+      "camera": {
+        "preset": "wide"
+      },
+      "assets": [
+        {
+          "id": "wildfire"
+        }
+      ],
+      "actors": [
+        {
+          "id": "c0",
+          "action": "look"
+        }
+      ],
+      "caption": {
+        "text": "They're escaping a wildfire."
+      },
+      "sound": [],
+      "effects": [],
+      "visual": {
+        "asset": "wildfire",
+        "label": "",
+        "layout": "wide",
+        "intensity": 0.38,
+        "side": 1
+      },
+      "source_direction": "Show wildfire in wildfire ridge to communicate: They're escaping a wildfire."
+    },
+    {
+      "start": 4.433333333333334,
+      "end": 10.066666666666666,
+      "environment": "farm_field",
+      "transition": "cut",
+      "camera": {
+        "preset": "wide"
+      },
+      "assets": [
+        {
+          "id": "migration_map"
+        }
+      ],
+      "actors": [
+        {
+          "id": "c0",
+          "action": "point"
+        }
+      ],
+      "caption": {
+        "text": "Your land contains the only remaining passage between the mountains and a protected valley."
+      },
+      "sound": [],
+      "effects": [],
+      "visual": {
+        "asset": "migration_map",
+        "label": "",
+        "layout": "wide",
+        "intensity": 0.38,
+        "side": -1
+      },
+      "source_direction": "Show migration map in farm field to communicate: Your land contains the only remaining passage between the mountains and a protected valley."
+    },
+    {
+      "start": 10.066666666666666,
+      "end": 12.466666666666667,
+      "environment": "farm_fence",
+      "transition": "cut",
+      "camera": {
+        "preset": "wide"
+      },
+      "assets": [
+        {
+          "id": "herd_fence"
+        }
+      ],
+      "actors": [
+        {
+          "id": "c0",
+          "action": "look"
+        }
+      ],
+      "caption": {
+        "text": "But your fences block their migration."
+      },
+      "sound": [
+        {
+          "at": 0.12,
+          "cue": "metal"
+        }
+      ],
+      "effects": [],
+      "visual": {
+        "asset": "herd_fence",
+        "label": "",
+        "layout": "wide",
+        "intensity": 0.38,
+        "side": 1
+      },
+      "source_direction": "Show herd fence in farm fence to communicate: But your fences block their migration."
+    },
+    {
+      "start": 12.466666666666667,
+      "end": 16.5,
+      "environment": "farm_field",
+      "transition": "cut",
+      "camera": {
+        "preset": "wide"
+      },
+      "assets": [
+        {
+          "id": "crop_rows"
+        }
+      ],
+      "actors": [
+        {
+          "id": "c0",
+          "action": "look"
+        }
+      ],
+      "caption": {
+        "text": "Opening them would allow the animals to cross your crops."
+      },
+      "sound": [],
+      "effects": [],
+      "visual": {
+        "asset": "crop_rows",
+        "label": "",
+        "layout": "wide",
+        "intensity": 0.38,
+        "side": -1
+      },
+      "source_direction": "Show crop rows in farm field to communicate: Opening them would allow the animals to cross your crops."
+    },
+    {
+      "start": 16.5,
+      "end": 19.3,
+      "environment": "farm_kitchen",
+      "transition": "cut",
+      "camera": {
+        "preset": "macro"
+      },
+      "assets": [
+        {
+          "id": "paper"
+        }
+      ],
+      "actors": [
+        {
+          "id": "c0",
+          "action": "hold"
+        }
+      ],
+      "caption": {
+        "text": "You borrowed everything to plant those fields."
+      },
+      "sound": [
+        {
+          "at": 0.12,
+          "cue": "tick"
+        }
+      ],
+      "effects": [],
+      "visual": {
+        "asset": "paper",
+        "label": "FARM LOAN",
+        "layout": "macro",
+        "intensity": 0.38,
+        "side": 1
+      },
+      "source_direction": "Show paper in farm kitchen to communicate: You borrowed everything to plant those fields."
+    },
+    {
+      "start": 19.3,
+      "end": 22.1,
+      "environment": "farm_kitchen",
+      "transition": "cut",
+      "camera": {
+        "preset": "medium"
+      },
+      "assets": [
+        {
+          "id": "ledger"
+        }
+      ],
+      "actors": [
+        {
+          "id": "c0",
+          "action": "hold"
+        },
+        {
+          "id": "c1",
+          "action": "hold"
+        }
+      ],
+      "caption": {
+        "text": "Losing the harvest could bankrupt your family."
+      },
+      "sound": [],
+      "effects": [],
+      "visual": {
+        "asset": "ledger",
+        "label": "HARVEST / DEBT",
+        "layout": "medium",
+        "intensity": 0.38,
+        "side": -1
+      },
+      "source_direction": "Show ledger in farm kitchen to communicate: Losing the harvest could bankrupt your family."
+    },
+    {
+      "start": 22.1,
+      "end": 26.133333333333333,
+      "environment": "farm_kitchen",
+      "transition": "cut",
+      "camera": {
+        "preset": "macro"
+      },
+      "assets": [
+        {
+          "id": "migration_map"
+        }
+      ],
+      "actors": [
+        {
+          "id": "c0",
+          "action": "point"
+        },
+        {
+          "id": "c2",
+          "action": "point"
+        }
+      ],
+      "caption": {
+        "text": "The authorities offer to redirect the animals through neighboring farmland."
+      },
+      "sound": [],
+      "effects": [],
+      "visual": {
+        "asset": "migration_map",
+        "label": "ALTERNATE ROUTE",
+        "layout": "macro",
+        "intensity": 0.38,
+        "side": 1
+      },
+      "source_direction": "Show migration map in farm kitchen to communicate: The authorities offer to redirect the animals through neighboring farmland."
+    },
+    {
+      "start": 26.133333333333333,
+      "end": 30.166666666666668,
+      "environment": "neighbor_fields",
+      "transition": "cut",
+      "camera": {
+        "preset": "wide"
+      },
+      "assets": [
+        {
+          "id": "crop_rows"
+        }
+      ],
+      "actors": [
+        {
+          "id": "c0",
+          "action": "look"
+        },
+        {
+          "id": "c2",
+          "action": "look"
+        }
+      ],
+      "caption": {
+        "text": "That would transfer the damage to dozens of smaller farmers."
+      },
+      "sound": [],
+      "effects": [],
+      "visual": {
+        "asset": "crop_rows",
+        "label": "",
+        "layout": "wide",
+        "intensity": 0.38,
+        "side": -1
+      },
+      "source_direction": "Show crop rows in neighbor fields to communicate: That would transfer the damage to dozens of smaller farmers."
+    },
+    {
+      "start": 30.166666666666668,
+      "end": 36.6,
+      "environment": "farm_field",
+      "transition": "cut",
+      "camera": {
+        "preset": "wide"
+      },
+      "assets": [
+        {
+          "id": "harvester"
+        }
+      ],
+      "actors": [
+        {
+          "id": "c0",
+          "action": "look"
+        }
+      ],
+      "caption": {
+        "text": "You could harvest early and clear a passage, but the herd might arrive before you finish."
+      },
+      "sound": [
+        {
+          "at": 0.12,
+          "cue": "motor"
+        }
+      ],
+      "effects": [],
+      "visual": {
+        "asset": "harvester",
+        "label": "",
+        "layout": "wide",
+        "intensity": 0.38,
+        "side": 1
+      },
+      "source_direction": "Show harvester in farm field to communicate: You could harvest early and clear a passage, but the herd might arrive before you finish."
+    },
+    {
+      "start": 36.6,
+      "end": 39,
+      "environment": "farm_fence",
+      "transition": "cut",
+      "camera": {
+        "preset": "wide"
+      },
+      "assets": [
+        {
+          "id": "herd_fence"
+        }
+      ],
+      "actors": [
+        {
+          "id": "c0",
+          "action": "look"
+        }
+      ],
+      "caption": {
+        "text": "The first animals reach your fence."
+      },
+      "sound": [
+        {
+          "at": 0.12,
+          "cue": "metal"
+        }
+      ],
+      "effects": [],
+      "visual": {
+        "asset": "herd_fence",
+        "label": "",
+        "layout": "wide",
+        "intensity": 0.38,
+        "side": -1
+      },
+      "source_direction": "Show herd fence in farm fence to communicate: The first animals reach your fence."
+    },
+    {
+      "start": 39,
+      "end": 46,
+      "environment": "farm_fence",
+      "transition": "cut",
+      "camera": {
+        "preset": "decision"
+      },
+      "assets": [
+        {
+          "id": "herd_fence"
+        }
+      ],
+      "actors": [
+        {
+          "id": "c0",
+          "action": "look"
+        }
+      ],
+      "caption": {
+        "text": ""
+      },
+      "sound": [],
+      "effects": [],
+      "visual": {
+        "asset": "herd_fence",
+        "label": "",
+        "layout": "wide",
+        "intensity": 0.38,
+        "side": -1
+      },
+      "source_direction": "Show herd fence in farm fence to communicate: The first animals reach your fence."
+    }
+  ],
+  "decision": {
+    "question": "WHAT WOULD YOU DO?",
+    "choices": [
+      "Open your farm immediately.",
+      "Accept the alternative route.",
+      "Harvest early. Risk the delay."
+    ]
+  },
+  "native_compiler": "perilvote_production_v1",
+  "registry": {
+    "worlds": {
+      "tv_archive": {
+        "family": "gallery",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "film_archive"
+      },
+      "renovation_house": {
+        "family": "home",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "renovation"
+      },
+      "studio_street": {
+        "family": "city",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "studio_street"
+      },
+      "child_bedroom": {
+        "family": "home",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "child_room"
+      },
+      "tv_control": {
+        "family": "office",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "broadcast_wall"
+      },
+      "enchanted_gate": {
+        "family": "landscape",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "enchanted_gate"
+      },
+      "monster_valley": {
+        "family": "landscape",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "monster_valley"
+      },
+      "healer_room": {
+        "family": "ward",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "healer_room"
+      },
+      "aqueduct": {
+        "family": "corridor",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "aqueduct"
+      },
+      "wedding_hall": {
+        "family": "palace",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "wedding_hall"
+      },
+      "palace_garden": {
+        "family": "landscape",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "palace_garden"
+      },
+      "treaty_chamber": {
+        "family": "palace",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "treaty_chamber"
+      },
+      "wedding_square": {
+        "family": "city",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "wedding_square"
+      },
+      "simulation_lab": {
+        "family": "lab",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "simulation_lab"
+      },
+      "virtual_cell": {
+        "family": "corridor",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "virtual_cell"
+      },
+      "home_entry": {
+        "family": "home",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "home_entry"
+      },
+      "policy_office": {
+        "family": "office",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "policy_office"
+      },
+      "release_yard": {
+        "family": "landscape",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "release_yard"
+      },
+      "farm_field": {
+        "family": "landscape",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "farm_field"
+      },
+      "wildfire_ridge": {
+        "family": "landscape",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "wildfire_ridge"
+      },
+      "farm_fence": {
+        "family": "landscape",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "farm_fence"
+      },
+      "farm_kitchen": {
+        "family": "home",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "farm_kitchen"
+      },
+      "neighbor_fields": {
+        "family": "landscape",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "neighbor_fields"
+      },
+      "voice_studio": {
+        "family": "vault",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "voice_studio"
+      },
+      "ad_street": {
+        "family": "city",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "ad_street"
+      },
+      "school_corridor": {
+        "family": "corridor",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "school_corridor"
+      },
+      "legal_office": {
+        "family": "office",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "legal_office"
+      },
+      "lighthouse_cliff": {
+        "family": "landscape",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "lighthouse_cliff"
+      },
+      "sea_cliff": {
+        "family": "landscape",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "sea_cliff"
+      },
+      "keeper_cottage": {
+        "family": "home",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "keeper_cottage"
+      },
+      "lamp_room": {
+        "family": "vault",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "lamp_room"
+      },
+      "career_school": {
+        "family": "office",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "career_school"
+      },
+      "art_room": {
+        "family": "home",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "art_room"
+      },
+      "pain_lab": {
+        "family": "lab",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "pain_lab"
+      },
+      "boardroom": {
+        "family": "office",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "boardroom"
+      },
+      "construction_site": {
+        "family": "landscape",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "construction_site"
+      },
+      "housing_estate": {
+        "family": "city",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "housing_estate"
+      },
+      "design_workshop": {
+        "family": "warehouse",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "design_workshop"
+      },
+      "hospital_room": {
+        "family": "ward",
+        "light": "#5f6267",
+        "dark": "#2d333b",
+        "feature": "bedside"
+      }
+    }
+  }
+}

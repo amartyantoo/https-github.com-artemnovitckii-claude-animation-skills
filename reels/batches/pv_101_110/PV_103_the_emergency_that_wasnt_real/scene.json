@@ -1,0 +1,739 @@
+{
+  "episode_id": "PV_103_the_emergency_that_wasnt_real",
+  "brand": "perilvote",
+  "title": "The Emergency That Wasn’t Real",
+  "duration": 47,
+  "characters": [
+    {
+      "id": "c0",
+      "description": "investigator — officer"
+    },
+    {
+      "id": "c1",
+      "description": "emergency director — uniform"
+    },
+    {
+      "id": "c2",
+      "description": "resident — civilian coat"
+    }
+  ],
+  "shots": [
+    {
+      "start": 0,
+      "end": 3.2333333333333334,
+      "environment": "evacuation_street",
+      "transition": "cut",
+      "camera": {
+        "preset": "wide"
+      },
+      "assets": [
+        {
+          "id": "emergency_alert"
+        }
+      ],
+      "actors": [
+        {
+          "id": "c0",
+          "action": "point"
+        }
+      ],
+      "caption": {
+        "text": "Your city survived a disaster that never happened."
+      },
+      "sound": [
+        {
+          "at": 0.12,
+          "cue": "relay"
+        }
+      ],
+      "effects": [],
+      "visual": {
+        "asset": "emergency_alert",
+        "label": "",
+        "layout": "wide",
+        "intensity": 0.34,
+        "side": -1
+      },
+      "source_direction": "Show emergency alert in evacuation street for Your city survived a disaster that never happened."
+    },
+    {
+      "start": 3.2333333333333334,
+      "end": 7.266666666666667,
+      "environment": "evacuation_street",
+      "transition": "cut",
+      "camera": {
+        "preset": "tracking"
+      },
+      "assets": [
+        {
+          "id": "quiet_group"
+        }
+      ],
+      "actors": [],
+      "caption": {
+        "text": "Emergency services evacuated thousands after receiving a catastrophic earthquake warning."
+      },
+      "sound": [],
+      "effects": [],
+      "visual": {
+        "asset": "quiet_group",
+        "label": "",
+        "layout": "tracking",
+        "intensity": 0.34,
+        "side": 1
+      },
+      "source_direction": "Show quiet group in evacuation street for Emergency services evacuated thousands after receiving a catastrophic earthquake warning."
+    },
+    {
+      "start": 7.266666666666667,
+      "end": 11.733333333333333,
+      "environment": "evacuation_office",
+      "transition": "cut",
+      "camera": {
+        "preset": "macro"
+      },
+      "assets": [
+        {
+          "id": "emergency_alert"
+        }
+      ],
+      "actors": [
+        {
+          "id": "c0",
+          "action": "look"
+        },
+        {
+          "id": "c1",
+          "action": "look"
+        }
+      ],
+      "caption": {
+        "text": "But you discover the warning was fabricated by the emergency director."
+      },
+      "sound": [
+        {
+          "at": 0.12,
+          "cue": "relay"
+        }
+      ],
+      "effects": [],
+      "visual": {
+        "asset": "emergency_alert",
+        "label": "SIMULATED ALERT",
+        "layout": "macro",
+        "intensity": 0.34,
+        "side": -1
+      },
+      "source_direction": "Show emergency alert in evacuation office for But you discover the warning was fabricated by the emergency director."
+    },
+    {
+      "start": 11.733333333333333,
+      "end": 15.766666666666667,
+      "environment": "evacuation_office",
+      "transition": "cut",
+      "camera": {
+        "preset": "over"
+      },
+      "assets": [
+        {
+          "id": "evacuation_board"
+        }
+      ],
+      "actors": [
+        {
+          "id": "c0",
+          "action": "point"
+        }
+      ],
+      "caption": {
+        "text": "He wanted to expose weaknesses in the city’s evacuation system."
+      },
+      "sound": [],
+      "effects": [],
+      "visual": {
+        "asset": "evacuation_board",
+        "label": "",
+        "layout": "over",
+        "intensity": 0.34,
+        "side": 1
+      },
+      "source_direction": "Show evacuation board in evacuation office for He wanted to expose weaknesses in the city’s evacuation system."
+    },
+    {
+      "start": 15.766666666666667,
+      "end": 21.4,
+      "environment": "evacuation_office",
+      "transition": "cut",
+      "camera": {
+        "preset": "macro"
+      },
+      "assets": [
+        {
+          "id": "evacuation_board"
+        }
+      ],
+      "actors": [
+        {
+          "id": "c0",
+          "action": "look"
+        }
+      ],
+      "caption": {
+        "text": "The exercise revealed problems that could cost thousands of lives during a real earthquake."
+      },
+      "sound": [],
+      "effects": [],
+      "visual": {
+        "asset": "evacuation_board",
+        "label": "BOTTLENECKS",
+        "layout": "macro",
+        "intensity": 0.34,
+        "side": -1
+      },
+      "source_direction": "Show evacuation board in evacuation office for The exercise revealed problems that could cost thousands of lives during a real earthquake."
+    },
+    {
+      "start": 21.4,
+      "end": 24.633333333333333,
+      "environment": "hospital_room",
+      "transition": "cut",
+      "camera": {
+        "preset": "medium"
+      },
+      "assets": [
+        {
+          "id": "med_kit"
+        }
+      ],
+      "actors": [
+        {
+          "id": "c2",
+          "action": "point"
+        }
+      ],
+      "caption": {
+        "text": "Unfortunately, several people were injured during the evacuation."
+      },
+      "sound": [],
+      "effects": [],
+      "visual": {
+        "asset": "med_kit",
+        "label": "",
+        "layout": "medium",
+        "intensity": 0.34,
+        "side": 1
+      },
+      "source_direction": "Show med kit in hospital room for Unfortunately, several people were injured during the evacuation."
+    },
+    {
+      "start": 24.633333333333333,
+      "end": 29.1,
+      "environment": "evacuation_office",
+      "transition": "cut",
+      "camera": {
+        "preset": "macro"
+      },
+      "assets": [
+        {
+          "id": "emergency_alert"
+        }
+      ],
+      "actors": [
+        {
+          "id": "c0",
+          "action": "look"
+        }
+      ],
+      "caption": {
+        "text": "Exposing his deception could permanently damage public trust in emergency warnings."
+      },
+      "sound": [
+        {
+          "at": 0.12,
+          "cue": "relay"
+        }
+      ],
+      "effects": [],
+      "visual": {
+        "asset": "emergency_alert",
+        "label": "PUBLIC TRUST",
+        "layout": "macro",
+        "intensity": 0.34,
+        "side": -1
+      },
+      "source_direction": "Show emergency alert in evacuation office for Exposing his deception could permanently damage public trust in emergency warnings."
+    },
+    {
+      "start": 29.1,
+      "end": 31.933333333333334,
+      "environment": "evacuation_office",
+      "transition": "cut",
+      "camera": {
+        "preset": "macro"
+      },
+      "assets": [
+        {
+          "id": "paper"
+        }
+      ],
+      "actors": [
+        {
+          "id": "c0",
+          "action": "hold"
+        }
+      ],
+      "caption": {
+        "text": "Concealing it would deny those victims accountability."
+      },
+      "sound": [
+        {
+          "at": 0.12,
+          "cue": "metal"
+        }
+      ],
+      "effects": [],
+      "visual": {
+        "asset": "paper",
+        "label": "INJURY REPORT",
+        "layout": "macro",
+        "intensity": 0.34,
+        "side": 1
+      },
+      "source_direction": "Show paper in evacuation office for Concealing it would deny those victims accountability."
+    },
+    {
+      "start": 31.933333333333334,
+      "end": 37.166666666666664,
+      "environment": "evacuation_office",
+      "transition": "cut",
+      "camera": {
+        "preset": "macro"
+      },
+      "assets": [
+        {
+          "id": "paper"
+        }
+      ],
+      "actors": [
+        {
+          "id": "c0",
+          "action": "hold"
+        }
+      ],
+      "caption": {
+        "text": "You could release the findings while referring his conduct to a confidential investigation."
+      },
+      "sound": [
+        {
+          "at": 0.12,
+          "cue": "metal"
+        }
+      ],
+      "effects": [],
+      "visual": {
+        "asset": "paper",
+        "label": "CONFIDENTIAL REVIEW",
+        "layout": "macro",
+        "intensity": 0.34,
+        "side": -1
+      },
+      "source_direction": "Show paper in evacuation office for You could release the findings while referring his conduct to a confidential investigation."
+    },
+    {
+      "start": 37.166666666666664,
+      "end": 40,
+      "environment": "evacuation_office",
+      "transition": "cut",
+      "camera": {
+        "preset": "medium"
+      },
+      "assets": [
+        {
+          "id": "emergency_alert"
+        }
+      ],
+      "actors": [
+        {
+          "id": "c0",
+          "action": "point"
+        }
+      ],
+      "caption": {
+        "text": "Another earthquake warning is being tested tomorrow."
+      },
+      "sound": [
+        {
+          "at": 0.12,
+          "cue": "relay"
+        }
+      ],
+      "effects": [],
+      "visual": {
+        "asset": "emergency_alert",
+        "label": "NEXT TEST",
+        "layout": "medium",
+        "intensity": 0.34,
+        "side": 1
+      },
+      "source_direction": "Show emergency alert in evacuation office for Another earthquake warning is being tested tomorrow."
+    },
+    {
+      "start": 40,
+      "end": 47,
+      "environment": "evacuation_office",
+      "transition": "cut",
+      "camera": {
+        "preset": "decision"
+      },
+      "assets": [
+        {
+          "id": "emergency_alert"
+        }
+      ],
+      "actors": [
+        {
+          "id": "c0",
+          "action": "look"
+        }
+      ],
+      "caption": {
+        "text": ""
+      },
+      "sound": [],
+      "effects": [],
+      "visual": {
+        "asset": "emergency_alert",
+        "label": "NEXT TEST",
+        "layout": "wide",
+        "intensity": 0.34,
+        "side": 1
+      },
+      "source_direction": "Show emergency alert in evacuation office for Another earthquake warning is being tested tomorrow."
+    }
+  ],
+  "decision": {
+    "question": "WHAT WOULD YOU DO?",
+    "choices": [
+      "Expose the fabricated emergency.",
+      "Conceal it. Implement the reforms.",
+      "Request a confidential investigation."
+    ]
+  },
+  "native_compiler": "perilvote_production_v1",
+  "registry": {
+    "worlds": {
+      "spirit_bridge": {
+        "family": "landscape",
+        "feature": "spirit_bridge",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "bridge_underpass": {
+        "family": "landscape",
+        "feature": "bridge_underpass",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "bridge_works": {
+        "family": "landscape",
+        "feature": "bridge_works",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "ancient_archive": {
+        "family": "vault",
+        "feature": "ancient_archive",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "silent_street": {
+        "family": "city",
+        "feature": "silent_street",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "subterranean_tunnel": {
+        "family": "corridor",
+        "feature": "subterranean_tunnel",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "evacuation_office": {
+        "family": "office",
+        "feature": "evacuation_office",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "rescue_harbor": {
+        "family": "landscape",
+        "feature": "rescue_harbor",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "silent_factory": {
+        "family": "warehouse",
+        "feature": "silent_factory",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "debt_lab": {
+        "family": "lab",
+        "feature": "debt_lab",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "neighbor_home": {
+        "family": "home",
+        "feature": "neighbor_home",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "debt_office": {
+        "family": "office",
+        "feature": "debt_office",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "passenger_ship": {
+        "family": "corridor",
+        "feature": "passenger_ship",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "ship_medbay": {
+        "family": "lab",
+        "feature": "ship_medbay",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "ship_bridge": {
+        "family": "office",
+        "feature": "ship_bridge",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "dream_cinema": {
+        "family": "gallery",
+        "feature": "dream_cinema",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "dream_lab": {
+        "family": "lab",
+        "feature": "dream_lab",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "volunteer_home": {
+        "family": "home",
+        "feature": "volunteer_home",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "dream_office": {
+        "family": "office",
+        "feature": "dream_office",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "winter_granary": {
+        "family": "warehouse",
+        "feature": "winter_granary",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "burned_fields": {
+        "family": "landscape",
+        "feature": "burned_fields",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "enemy_village": {
+        "family": "landscape",
+        "feature": "enemy_village",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "medieval_council": {
+        "family": "palace",
+        "feature": "medieval_council",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "clock_workshop": {
+        "family": "home",
+        "feature": "clock_workshop",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "grave_street": {
+        "family": "city",
+        "feature": "grave_street",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "memorial_square": {
+        "family": "landscape",
+        "feature": "memorial_square",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "lunar_surface": {
+        "family": "landscape",
+        "feature": "lunar_surface",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "lunar_habitat": {
+        "family": "lab",
+        "feature": "lunar_habitat",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "prison_meeting": {
+        "family": "corridor",
+        "feature": "prison_meeting",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "polling_hall": {
+        "family": "office",
+        "feature": "polling_hall",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "election_office": {
+        "family": "office",
+        "feature": "election_office",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "aid_warehouse": {
+        "family": "warehouse",
+        "feature": "winter_granary",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "giant_village": {
+        "family": "landscape",
+        "feature": "giant_village",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "mountain_pass": {
+        "family": "landscape",
+        "feature": "mountain_pass",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "sealed_archive": {
+        "family": "vault",
+        "feature": "ancient_archive",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "field_tent": {
+        "family": "tent",
+        "feature": "briefing",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "medieval_square": {
+        "family": "landscape",
+        "feature": "medieval_square",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "evacuation_street": {
+        "family": "city",
+        "feature": "silent_street",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "hospital_room": {
+        "family": "ward",
+        "feature": "bedside",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "river_village": {
+        "family": "landscape",
+        "feature": "river_village",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "river_valley": {
+        "family": "landscape",
+        "feature": "river_valley",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "royal_treasury": {
+        "family": "vault",
+        "feature": "royal_treasury",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "mountain_mine": {
+        "family": "landscape",
+        "feature": "mountain_mine",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "wrecked_coast": {
+        "family": "landscape",
+        "feature": "rescue_harbor",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "rescue_office": {
+        "family": "office",
+        "feature": "evacuation_office",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "virtual_cell": {
+        "family": "corridor",
+        "feature": "virtual_cell",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "home_entry": {
+        "family": "home",
+        "feature": "home_entry",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "sacred_temple": {
+        "family": "palace",
+        "feature": "sacred_temple",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "reconstruction_lab": {
+        "family": "lab",
+        "feature": "reconstruction_lab",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "restricted_archive": {
+        "family": "vault",
+        "feature": "restricted_archive",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "forgotten_street": {
+        "family": "city",
+        "feature": "forgotten_street",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "broadcast_tower": {
+        "family": "office",
+        "feature": "broadcast_tower",
+        "light": "#51545a",
+        "dark": "#25272d"
+      }
+    }
+  }
+}

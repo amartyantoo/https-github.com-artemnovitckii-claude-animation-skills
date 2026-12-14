@@ -1,0 +1,34 @@
+{
+  "episode_id": "PV_108_the_fire_that_judges_you",
+  "brand": "perilvote",
+  "internal_title": "The Fire That Judges You",
+  "source_number": 108,
+  "genre": "Fantasy justice",
+  "narration": "A sacred flame has never burned an innocent person.\nYour kingdom uses it to determine guilt.\nToday, a young soldier steps inside.\nThe flame burns him.\nBut you discover he caused someone’s death while protecting a village from attackers.\nThe flame detects responsibility for death.\nIt cannot distinguish murder from self-defense.\nFor centuries, your kingdom has misunderstood its power.\nEnding the ritual would undermine thousands of previous convictions.\nContinuing would condemn people whose circumstances the flame cannot understand.\nYou could retain it as evidence while requiring ordinary trials.\nThe soldier is waiting for your verdict.",
+  "decision": {
+    "question": "WHAT WOULD YOU DO?",
+    "choices": [
+      "Abolish the sacred trial.",
+      "Keep the traditional judgment.",
+      "Require human trials alongside it."
+    ]
+  },
+  "characters": [
+    {
+      "id": "c0",
+      "description": "judge — royal uniform"
+    },
+    {
+      "id": "c1",
+      "description": "young soldier — uniform"
+    },
+    {
+      "id": "c2",
+      "description": "villager — civilian coat"
+    }
+  ],
+  "story_beats": [],
+  "dialogue": [],
+  "visual_instructions": "Original externally supplied script. Native cinematic candidate. No outcome. All three options simultaneous seven seconds.",
+  "approved": false
+}

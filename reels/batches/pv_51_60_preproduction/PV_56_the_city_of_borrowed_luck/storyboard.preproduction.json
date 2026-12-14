@@ -1,0 +1,185 @@
+{
+  "timing_source": "provisional word-count estimate at 165 words/min; not Kokoro aligned",
+  "duration": 43,
+  "decision_start": 36,
+  "shots": [
+    {
+      "shot": 1,
+      "start": 0,
+      "end": 4.366666666666666,
+      "environment": "apartment",
+      "camera": "Macro",
+      "narration": "Every lucky event in your life has been stolen from someone else.",
+      "action": "Antique coin rotates between fingers, reflected opposite fortune motifs in dark glass.",
+      "sound": [
+        {
+          "at": 0.15,
+          "cue": "metal"
+        }
+      ],
+      "status": "requires_native_asset_and_scene_implementation"
+    },
+    {
+      "shot": 2,
+      "start": 4.366666666666666,
+      "end": 6.9,
+      "environment": "apartment",
+      "camera": "Medium",
+      "narration": "You discover this after winning the lottery.",
+      "action": "Owner stares at winning ticket and coin as hidden markings catch red light; expression changes from relief to worry.",
+      "sound": [
+        {
+          "at": 0.15,
+          "cue": "tick"
+        }
+      ],
+      "status": "requires_native_asset_and_scene_implementation"
+    },
+    {
+      "shot": 3,
+      "start": 6.9,
+      "end": 11.633333333333333,
+      "environment": "antique_shop",
+      "camera": "Evidence close-up",
+      "narration": "An antique coin you've carried since childhood transfers good fortune to its owner.",
+      "action": "Dealer compares coin to old ledger diagram of one fortune moving between people; owner holds coin still.",
+      "sound": [],
+      "status": "requires_native_asset_and_scene_implementation"
+    },
+    {
+      "shot": 4,
+      "start": 11.633333333333333,
+      "end": 12.733333333333333,
+      "environment": "memory_office",
+      "camera": "Match cut",
+      "narration": "Your financial success.",
+      "action": "Owner receives signed contract at office desk; symbolic opposite ledger mark appears, no fabricated specific victim.",
+      "sound": [],
+      "status": "requires_native_asset_and_scene_implementation"
+    },
+    {
+      "shot": 5,
+      "start": 12.733333333333333,
+      "end": 14.9,
+      "environment": "memory_hospital",
+      "camera": "Medium",
+      "narration": "Your miraculous recovery from an accident.",
+      "action": "Owner sits up recovering in hospital, bandage visible; non-graphic memory.",
+      "sound": [],
+      "status": "requires_native_asset_and_scene_implementation"
+    },
+    {
+      "shot": 6,
+      "start": 14.9,
+      "end": 17.1,
+      "environment": "memory_hospital",
+      "camera": "Intimate wide",
+      "narration": "Even your daughter's survival during childbirth.",
+      "action": "Newborn wrapped in blanket held by mother; owner reaches for tiny hand.",
+      "sound": [],
+      "status": "requires_native_asset_and_scene_implementation"
+    },
+    {
+      "shot": 7,
+      "start": 17.1,
+      "end": 19.633333333333333,
+      "environment": "apartment",
+      "camera": "Layered reflection",
+      "narration": "Somewhere, other people suffered the opposite fortune.",
+      "action": "Mirror-like symbolic montage of unknown people facing loss; do not specify unsupported victims or outcomes.",
+      "sound": [
+        {
+          "at": 0.15,
+          "cue": "tick"
+        }
+      ],
+      "status": "requires_native_asset_and_scene_implementation"
+    },
+    {
+      "shot": 8,
+      "start": 19.633333333333333,
+      "end": 22.166666666666668,
+      "environment": "antique_shop",
+      "camera": "Macro",
+      "narration": "Destroying the coin would stop future transfers.",
+      "action": "Coin held over an unlit crucible beside ledger showing future transfer ceasing; no action taken.",
+      "sound": [
+        {
+          "at": 0.15,
+          "cue": "metal"
+        }
+      ],
+      "status": "requires_native_asset_and_scene_implementation"
+    },
+    {
+      "shot": 9,
+      "start": 22.166666666666668,
+      "end": 24.733333333333334,
+      "environment": "antique_shop",
+      "camera": "Over shoulder",
+      "narration": "But its previous victims would receive nothing.",
+      "action": "Dealer points to earlier entries unchanged beneath future stop symbol.",
+      "sound": [],
+      "status": "requires_native_asset_and_scene_implementation"
+    },
+    {
+      "shot": 10,
+      "start": 24.733333333333334,
+      "end": 28.366666666666667,
+      "environment": "apartment",
+      "camera": "Profile",
+      "narration": "Returning their stolen luck requires surrendering the benefits you've accumulated.",
+      "action": "Owner studies house key, contract and family photo beside coin; hand pulls back.",
+      "sound": [],
+      "status": "requires_native_asset_and_scene_implementation"
+    },
+    {
+      "shot": 11,
+      "start": 28.366666666666667,
+      "end": 32.733333333333334,
+      "environment": "apartment",
+      "camera": "Desk insert",
+      "narration": "You could also use your fortune to compensate the people you identify.",
+      "action": "Open list of possible recipients and compensation documents; no payments initiated.",
+      "sound": [],
+      "status": "requires_native_asset_and_scene_implementation"
+    },
+    {
+      "shot": 12,
+      "start": 32.733333333333334,
+      "end": 36,
+      "environment": "apartment",
+      "camera": "Close-up",
+      "narration": "However, not every loss can be repaired with money.",
+      "action": "Owner looks at daughter's photograph and an unidentified memorial symbol; coin rests untouched.",
+      "sound": [],
+      "status": "requires_native_asset_and_scene_implementation"
+    },
+    {
+      "shot": 13,
+      "start": 36,
+      "end": 43,
+      "environment": "apartment",
+      "camera": "Stable cinematic decision composition",
+      "action": "Maintain the unresolved final pose and subtle environmental movement. Display all three choices simultaneously, equal typography and emphasis, wrap long text; no outcome.",
+      "decision": {
+        "question": "WHAT WOULD YOU DO?",
+        "choices": [
+          "Destroy the coin. Keep your gains.",
+          "Return the stolen fortune.",
+          "Compensate its victims yourself."
+        ]
+      },
+      "sound": [],
+      "status": "requires_visual_QA"
+    }
+  ],
+  "review_note": "Supernatural transfer premise. The meaning of surrendering accrued benefits is deliberately uncertain; do not imply daughter must die unless the script states it. No gambling promotion.",
+  "blocking_missing_environments": [
+    "apartment",
+    "antique_shop",
+    "memory_office",
+    "memory_hospital"
+  ],
+  "choice_length_blockers": []
+}

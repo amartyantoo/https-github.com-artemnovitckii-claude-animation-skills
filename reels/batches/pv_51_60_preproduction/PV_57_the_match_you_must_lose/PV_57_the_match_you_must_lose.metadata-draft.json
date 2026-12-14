@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "brand": "Perilvote",
+  "brand_slug": "perilvote",
+  "video_id": "PV_57_the_match_you_must_lose",
+  "story_id": "PV_57_the_match_you_must_lose",
+  "sequence": 57,
+  "source_number": 57,
+  "internal_title": "The Match You Must Lose",
+  "language": "en",
+  "category": "interactive fiction",
+  "hook": "Winning tonight's championship could destroy your younger brother.",
+  "summary": "Your championship is hours away, and your brother has put everything at risk. Would you protect him or your integrity?",
+  "keywords": [
+    "The Match You Must Lose",
+    "Sports Dilemma",
+    "Family Loyalty",
+    "Ethical Choice",
+    "interactive dilemma"
+  ],
+  "part": 1,
+  "total_parts": 1,
+  "approved": false,
+  "ai_generated": true,
+  "commercial_content": false,
+  "id_status": "provisional_source_number_not_reconciled",
+  "status": "preproduction_draft_not_publishable",
+  "hashtags": [
+    "#Perilvote",
+    "#SportsDilemma",
+    "#FamilyLoyalty",
+    "#EthicalChoice"
+  ],
+  "instagram": {
+    "caption": "Your championship is hours away, and your brother has put everything at risk. Would you protect him or your integrity? Vote A, B or C and explain why.",
+    "hashtags": [
+      "#Perilvote",
+      "#SportsDilemma",
+      "#FamilyLoyalty",
+      "#EthicalChoice"
+    ],
+    "pinned_comment": "A, B or C — which cost could you live with?",
+    "cover_text": "WIN OR PROTECT HIM?"
+  },
+  "tiktok": {
+    "caption": "The crowd wants you to win. Your brother needs you to lose. A, B or C?",
+    "hashtags": [
+      "#Perilvote",
+      "#SportsDilemma",
+      "#FamilyLoyalty",
+      "#EthicalChoice"
+    ],
+    "pinned_comment": "Vote and explain your reason.",
+    "cover_text": "WIN OR PROTECT HIM?"
+  },
+  "youtube": {
+    "title": "Would You Lose a Championship to Protect Your Brother?",
+    "description": "Your championship is hours away, and your brother has put everything at risk. Would you protect him or your integrity?\n\nChoose A, B or C and explain your decision in the comments. An original fictional interactive dilemma.\n#Perilvote #SportsDilemma #FamilyLoyalty #EthicalChoice",
+    "hashtags": [
+      "#Perilvote",
+      "#SportsDilemma",
+      "#FamilyLoyalty",
+      "#EthicalChoice"
+    ],
+    "search_tags": [
+      "The Match You Must Lose",
+      "Perilvote",
+      "SportsDilemma",
+      "FamilyLoyalty",
+      "EthicalChoice"
+    ],
+    "pinned_comment": "Which option would you choose, and why?",
+    "category": "Entertainment"
+  },
+  "instagram_caption": "Your championship is hours away, and your brother has put everything at risk. Would you protect him or your integrity? Vote A, B or C and explain why.",
+  "tiktok_caption": "The crowd wants you to win. Your brother needs you to lose. A, B or C?",
+  "youtube_title": "Would You Lose a Championship to Protect Your Brother?",
+  "youtube_description": "Your championship is hours away, and your brother has put everything at risk. Would you protect him or your integrity?\n\nChoose A, B or C and explain your decision in the comments. An original fictional interactive dilemma.\n#Perilvote #SportsDilemma #FamilyLoyalty #EthicalChoice"
+}

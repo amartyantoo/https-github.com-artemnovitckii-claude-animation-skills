@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "brand": "Perilvote",
+  "brand_slug": "perilvote",
+  "video_id": "PV_51_the_second_sunrise",
+  "story_id": "PV_51_the_second_sunrise",
+  "sequence": 51,
+  "source_number": 51,
+  "internal_title": "The Second Sunrise",
+  "language": "en",
+  "category": "interactive fiction",
+  "hook": "You have one chance to undo your daughter's death.",
+  "summary": "You can undo one tragedy, but doing so may erase a miracle. Which future would you choose?",
+  "keywords": [
+    "The Second Sunrise",
+    "Time Travel",
+    "Family Dilemma",
+    "Science Fiction",
+    "interactive dilemma"
+  ],
+  "part": 1,
+  "total_parts": 1,
+  "approved": false,
+  "ai_generated": true,
+  "commercial_content": false,
+  "id_status": "provisional_source_number_not_reconciled",
+  "status": "preproduction_draft_not_publishable",
+  "hashtags": [
+    "#Perilvote",
+    "#TimeTravel",
+    "#FamilyDilemma",
+    "#ScienceFiction"
+  ],
+  "instagram": {
+    "caption": "You can undo one tragedy, but doing so may erase a miracle. Which future would you choose? Vote A, B or C and explain why.",
+    "hashtags": [
+      "#Perilvote",
+      "#TimeTravel",
+      "#FamilyDilemma",
+      "#ScienceFiction"
+    ],
+    "pinned_comment": "A, B or C — which cost could you live with?",
+    "cover_text": "ONE CHANCE. TWO CHILDREN."
+  },
+  "tiktok": {
+    "caption": "One machine. Two children. Ten minutes you can never take back. A, B or C?",
+    "hashtags": [
+      "#Perilvote",
+      "#TimeTravel",
+      "#FamilyDilemma",
+      "#ScienceFiction"
+    ],
+    "pinned_comment": "Vote and explain your reason.",
+    "cover_text": "ONE CHANCE. TWO CHILDREN."
+  },
+  "youtube": {
+    "title": "Would You Reverse Time to Save Your Daughter?",
+    "description": "You can undo one tragedy, but doing so may erase a miracle. Which future would you choose?\n\nChoose A, B or C and explain your decision in the comments. An original fictional interactive dilemma.\n#Perilvote #TimeTravel #FamilyDilemma #ScienceFiction",
+    "hashtags": [
+      "#Perilvote",
+      "#TimeTravel",
+      "#FamilyDilemma",
+      "#ScienceFiction"
+    ],
+    "search_tags": [
+      "The Second Sunrise",
+      "Perilvote",
+      "TimeTravel",
+      "FamilyDilemma",
+      "ScienceFiction"
+    ],
+    "pinned_comment": "Which option would you choose, and why?",
+    "category": "Entertainment"
+  },
+  "instagram_caption": "You can undo one tragedy, but doing so may erase a miracle. Which future would you choose? Vote A, B or C and explain why.",
+  "tiktok_caption": "One machine. Two children. Ten minutes you can never take back. A, B or C?",
+  "youtube_title": "Would You Reverse Time to Save Your Daughter?",
+  "youtube_description": "You can undo one tragedy, but doing so may erase a miracle. Which future would you choose?\n\nChoose A, B or C and explain your decision in the comments. An original fictional interactive dilemma.\n#Perilvote #TimeTravel #FamilyDilemma #ScienceFiction"
+}

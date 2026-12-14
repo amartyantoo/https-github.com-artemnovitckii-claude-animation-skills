@@ -1,0 +1,41 @@
+name: Reels integration contract
+on:
+  push:
+    branches: [reels-production]
+    paths:
+      - 'reels/**'
+      - '.github/workflows/reels-integration-check.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  contract:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate profiles and stage native references
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 reels/prepare_episode.py --check
+          OUT="$RUNNER_TEMP/reels-test"
+          python3 reels/prepare_episode.py --brand whyomaly --engine zach-d-films --id TEST_WHY --output "$OUT"
+          python3 reels/prepare_episode.py --brand clue_after_dark --engine low-poly --id TEST_CAD --output "$OUT"
+          python3 reels/prepare_episode.py --brand perilvote --engine stick-figure --id TEST_PV --output "$OUT"
+          python3 - "$OUT" <<'PY'
+          import json, sys
+          from pathlib import Path
+          root = Path(sys.argv[1])
+          for folder in root.iterdir():
+              p = json.loads((folder / "episode_plan.json").read_text())
+              assert p["status"] == "NOT_RENDERED_NOT_PUBLISHABLE"
+              assert p["profile"]["parts"] == 1
+              assert not p["publishing"]["auto_publish"]
+              assert (folder / "native_reference" / p["native_entry"]).is_file()
+              assert not list(folder.rglob("*.mp4"))
+          assert len(list(root.iterdir())) == 3
+          PY
+          if python3 reels/prepare_episode.py --brand whyomaly --engine zach-d-films --id TEST_WHY --output "$OUT"; then
+            echo "Unexpected overwrite"; exit 1
+          fi

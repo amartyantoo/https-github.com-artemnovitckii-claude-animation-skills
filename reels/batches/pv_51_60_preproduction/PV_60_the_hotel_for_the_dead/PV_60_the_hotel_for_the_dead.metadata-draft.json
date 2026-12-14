@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "brand": "Perilvote",
+  "brand_slug": "perilvote",
+  "video_id": "PV_60_the_hotel_for_the_dead",
+  "story_id": "PV_60_the_hotel_for_the_dead",
+  "sequence": 60,
+  "source_number": 60,
+  "internal_title": "The Hotel for the Dead",
+  "language": "en",
+  "category": "interactive fiction",
+  "hook": "Your dead daughter is waiting inside a hotel room.",
+  "summary": "One last visit with someone you lost. But time is not the same on both sides of the door.",
+  "keywords": [
+    "The Hotel for the Dead",
+    "Supernatural Horror",
+    "Grief Dilemma",
+    "Emotional Story",
+    "interactive dilemma"
+  ],
+  "part": 1,
+  "total_parts": 1,
+  "approved": false,
+  "ai_generated": true,
+  "commercial_content": false,
+  "id_status": "provisional_source_number_not_reconciled",
+  "status": "preproduction_draft_not_publishable",
+  "hashtags": [
+    "#Perilvote",
+    "#SupernaturalHorror",
+    "#GriefDilemma",
+    "#EmotionalStory"
+  ],
+  "instagram": {
+    "caption": "One last visit with someone you lost. But time is not the same on both sides of the door. Vote A, B or C and explain why.",
+    "hashtags": [
+      "#Perilvote",
+      "#SupernaturalHorror",
+      "#GriefDilemma",
+      "#EmotionalStory"
+    ],
+    "pinned_comment": "A, B or C — which cost could you live with?",
+    "cover_text": "SHE WAITED 17 YEARS"
+  },
+  "tiktok": {
+    "caption": "Your daughter has waited seventeen years for a goodbye you weren't ready to say. A, B or C?",
+    "hashtags": [
+      "#Perilvote",
+      "#SupernaturalHorror",
+      "#GriefDilemma",
+      "#EmotionalStory"
+    ],
+    "pinned_comment": "Vote and explain your reason.",
+    "cover_text": "SHE WAITED 17 YEARS"
+  },
+  "youtube": {
+    "title": "Would You Stay in a Hotel Between Life and Death?",
+    "description": "One last visit with someone you lost. But time is not the same on both sides of the door.\n\nChoose A, B or C and explain your decision in the comments. An original fictional interactive dilemma.\n#Perilvote #SupernaturalHorror #GriefDilemma #EmotionalStory",
+    "hashtags": [
+      "#Perilvote",
+      "#SupernaturalHorror",
+      "#GriefDilemma",
+      "#EmotionalStory"
+    ],
+    "search_tags": [
+      "The Hotel for the Dead",
+      "Perilvote",
+      "SupernaturalHorror",
+      "GriefDilemma",
+      "EmotionalStory"
+    ],
+    "pinned_comment": "Which option would you choose, and why?",
+    "category": "Entertainment"
+  },
+  "instagram_caption": "One last visit with someone you lost. But time is not the same on both sides of the door. Vote A, B or C and explain why.",
+  "tiktok_caption": "Your daughter has waited seventeen years for a goodbye you weren't ready to say. A, B or C?",
+  "youtube_title": "Would You Stay in a Hotel Between Life and Death?",
+  "youtube_description": "One last visit with someone you lost. But time is not the same on both sides of the door.\n\nChoose A, B or C and explain your decision in the comments. An original fictional interactive dilemma.\n#Perilvote #SupernaturalHorror #GriefDilemma #EmotionalStory"
+}

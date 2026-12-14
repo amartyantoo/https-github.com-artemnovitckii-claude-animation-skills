@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "brand": "Perilvote",
+  "brand_slug": "perilvote",
+  "video_id": "PV_102_the_promise_you_cannot_break",
+  "story_id": "PV_102_the_promise_you_cannot_break",
+  "sequence": 102,
+  "source_number": 102,
+  "internal_title": "The Promise You Cannot Break",
+  "language": "en",
+  "category": "interactive fiction",
+  "hook": "Breaking a promise will permanently cost you your voice.",
+  "summary": "Breaking a promise will permanently cost you your voice. That’s the law of magic in your kingdom. Years ago, you promised your dying commander to protect a sealed military archive.",
+  "keywords": [
+    "The Promise You Cannot Break",
+    "Magical military mystery",
+    "interactive dilemma"
+  ],
+  "part": 1,
+  "total_parts": 1,
+  "approved": false,
+  "ai_generated": true,
+  "commercial_content": false,
+  "id_status": "provisional_source_number_not_reconciled",
+  "status": "unapproved_preflight",
+  "decision": {
+    "question": "WHAT WOULD YOU DO?",
+    "choices": [
+      "Release the archive. Lose your voice.",
+      "Request a royal investigation.",
+      "Reconstruct the truth indirectly."
+    ]
+  },
+  "show_outcome": false,
+  "hashtags": [
+    "#Perilvote",
+    "#InteractiveStory",
+    "#MoralDilemma",
+    "#DarkFantasy"
+  ],
+  "instagram": {
+    "caption": "Breaking a promise will permanently cost you your voice. Which responsibility comes first? Vote A, B or C and explain why.",
+    "hashtags": [
+      "#Perilvote",
+      "#InteractiveStory",
+      "#MoralDilemma",
+      "#DarkFantasy"
+    ],
+    "pinned_comment": "A, B or C — which cost could you live with?",
+    "cover_text": "THE PROMISE YOU CANNOT BREAK"
+  },
+  "tiktok": {
+    "caption": "Breaking a promise will permanently cost you your voice. Your decision: A, B or C?",
+    "hashtags": [
+      "#Perilvote",
+      "#InteractiveStory",
+      "#MoralDilemma",
+      "#DarkFantasy"
+    ],
+    "pinned_comment": "Explain your choice.",
+    "cover_text": "THE PROMISE YOU CANNOT BREAK"
+  },
+  "youtube": {
+    "title": "The Promise You Cannot Break — What Would You Do?",
+    "description": "Breaking a promise will permanently cost you your voice. That’s the law of magic in your kingdom. Years ago, you promised your dying commander to protect a sealed military archive.\n\nAn original fictional interactive dilemma. Choose A, B or C and explain your decision.\n#Perilvote #InteractiveStory #MoralDilemma #DarkFantasy",
+    "hashtags": [
+      "#Perilvote",
+      "#InteractiveStory",
+      "#MoralDilemma",
+      "#DarkFantasy"
+    ],
+    "search_tags": [
+      "The Promise You Cannot Break",
+      "Perilvote",
+      "Magical military mystery"
+    ],
+    "pinned_comment": "Which option would you choose?",
+    "category": "Entertainment"
+  },
+  "instagram_caption": "Breaking a promise will permanently cost you your voice. Which responsibility comes first? Vote A, B or C and explain why.",
+  "tiktok_caption": "Breaking a promise will permanently cost you your voice. Your decision: A, B or C?",
+  "youtube_title": "The Promise You Cannot Break — What Would You Do?",
+  "youtube_description": "Breaking a promise will permanently cost you your voice. That’s the law of magic in your kingdom. Years ago, you promised your dying commander to protect a sealed military archive.\n\nAn original fictional interactive dilemma. Choose A, B or C and explain your decision.\n#Perilvote #InteractiveStory #MoralDilemma #DarkFantasy"
+}

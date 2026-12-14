@@ -1,0 +1,184 @@
+{
+  "timing_source": "provisional word-count estimate at 165 words/min; not Kokoro aligned",
+  "duration": 43,
+  "decision_start": 36,
+  "shots": [
+    {
+      "shot": 1,
+      "start": 0,
+      "end": 2.533333333333333,
+      "environment": "plant_lab",
+      "camera": "Macro",
+      "narration": "A single seed could end world hunger.",
+      "action": "Seed in gloved palm, agricultural crisis report reflected behind it.",
+      "sound": [],
+      "status": "requires_native_asset_and_scene_implementation"
+    },
+    {
+      "shot": 2,
+      "start": 2.533333333333333,
+      "end": 4,
+      "environment": "plant_lab",
+      "camera": "Match cut",
+      "narration": "Or destroy agriculture forever.",
+      "action": "Controlled experiment with adjacent withering seedlings; label risk, no global outcome depicted.",
+      "sound": [
+        {
+          "at": 0.15,
+          "cue": "tick"
+        }
+      ],
+      "status": "requires_native_asset_and_scene_implementation"
+    },
+    {
+      "shot": 3,
+      "start": 4,
+      "end": 7.266666666666667,
+      "environment": "glacier_sample_site",
+      "camera": "Wide",
+      "narration": "You're studying an ancient plant discovered beneath a glacier.",
+      "action": "Research team retrieves sealed sample from ice excavation; non-procedural discovery shot.",
+      "sound": [
+        {
+          "at": 0.15,
+          "cue": "metal"
+        }
+      ],
+      "status": "requires_native_asset_and_scene_implementation"
+    },
+    {
+      "shot": 4,
+      "start": 7.266666666666667,
+      "end": 9.833333333333334,
+      "environment": "plant_lab",
+      "camera": "Time-lapse",
+      "narration": "It grows rapidly in extremely poor soil.",
+      "action": "Contained test plant sprouts and leaf growth accelerates beside visibly sparse soil, presented as fictional experiment.",
+      "sound": [],
+      "status": "requires_native_asset_and_scene_implementation"
+    },
+    {
+      "shot": 5,
+      "start": 9.833333333333334,
+      "end": 13.1,
+      "environment": "plant_lab",
+      "camera": "Insert",
+      "narration": "Its fruit contains nearly everything humans need to survive.",
+      "action": "Researcher cuts fictional fruit in lab and reviews hypothetical nutrient profile, no medical guarantee.",
+      "sound": [],
+      "status": "requires_native_asset_and_scene_implementation"
+    },
+    {
+      "shot": 6,
+      "start": 13.1,
+      "end": 18.166666666666668,
+      "environment": "plant_lab",
+      "camera": "Root cross-section",
+      "narration": "Then researchers discover its roots release chemicals that prevent competing plants from growing nearby.",
+      "action": "Transparent root chamber shows inhibitory zone and suppressed neighboring seedlings in test conditions.",
+      "sound": [
+        {
+          "at": 0.15,
+          "cue": "relay"
+        }
+      ],
+      "status": "requires_native_asset_and_scene_implementation"
+    },
+    {
+      "shot": 7,
+      "start": 18.166666666666668,
+      "end": 20.366666666666667,
+      "environment": "food_distribution",
+      "camera": "Wide",
+      "narration": "Releasing it could save starving communities.",
+      "action": "Food distribution queue and nearly empty warehouse; show stakes without sensational suffering.",
+      "sound": [],
+      "status": "requires_native_asset_and_scene_implementation"
+    },
+    {
+      "shot": 8,
+      "start": 20.366666666666667,
+      "end": 23.633333333333333,
+      "environment": "plant_lab",
+      "camera": "Simulation insert",
+      "narration": "But if it spreads uncontrollably, entire ecosystems could disappear.",
+      "action": "Model map depicts uncertain spread zones and native vegetation risk; not actual destruction.",
+      "sound": [
+        {
+          "at": 0.15,
+          "cue": "tick"
+        }
+      ],
+      "status": "requires_native_asset_and_scene_implementation"
+    },
+    {
+      "shot": 9,
+      "start": 23.633333333333333,
+      "end": 28,
+      "environment": "contained_greenhouse",
+      "camera": "Tracking shot",
+      "narration": "Contained farms offer a safer alternative, although production would be much slower.",
+      "action": "Sealed greenhouse rows with limited capacity; worker scans finite harvest bins.",
+      "sound": [
+        {
+          "at": 0.15,
+          "cue": "motor"
+        }
+      ],
+      "status": "requires_native_asset_and_scene_implementation"
+    },
+    {
+      "shot": 10,
+      "start": 28,
+      "end": 32.733333333333334,
+      "environment": "plant_lab",
+      "camera": "Medium",
+      "narration": "Scientists could modify the plant before distributing it, but that might take years.",
+      "action": "Assistant points to multiyear research timeline; botanist checks dwindling reserve counter.",
+      "sound": [],
+      "status": "requires_native_asset_and_scene_implementation"
+    },
+    {
+      "shot": 11,
+      "start": 32.733333333333334,
+      "end": 36,
+      "environment": "food_distribution",
+      "camera": "Close-up",
+      "narration": "Food reserves in several countries are already running out.",
+      "action": "Inventory shelf empties as last crates are loaded; cut back to botanist holding seed, uncommitted.",
+      "sound": [
+        {
+          "at": 0.15,
+          "cue": "metal"
+        }
+      ],
+      "status": "requires_native_asset_and_scene_implementation"
+    },
+    {
+      "shot": 12,
+      "start": 36,
+      "end": 43,
+      "environment": "food_distribution",
+      "camera": "Stable cinematic decision composition",
+      "action": "Maintain the unresolved final pose and subtle environmental movement. Display all three choices simultaneously, equal typography and emphasis, wrap long text; no outcome.",
+      "decision": {
+        "question": "WHAT WOULD YOU DO?",
+        "choices": [
+          "Release the plant immediately.",
+          "Grow it in contained farms.",
+          "Delay release for genetic research."
+        ]
+      },
+      "sound": [],
+      "status": "requires_visual_QA"
+    }
+  ],
+  "review_note": "Speculative plant, not a real scientific claim. Allelopathy is a real mechanism but global ecosystem destruction is a hypothetical risk, not certainty. Avoid actual propagation or modification instructions.",
+  "blocking_missing_environments": [
+    "plant_lab",
+    "glacier_sample_site",
+    "food_distribution",
+    "contained_greenhouse"
+  ],
+  "choice_length_blockers": []
+}

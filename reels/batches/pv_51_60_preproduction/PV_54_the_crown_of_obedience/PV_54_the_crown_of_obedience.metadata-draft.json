@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "brand": "Perilvote",
+  "brand_slug": "perilvote",
+  "video_id": "PV_54_the_crown_of_obedience",
+  "story_id": "PV_54_the_crown_of_obedience",
+  "sequence": 54,
+  "source_number": 54,
+  "internal_title": "The Crown of Obedience",
+  "language": "en",
+  "category": "interactive fiction",
+  "hook": "Every soldier in your kingdom must obey whoever wears the crown.",
+  "summary": "A crown can command every soldier without consent. Would you surrender that power when the kingdom needs defending?",
+  "keywords": [
+    "The Crown of Obedience",
+    "Dark Fantasy",
+    "Free Will",
+    "Moral Dilemma",
+    "interactive dilemma"
+  ],
+  "part": 1,
+  "total_parts": 1,
+  "approved": false,
+  "ai_generated": true,
+  "commercial_content": false,
+  "id_status": "provisional_source_number_not_reconciled",
+  "status": "preproduction_draft_not_publishable",
+  "hashtags": [
+    "#Perilvote",
+    "#DarkFantasy",
+    "#FreeWill",
+    "#MoralDilemma"
+  ],
+  "instagram": {
+    "caption": "A crown can command every soldier without consent. Would you surrender that power when the kingdom needs defending? Vote A, B or C and explain why.",
+    "hashtags": [
+      "#Perilvote",
+      "#DarkFantasy",
+      "#FreeWill",
+      "#MoralDilemma"
+    ],
+    "pinned_comment": "A, B or C — which cost could you live with?",
+    "cover_text": "THEY NEVER CHOSE TO OBEY"
+  },
+  "tiktok": {
+    "caption": "Your soldiers obey you. Not because they want to. A, B or C?",
+    "hashtags": [
+      "#Perilvote",
+      "#DarkFantasy",
+      "#FreeWill",
+      "#MoralDilemma"
+    ],
+    "pinned_comment": "Vote and explain your reason.",
+    "cover_text": "THEY NEVER CHOSE TO OBEY"
+  },
+  "youtube": {
+    "title": "Would You Destroy the Crown That Controls Every Soldier?",
+    "description": "A crown can command every soldier without consent. Would you surrender that power when the kingdom needs defending?\n\nChoose A, B or C and explain your decision in the comments. An original fictional interactive dilemma.\n#Perilvote #DarkFantasy #FreeWill #MoralDilemma",
+    "hashtags": [
+      "#Perilvote",
+      "#DarkFantasy",
+      "#FreeWill",
+      "#MoralDilemma"
+    ],
+    "search_tags": [
+      "The Crown of Obedience",
+      "Perilvote",
+      "DarkFantasy",
+      "FreeWill",
+      "MoralDilemma"
+    ],
+    "pinned_comment": "Which option would you choose, and why?",
+    "category": "Entertainment"
+  },
+  "instagram_caption": "A crown can command every soldier without consent. Would you surrender that power when the kingdom needs defending? Vote A, B or C and explain why.",
+  "tiktok_caption": "Your soldiers obey you. Not because they want to. A, B or C?",
+  "youtube_title": "Would You Destroy the Crown That Controls Every Soldier?",
+  "youtube_description": "A crown can command every soldier without consent. Would you surrender that power when the kingdom needs defending?\n\nChoose A, B or C and explain your decision in the comments. An original fictional interactive dilemma.\n#Perilvote #DarkFantasy #FreeWill #MoralDilemma"
+}

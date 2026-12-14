@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "brand": "Perilvote",
+  "brand_slug": "perilvote",
+  "video_id": "PV_66_the_voice_you_sold",
+  "story_id": "PV_66_the_voice_you_sold",
+  "sequence": 66,
+  "source_number": 66,
+  "internal_title": "The Voice You Sold",
+  "language": "en",
+  "category": "interactive fiction",
+  "hook": "Your voice is telling people to do things you'd never agree to.",
+  "summary": "Your voice is telling people to do things you'd never agree to. Years ago, you sold its digital rights to pay for your mother's surgery. Now the company uses it in political advertisements.",
+  "keywords": [
+    "The Voice You Sold",
+    "Technological thriller",
+    "Identity versus responsibility",
+    "interactive dilemma"
+  ],
+  "part": 1,
+  "total_parts": 1,
+  "approved": false,
+  "ai_generated": true,
+  "commercial_content": false,
+  "id_status": "provisional_source_number_not_reconciled",
+  "status": "unapproved_review",
+  "hashtags": [
+    "#Perilvote",
+    "#InteractiveStory",
+    "#MoralDilemma",
+    "#PsychologicalThriller"
+  ],
+  "instagram": {
+    "caption": "Your voice is telling people to do things you'd never agree to. Which cost could you accept? Vote A, B or C and explain why.",
+    "hashtags": [
+      "#Perilvote",
+      "#InteractiveStory",
+      "#MoralDilemma",
+      "#PsychologicalThriller"
+    ],
+    "pinned_comment": "A, B or C — which cost could you live with?",
+    "cover_text": "THE VOICE YOU SOLD"
+  },
+  "tiktok": {
+    "caption": "Your voice is telling people to do things you'd never agree to. A, B or C?",
+    "hashtags": [
+      "#Perilvote",
+      "#InteractiveStory",
+      "#MoralDilemma",
+      "#PsychologicalThriller"
+    ],
+    "pinned_comment": "Explain your choice.",
+    "cover_text": "THE VOICE YOU SOLD"
+  },
+  "youtube": {
+    "title": "The Voice You Sold — What Would You Do?",
+    "description": "Your voice is telling people to do things you'd never agree to. Years ago, you sold its digital rights to pay for your mother's surgery. Now the company uses it in political advertisements.\n\nAn original fictional interactive dilemma. Vote A, B or C and explain your choice.\n#Perilvote #InteractiveStory #MoralDilemma #PsychologicalThriller",
+    "hashtags": [
+      "#Perilvote",
+      "#InteractiveStory",
+      "#MoralDilemma",
+      "#PsychologicalThriller"
+    ],
+    "search_tags": [
+      "The Voice You Sold",
+      "Perilvote",
+      "Technological thriller · Identity versus responsibility"
+    ],
+    "pinned_comment": "Which option would you choose?",
+    "category": "Entertainment"
+  },
+  "instagram_caption": "Your voice is telling people to do things you'd never agree to. Which cost could you accept? Vote A, B or C and explain why.",
+  "tiktok_caption": "Your voice is telling people to do things you'd never agree to. A, B or C?",
+  "youtube_title": "The Voice You Sold — What Would You Do?",
+  "youtube_description": "Your voice is telling people to do things you'd never agree to. Years ago, you sold its digital rights to pay for your mother's surgery. Now the company uses it in political advertisements.\n\nAn original fictional interactive dilemma. Vote A, B or C and explain your choice.\n#Perilvote #InteractiveStory #MoralDilemma #PsychologicalThriller"
+}

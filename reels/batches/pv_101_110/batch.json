@@ -1,0 +1,90 @@
+{
+  "batch": "pv_101_110",
+  "source_commit": "09dba7a13e884dc9c5d335b990263541c852bd88",
+  "episodes": [
+    {
+      "episode": 101,
+      "id": "PV_101_the_giant_on_trial",
+      "words": 89,
+      "shots": 11,
+      "approved": false,
+      "review_notes": "Preserve source, check every actual shot and balanced vote; no outcomes."
+    },
+    {
+      "episode": 102,
+      "id": "PV_102_the_promise_you_cannot_break",
+      "words": 92,
+      "shots": 11,
+      "approved": false,
+      "review_notes": "Preserve source, check every actual shot and balanced vote; no outcomes."
+    },
+    {
+      "episode": 103,
+      "id": "PV_103_the_emergency_that_wasnt_real",
+      "words": 99,
+      "shots": 11,
+      "approved": false,
+      "review_notes": "Preserve source, check every actual shot and balanced vote; no outcomes."
+    },
+    {
+      "episode": 104,
+      "id": "PV_104_the_border_that_moves_at_dawn",
+      "words": 94,
+      "shots": 13,
+      "approved": false,
+      "review_notes": "Preserve source, check every actual shot and balanced vote; no outcomes."
+    },
+    {
+      "episode": 105,
+      "id": "PV_105_the_mountain_that_demands_payment",
+      "words": 89,
+      "shots": 11,
+      "approved": false,
+      "review_notes": "Preserve source, check every actual shot and balanced vote; no outcomes."
+    },
+    {
+      "episode": 106,
+      "id": "PV_106_the_captain_who_broke_the_rules",
+      "words": 92,
+      "shots": 12,
+      "approved": false,
+      "review_notes": "Preserve source, check every actual shot and balanced vote; no outcomes."
+    },
+    {
+      "episode": 107,
+      "id": "PV_107_the_night_every_lock_opened",
+      "words": 87,
+      "shots": 12,
+      "approved": false,
+      "review_notes": "Preserve source, check every actual shot and balanced vote; no outcomes."
+    },
+    {
+      "episode": 108,
+      "id": "PV_108_the_fire_that_judges_you",
+      "words": 95,
+      "shots": 13,
+      "approved": false,
+      "review_notes": "Preserve source, check every actual shot and balanced vote; no outcomes."
+    },
+    {
+      "episode": 109,
+      "id": "PV_109_the_museum_of_forbidden_technology",
+      "words": 93,
+      "shots": 10,
+      "approved": false,
+      "review_notes": "Dangerous technology only represented by an abstract sealed fragment; no functional weapon details."
+    },
+    {
+      "episode": 110,
+      "id": "PV_110_the_parade_of_the_forgotten",
+      "words": 96,
+      "shots": 11,
+      "approved": false,
+      "review_notes": "Preserve source, check every actual shot and balanced vote; no outcomes."
+    }
+  ],
+  "approved": false,
+  "source": "user-supplied Retention Engine V1 stories; standalone engine reference unavailable",
+  "soundtrack": "temporary original substitute",
+  "drive_delivery": "QA-gated, not automatic publishing"
+}

@@ -1,0 +1,738 @@
+{
+  "episode_id": "PV_69_the_hospital_of_shared_pain",
+  "brand": "perilvote",
+  "title": "The Hospital of Shared Pain",
+  "duration": 47,
+  "characters": [
+    {
+      "id": "c0",
+      "description": "researcher — laboratory coat"
+    },
+    {
+      "id": "c1",
+      "description": "daughter — child pale pajamas"
+    },
+    {
+      "id": "c2",
+      "description": "manufacturer — uniform"
+    },
+    {
+      "id": "c3",
+      "description": "volunteer — civilian"
+    }
+  ],
+  "shots": [
+    {
+      "start": 0,
+      "end": 3.6,
+      "environment": "pain_lab",
+      "transition": "cut",
+      "camera": {
+        "preset": "wide"
+      },
+      "assets": [
+        {
+          "id": "pain_transfer"
+        }
+      ],
+      "actors": [
+        {
+          "id": "c0",
+          "action": "look"
+        },
+        {
+          "id": "c1",
+          "action": "look"
+        }
+      ],
+      "caption": {
+        "text": "You can remove someone's pain by experiencing it yourself."
+      },
+      "sound": [
+        {
+          "at": 0.12,
+          "cue": "relay"
+        }
+      ],
+      "effects": [],
+      "visual": {
+        "asset": "pain_transfer",
+        "label": "",
+        "layout": "wide",
+        "intensity": 0.38,
+        "side": -1
+      },
+      "source_direction": "Show pain transfer in pain lab to communicate: You can remove someone's pain by experiencing it yourself."
+    },
+    {
+      "start": 3.6,
+      "end": 9.2,
+      "environment": "pain_lab",
+      "transition": "cut",
+      "camera": {
+        "preset": "medium"
+      },
+      "assets": [
+        {
+          "id": "pain_transfer"
+        }
+      ],
+      "actors": [
+        {
+          "id": "c0",
+          "action": "look"
+        },
+        {
+          "id": "c1",
+          "action": "look"
+        }
+      ],
+      "caption": {
+        "text": "You're testing a device that transfers pain between two people without transferring their injuries."
+      },
+      "sound": [
+        {
+          "at": 0.12,
+          "cue": "motor"
+        }
+      ],
+      "effects": [],
+      "visual": {
+        "asset": "pain_transfer",
+        "label": "",
+        "layout": "medium",
+        "intensity": 0.38,
+        "side": 1
+      },
+      "source_direction": "Show pain transfer in pain lab to communicate: You're testing a device that transfers pain between two people without transferring their injuries."
+    },
+    {
+      "start": 9.2,
+      "end": 13.6,
+      "environment": "hospital_room",
+      "transition": "cut",
+      "camera": {
+        "preset": "medium"
+      },
+      "assets": [
+        {
+          "id": "bed"
+        }
+      ],
+      "actors": [
+        {
+          "id": "c1",
+          "action": "point"
+        },
+        {
+          "id": "c0",
+          "action": "point"
+        }
+      ],
+      "caption": {
+        "text": "Your daughter suffers from a condition that doctors cannot yet cure."
+      },
+      "sound": [],
+      "effects": [],
+      "visual": {
+        "asset": "bed",
+        "label": "",
+        "layout": "medium",
+        "intensity": 0.38,
+        "side": -1
+      },
+      "source_direction": "Show bed in hospital room to communicate: Your daughter suffers from a condition that doctors cannot yet cure."
+    },
+    {
+      "start": 13.6,
+      "end": 17.2,
+      "environment": "hospital_room",
+      "transition": "cut",
+      "camera": {
+        "preset": "wide"
+      },
+      "assets": [
+        {
+          "id": "sleeping_child"
+        }
+      ],
+      "actors": [
+        {
+          "id": "c1",
+          "action": "look"
+        },
+        {
+          "id": "c0",
+          "action": "look"
+        }
+      ],
+      "caption": {
+        "text": "For the first time in years, she sleeps peacefully."
+      },
+      "sound": [],
+      "effects": [],
+      "visual": {
+        "asset": "sleeping_child",
+        "label": "",
+        "layout": "wide",
+        "intensity": 0.38,
+        "side": 1
+      },
+      "source_direction": "Show sleeping child in hospital room to communicate: For the first time in years, she sleeps peacefully."
+    },
+    {
+      "start": 17.2,
+      "end": 20,
+      "environment": "boardroom",
+      "transition": "cut",
+      "camera": {
+        "preset": "medium"
+      },
+      "assets": [
+        {
+          "id": "paper"
+        }
+      ],
+      "actors": [
+        {
+          "id": "c0",
+          "action": "hold"
+        },
+        {
+          "id": "c2",
+          "action": "hold"
+        }
+      ],
+      "caption": {
+        "text": "Then the manufacturer reveals its business model."
+      },
+      "sound": [
+        {
+          "at": 0.12,
+          "cue": "metal"
+        }
+      ],
+      "effects": [],
+      "visual": {
+        "asset": "paper",
+        "label": "COMMERCIAL MODEL",
+        "layout": "medium",
+        "intensity": 0.38,
+        "side": -1
+      },
+      "source_direction": "Show paper in boardroom to communicate: Then the manufacturer reveals its business model."
+    },
+    {
+      "start": 20,
+      "end": 24,
+      "environment": "pain_lab",
+      "transition": "cut",
+      "camera": {
+        "preset": "wide"
+      },
+      "assets": [
+        {
+          "id": "pain_transfer"
+        }
+      ],
+      "actors": [
+        {
+          "id": "c3",
+          "action": "look"
+        },
+        {
+          "id": "c2",
+          "action": "look"
+        }
+      ],
+      "caption": {
+        "text": "Wealthy patients will pay struggling families to experience their pain."
+      },
+      "sound": [
+        {
+          "at": 0.12,
+          "cue": "relay"
+        }
+      ],
+      "effects": [],
+      "visual": {
+        "asset": "pain_transfer",
+        "label": "",
+        "layout": "wide",
+        "intensity": 0.38,
+        "side": 1
+      },
+      "source_direction": "Show pain transfer in pain lab to communicate: Wealthy patients will pay struggling families to experience their pain."
+    },
+    {
+      "start": 24,
+      "end": 26,
+      "environment": "boardroom",
+      "transition": "cut",
+      "camera": {
+        "preset": "macro"
+      },
+      "assets": [
+        {
+          "id": "ledger"
+        }
+      ],
+      "actors": [
+        {
+          "id": "c3",
+          "action": "hold"
+        }
+      ],
+      "caption": {
+        "text": "Some volunteers could escape poverty."
+      },
+      "sound": [],
+      "effects": [],
+      "visual": {
+        "asset": "ledger",
+        "label": "COMPENSATION",
+        "layout": "macro",
+        "intensity": 0.38,
+        "side": -1
+      },
+      "source_direction": "Show ledger in boardroom to communicate: Some volunteers could escape poverty."
+    },
+    {
+      "start": 26,
+      "end": 28.8,
+      "environment": "pain_lab",
+      "transition": "cut",
+      "camera": {
+        "preset": "medium"
+      },
+      "assets": [
+        {
+          "id": "pain_transfer"
+        }
+      ],
+      "actors": [
+        {
+          "id": "c3",
+          "action": "look"
+        },
+        {
+          "id": "c0",
+          "action": "look"
+        }
+      ],
+      "caption": {
+        "text": "Others might feel pressured into unbearable suffering."
+      },
+      "sound": [],
+      "effects": [],
+      "visual": {
+        "asset": "pain_transfer",
+        "label": "",
+        "layout": "medium",
+        "intensity": 0.38,
+        "side": 1
+      },
+      "source_direction": "Show pain transfer in pain lab to communicate: Others might feel pressured into unbearable suffering."
+    },
+    {
+      "start": 28.8,
+      "end": 32,
+      "environment": "boardroom",
+      "transition": "cut",
+      "camera": {
+        "preset": "over"
+      },
+      "assets": [
+        {
+          "id": "paper"
+        }
+      ],
+      "actors": [
+        {
+          "id": "c0",
+          "action": "hold"
+        },
+        {
+          "id": "c2",
+          "action": "hold"
+        }
+      ],
+      "caption": {
+        "text": "Your research is essential for the device's approval."
+      },
+      "sound": [
+        {
+          "at": 0.12,
+          "cue": "tick"
+        }
+      ],
+      "effects": [],
+      "visual": {
+        "asset": "paper",
+        "label": "APPROVAL REQUIRED",
+        "layout": "over",
+        "intensity": 0.38,
+        "side": -1
+      },
+      "source_direction": "Show paper in boardroom to communicate: Your research is essential for the device's approval."
+    },
+    {
+      "start": 32,
+      "end": 34.8,
+      "environment": "hospital_room",
+      "transition": "cut",
+      "camera": {
+        "preset": "medium"
+      },
+      "assets": [
+        {
+          "id": "bed"
+        }
+      ],
+      "actors": [
+        {
+          "id": "c0",
+          "action": "point"
+        },
+        {
+          "id": "c1",
+          "action": "point"
+        }
+      ],
+      "caption": {
+        "text": "Reject it, and your daughter loses access."
+      },
+      "sound": [],
+      "effects": [],
+      "visual": {
+        "asset": "bed",
+        "label": "",
+        "layout": "medium",
+        "intensity": 0.38,
+        "side": 1
+      },
+      "source_direction": "Show bed in hospital room to communicate: Reject it, and your daughter loses access."
+    },
+    {
+      "start": 34.8,
+      "end": 40,
+      "environment": "boardroom",
+      "transition": "cut",
+      "camera": {
+        "preset": "macro"
+      },
+      "assets": [
+        {
+          "id": "med_record"
+        }
+      ],
+      "actors": [
+        {
+          "id": "c0",
+          "action": "hold"
+        },
+        {
+          "id": "c2",
+          "action": "hold"
+        }
+      ],
+      "caption": {
+        "text": "You could demand strict medical restrictions, but the manufacturer might abandon the project."
+      },
+      "sound": [],
+      "effects": [],
+      "visual": {
+        "asset": "med_record",
+        "label": "RESTRICTIONS",
+        "layout": "macro",
+        "intensity": 0.38,
+        "side": -1
+      },
+      "source_direction": "Show med record in boardroom to communicate: You could demand strict medical restrictions, but the manufacturer might abandon the project."
+    },
+    {
+      "start": 40,
+      "end": 47,
+      "environment": "boardroom",
+      "transition": "cut",
+      "camera": {
+        "preset": "decision"
+      },
+      "assets": [
+        {
+          "id": "med_record"
+        }
+      ],
+      "actors": [
+        {
+          "id": "c0",
+          "action": "look"
+        },
+        {
+          "id": "c2",
+          "action": "look"
+        }
+      ],
+      "caption": {
+        "text": ""
+      },
+      "sound": [],
+      "effects": [],
+      "visual": {
+        "asset": "med_record",
+        "label": "RESTRICTIONS",
+        "layout": "wide",
+        "intensity": 0.38,
+        "side": -1
+      },
+      "source_direction": "Show med record in boardroom to communicate: You could demand strict medical restrictions, but the manufacturer might abandon the project."
+    }
+  ],
+  "decision": {
+    "question": "WHAT WOULD YOU DO?",
+    "choices": [
+      "Approve voluntary paid transfers.",
+      "Reject the technology.",
+      "Demand strict medical restrictions."
+    ]
+  },
+  "native_compiler": "perilvote_production_v1",
+  "registry": {
+    "worlds": {
+      "tv_archive": {
+        "family": "gallery",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "film_archive"
+      },
+      "renovation_house": {
+        "family": "home",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "renovation"
+      },
+      "studio_street": {
+        "family": "city",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "studio_street"
+      },
+      "child_bedroom": {
+        "family": "home",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "child_room"
+      },
+      "tv_control": {
+        "family": "office",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "broadcast_wall"
+      },
+      "enchanted_gate": {
+        "family": "landscape",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "enchanted_gate"
+      },
+      "monster_valley": {
+        "family": "landscape",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "monster_valley"
+      },
+      "healer_room": {
+        "family": "ward",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "healer_room"
+      },
+      "aqueduct": {
+        "family": "corridor",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "aqueduct"
+      },
+      "wedding_hall": {
+        "family": "palace",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "wedding_hall"
+      },
+      "palace_garden": {
+        "family": "landscape",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "palace_garden"
+      },
+      "treaty_chamber": {
+        "family": "palace",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "treaty_chamber"
+      },
+      "wedding_square": {
+        "family": "city",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "wedding_square"
+      },
+      "simulation_lab": {
+        "family": "lab",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "simulation_lab"
+      },
+      "virtual_cell": {
+        "family": "corridor",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "virtual_cell"
+      },
+      "home_entry": {
+        "family": "home",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "home_entry"
+      },
+      "policy_office": {
+        "family": "office",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "policy_office"
+      },
+      "release_yard": {
+        "family": "landscape",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "release_yard"
+      },
+      "farm_field": {
+        "family": "landscape",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "farm_field"
+      },
+      "wildfire_ridge": {
+        "family": "landscape",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "wildfire_ridge"
+      },
+      "farm_fence": {
+        "family": "landscape",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "farm_fence"
+      },
+      "farm_kitchen": {
+        "family": "home",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "farm_kitchen"
+      },
+      "neighbor_fields": {
+        "family": "landscape",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "neighbor_fields"
+      },
+      "voice_studio": {
+        "family": "vault",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "voice_studio"
+      },
+      "ad_street": {
+        "family": "city",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "ad_street"
+      },
+      "school_corridor": {
+        "family": "corridor",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "school_corridor"
+      },
+      "legal_office": {
+        "family": "office",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "legal_office"
+      },
+      "lighthouse_cliff": {
+        "family": "landscape",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "lighthouse_cliff"
+      },
+      "sea_cliff": {
+        "family": "landscape",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "sea_cliff"
+      },
+      "keeper_cottage": {
+        "family": "home",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "keeper_cottage"
+      },
+      "lamp_room": {
+        "family": "vault",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "lamp_room"
+      },
+      "career_school": {
+        "family": "office",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "career_school"
+      },
+      "art_room": {
+        "family": "home",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "art_room"
+      },
+      "pain_lab": {
+        "family": "lab",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "pain_lab"
+      },
+      "boardroom": {
+        "family": "office",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "boardroom"
+      },
+      "construction_site": {
+        "family": "landscape",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "construction_site"
+      },
+      "housing_estate": {
+        "family": "city",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "housing_estate"
+      },
+      "design_workshop": {
+        "family": "warehouse",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "design_workshop"
+      },
+      "hospital_room": {
+        "family": "ward",
+        "light": "#5f6267",
+        "dark": "#2d333b",
+        "feature": "bedside"
+      }
+    }
+  }
+}

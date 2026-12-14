@@ -1,0 +1,81 @@
+name: Perilvote 91-100 native Kokoro preflight
+on:
+  workflow_dispatch:
+  push:
+    branches: [reels-production]
+    paths:
+      - '.github/workflows/perilvote-91-100-preflight.yml'
+      - 'reels/batches/pv_91_100/PV_*/**'
+permissions:
+  contents: read
+jobs:
+  contracts:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: |
+          node --check reels/art_v2/perilvote/production_sets.js
+          node --check reels/art_v2/perilvote/production_props.js
+          node --check reels/art_v2/perilvote/production_scene.js
+          node reels/tests/animation.test.mjs
+          node reels/tests/vote.test.mjs
+          python3 -m unittest discover -s reels/tests
+          PYTHONPATH=reels python3 - <<'PY'
+          import json
+          from pathlib import Path
+          from production import episode
+          from production.universal import plans
+          folders=sorted(Path("reels/batches/pv_91_100").glob("PV_*"))
+          assert len(folders)==10
+          for folder in folders:
+              ep=episode.load(folder/"episode.json")
+              plan=json.loads((folder/"scene.json").read_text())
+              plans.validate(plan,ep)
+              print(ep["episode_id"],"scene contract passed")
+          PY
+  preflight:
+    needs: contracts
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      max-parallel: 5
+      matrix:
+        episode: [91,92,93,94,95,96,97,98,99,100]
+    env:
+      HF_HUB_DISABLE_XET: "1"
+      OMP_NUM_THREADS: "4"
+      MKL_NUM_THREADS: "4"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Native animation dependencies
+        run: |
+          sudo apt-get -o Acquire::Retries=2 update -qq
+          sudo apt-get install -y ffmpeg espeak-ng fonts-dejavu-core
+          npm ci --prefix kit
+          cd kit && npx playwright install --with-deps chromium
+      - name: Install Kokoro and CPU model dependencies
+        run: |
+          python -m pip install --retries 5 --timeout 60 torch==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install --retries 5 --timeout 60 'kokoro==0.9.4' 'transformers<5' soundfile numpy
+      - name: Generate actual voice timing and native preflight
+        env:
+          EPISODE: ${{ matrix.episode }}
+        run: |
+          python reels/production/native_kokoro_batch.py preflight --episode "$EPISODE" --output "$RUNNER_TEMP/pv-preflight"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: PV-Preflight-${{ matrix.episode }}
+          path: ${{ runner.temp }}/pv-preflight/
+          retention-days: 7
+          if-no-files-found: warn

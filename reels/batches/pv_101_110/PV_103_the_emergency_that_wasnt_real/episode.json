@@ -1,0 +1,34 @@
+{
+  "episode_id": "PV_103_the_emergency_that_wasnt_real",
+  "brand": "perilvote",
+  "internal_title": "The Emergency That Wasn’t Real",
+  "source_number": 103,
+  "genre": "Emergency ethics",
+  "narration": "Your city survived a disaster that never happened.\nEmergency services evacuated thousands after receiving a catastrophic earthquake warning.\nBut you discover the warning was fabricated by the emergency director.\nHe wanted to expose weaknesses in the city’s evacuation system.\nThe exercise revealed problems that could cost thousands of lives during a real earthquake.\nUnfortunately, several people were injured during the evacuation.\nExposing his deception could permanently damage public trust in emergency warnings.\nConcealing it would deny those victims accountability.\nYou could release the findings while referring his conduct to a confidential investigation.\nAnother earthquake warning is being tested tomorrow.",
+  "decision": {
+    "question": "WHAT WOULD YOU DO?",
+    "choices": [
+      "Expose the fabricated emergency.",
+      "Conceal it. Implement the reforms.",
+      "Request a confidential investigation."
+    ]
+  },
+  "characters": [
+    {
+      "id": "c0",
+      "description": "investigator — officer"
+    },
+    {
+      "id": "c1",
+      "description": "emergency director — uniform"
+    },
+    {
+      "id": "c2",
+      "description": "resident — civilian coat"
+    }
+  ],
+  "story_beats": [],
+  "dialogue": [],
+  "visual_instructions": "Original externally supplied script. Native cinematic candidate. No outcome. All three options simultaneous seven seconds.",
+  "approved": false
+}

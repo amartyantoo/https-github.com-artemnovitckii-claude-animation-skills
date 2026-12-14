@@ -1,0 +1,34 @@
+{
+  "episode_id": "PV_106_the_captain_who_broke_the_rules",
+  "brand": "perilvote",
+  "internal_title": "The Captain Who Broke the Rules",
+  "source_number": 106,
+  "genre": "Maritime rescue ethics",
+  "narration": "Your best captain saved forty passengers by disobeying your orders.\nBut his rescue ship is now destroyed.\nYou had ordered him to wait for safer conditions.\nHe knew the passengers might drown before then.\nHe acted anyway.\nNobody died, but the coastline has lost its only heavy rescue vessel.\nReplacing it will take months.\nRewarding him could encourage other captains to ignore safety procedures.\nPunishing him could make rescuers hesitate during future emergencies.\nYou could retain him while introducing stricter independent reviews of emergency decisions.\nThe rescued passengers are demanding a medal.",
+  "decision": {
+    "question": "WHAT WOULD YOU DO?",
+    "choices": [
+      "Publicly reward his decision.",
+      "Suspend him for disobedience.",
+      "Retain him under stricter oversight."
+    ]
+  },
+  "characters": [
+    {
+      "id": "c0",
+      "description": "rescue commander — officer"
+    },
+    {
+      "id": "c1",
+      "description": "captain — uniform"
+    },
+    {
+      "id": "c2",
+      "description": "survivor — civilian coat"
+    }
+  ],
+  "story_beats": [],
+  "dialogue": [],
+  "visual_instructions": "Original externally supplied script. Native cinematic candidate. No outcome. All three options simultaneous seven seconds.",
+  "approved": false
+}

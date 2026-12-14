@@ -1,0 +1,79 @@
+name: Perilvote 61-70 voiced native render
+on:
+  push:
+    branches: [reels-production]
+    paths:
+      - 'reels/batches/pv_61_70/render-authorizations.json'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  authorized:
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.select.outputs.matrix }}
+      run: ${{ steps.select.outputs.run }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Require actual visual review
+        id: select
+        run: |
+          python3 - <<'PY'
+          import json, os
+          from pathlib import Path
+          p=Path("reels/batches/pv_61_70/render-authorizations.json")
+          r=json.loads(p.read_text())
+          episodes=[int(k.split("_")[1]) for k,v in r.items() if v.get("visual_preflight")=="pass" and not v.get("critical_defects") and v.get("input_digest")]
+          runs={v["preflight_run"] for v in r.values() if v.get("visual_preflight")=="pass" and not v.get("critical_defects")}
+          assert episodes and len(runs)==1
+          with open(os.environ["GITHUB_OUTPUT"],"a") as f:
+              f.write("matrix="+json.dumps(episodes)+"\n")
+              f.write("run="+str(runs.pop())+"\n")
+          PY
+  render:
+    needs: authorized
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      max-parallel: 5
+      matrix:
+        episode: ${{ fromJSON(needs.authorized.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/download-artifact@v4
+        with:
+          name: PV-Preflight-${{ matrix.episode }}
+          run-id: ${{ needs.authorized.outputs.run }}
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/pv-render
+      - name: Install native and audio dependencies
+        run: |
+          sudo apt-get -o Acquire::Retries=2 update -qq
+          sudo apt-get install -y ffmpeg espeak-ng fonts-dejavu-core
+          npm ci --prefix kit
+          (cd kit && npx playwright install --with-deps chromium)
+          python -m pip install --retries 5 --timeout 60 torch==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install --retries 5 --timeout 60 'kokoro==0.9.4' 'transformers<5' soundfile numpy
+      - name: Render authorized episode, mix and verify
+        env:
+          EPISODE: ${{ matrix.episode }}
+        run: |
+          python reels/production/native_kokoro_batch.py render --episode "$EPISODE" --output "$RUNNER_TEMP/pv-render" --authorization reels/batches/pv_61_70/render-authorizations.json
+      - uses: actions/upload-artifact@v4
+        if: success()
+        with:
+          name: Perilvote-Kokoro-${{ matrix.episode }}
+          path: |
+            ${{ runner.temp }}/pv-render/
+            !${{ runner.temp }}/pv-render/preflight/**
+            !${{ runner.temp }}/pv-render/preflight-sheet-*.jpg
+          compression-level: 0
+          if-no-files-found: error
+          retention-days: 30

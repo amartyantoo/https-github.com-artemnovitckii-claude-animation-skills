@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "brand": "Perilvote",
+  "brand_slug": "perilvote",
+  "video_id": "PV_96_the_enemys_harvest",
+  "story_id": "PV_96_the_enemys_harvest",
+  "sequence": 96,
+  "source_number": 96,
+  "internal_title": "The Enemy’s Harvest",
+  "language": "en",
+  "category": "interactive fiction",
+  "hook": "Your enemy has surrendered because his people are starving.",
+  "summary": "Your enemy has surrendered because his people are starving. You’re responsible for distributing your kingdom’s grain reserves. His army burned your farms last winter.",
+  "keywords": [
+    "The Enemy’s Harvest",
+    "Medieval moral dilemma",
+    "interactive dilemma"
+  ],
+  "part": 1,
+  "total_parts": 1,
+  "approved": false,
+  "ai_generated": true,
+  "commercial_content": false,
+  "id_status": "provisional_source_number_not_reconciled",
+  "status": "unapproved_preflight",
+  "decision": {
+    "question": "WHAT WOULD YOU DO?",
+    "choices": [
+      "Send emergency food.",
+      "Exchange food for disarmament.",
+      "Provide seeds for rebuilding."
+    ]
+  },
+  "show_outcome": false,
+  "hashtags": [
+    "#Perilvote",
+    "#InteractiveStory",
+    "#MoralDilemma",
+    "#EthicalChoice"
+  ],
+  "instagram": {
+    "caption": "Your enemy has surrendered because his people are starving. Which cost could you live with? Vote A, B or C and explain why.",
+    "hashtags": [
+      "#Perilvote",
+      "#InteractiveStory",
+      "#MoralDilemma",
+      "#EthicalChoice"
+    ],
+    "pinned_comment": "A, B or C — which cost could you live with?",
+    "cover_text": "THE ENEMY’S HARVEST"
+  },
+  "tiktok": {
+    "caption": "Your enemy has surrendered because his people are starving. Your decision: A, B or C?",
+    "hashtags": [
+      "#Perilvote",
+      "#InteractiveStory",
+      "#MoralDilemma",
+      "#EthicalChoice"
+    ],
+    "pinned_comment": "Explain your choice.",
+    "cover_text": "THE ENEMY’S HARVEST"
+  },
+  "youtube": {
+    "title": "The Enemy’s Harvest — What Would You Do?",
+    "description": "Your enemy has surrendered because his people are starving. You’re responsible for distributing your kingdom’s grain reserves. His army burned your farms last winter.\n\nAn original fictional interactive dilemma. Choose A, B or C and explain your decision.\n#Perilvote #InteractiveStory #MoralDilemma #EthicalChoice",
+    "hashtags": [
+      "#Perilvote",
+      "#InteractiveStory",
+      "#MoralDilemma",
+      "#EthicalChoice"
+    ],
+    "search_tags": [
+      "The Enemy’s Harvest",
+      "Perilvote",
+      "Medieval moral dilemma"
+    ],
+    "pinned_comment": "Which option would you choose?",
+    "category": "Entertainment"
+  },
+  "instagram_caption": "Your enemy has surrendered because his people are starving. Which cost could you live with? Vote A, B or C and explain why.",
+  "tiktok_caption": "Your enemy has surrendered because his people are starving. Your decision: A, B or C?",
+  "youtube_title": "The Enemy’s Harvest — What Would You Do?",
+  "youtube_description": "Your enemy has surrendered because his people are starving. You’re responsible for distributing your kingdom’s grain reserves. His army burned your farms last winter.\n\nAn original fictional interactive dilemma. Choose A, B or C and explain your decision.\n#Perilvote #InteractiveStory #MoralDilemma #EthicalChoice"
+}

@@ -1,0 +1,705 @@
+{
+  "episode_id": "PV_100_the_last_honest_election",
+  "brand": "perilvote",
+  "title": "The Last Honest Election",
+  "duration": 44,
+  "characters": [
+    {
+      "id": "c0",
+      "description": "system designer — engineer"
+    },
+    {
+      "id": "c1",
+      "description": "official — uniform"
+    },
+    {
+      "id": "c2",
+      "description": "voter — civilian"
+    }
+  ],
+  "shots": [
+    {
+      "start": 0,
+      "end": 4.033333333333333,
+      "environment": "polling_hall",
+      "transition": "cut",
+      "camera": {
+        "preset": "wide"
+      },
+      "assets": [
+        {
+          "id": "ballot_box"
+        }
+      ],
+      "actors": [],
+      "caption": {
+        "text": "Tomorrow, your country will hold its first perfectly honest election."
+      },
+      "sound": [],
+      "effects": [],
+      "visual": {
+        "asset": "ballot_box",
+        "label": "",
+        "layout": "wide",
+        "intensity": 0.34,
+        "side": -1
+      },
+      "source_direction": "Show ballot box in polling hall for Tomorrow, your country will hold its first perfectly honest election."
+    },
+    {
+      "start": 4.033333333333333,
+      "end": 6.033333333333333,
+      "environment": "election_office",
+      "transition": "cut",
+      "camera": {
+        "preset": "medium"
+      },
+      "assets": [
+        {
+          "id": "ballot_system"
+        }
+      ],
+      "actors": [
+        {
+          "id": "c0",
+          "action": "point"
+        }
+      ],
+      "caption": {
+        "text": "You designed the voting system."
+      },
+      "sound": [],
+      "effects": [],
+      "visual": {
+        "asset": "ballot_system",
+        "label": "",
+        "layout": "medium",
+        "intensity": 0.34,
+        "side": 1
+      },
+      "source_direction": "Show ballot system in election office for You designed the voting system."
+    },
+    {
+      "start": 6.033333333333333,
+      "end": 9.266666666666667,
+      "environment": "election_office",
+      "transition": "cut",
+      "camera": {
+        "preset": "macro"
+      },
+      "assets": [
+        {
+          "id": "ballot_system"
+        }
+      ],
+      "actors": [
+        {
+          "id": "c0",
+          "action": "look"
+        }
+      ],
+      "caption": {
+        "text": "Every ballot is secure and impossible to change."
+      },
+      "sound": [],
+      "effects": [],
+      "visual": {
+        "asset": "ballot_system",
+        "label": "BALLOT VERIFIED",
+        "layout": "macro",
+        "intensity": 0.34,
+        "side": -1
+      },
+      "source_direction": "Show ballot system in election office for Every ballot is secure and impossible to change."
+    },
+    {
+      "start": 9.266666666666667,
+      "end": 16.5,
+      "environment": "election_office",
+      "transition": "cut",
+      "camera": {
+        "preset": "macro"
+      },
+      "assets": [
+        {
+          "id": "paper"
+        }
+      ],
+      "actors": [
+        {
+          "id": "c0",
+          "action": "hold"
+        }
+      ],
+      "caption": {
+        "text": "Then you discover that the current government secretly promised essential foreign aid in exchange for remaining in power."
+      },
+      "sound": [
+        {
+          "at": 0.12,
+          "cue": "metal"
+        }
+      ],
+      "effects": [],
+      "visual": {
+        "asset": "paper",
+        "label": "SECRET AID AGREEMENT",
+        "layout": "macro",
+        "intensity": 0.34,
+        "side": 1
+      },
+      "source_direction": "Show paper in election office for Then you discover that the current government secretly promised essential foreign aid in exchange for remaining in power."
+    },
+    {
+      "start": 16.5,
+      "end": 19.3,
+      "environment": "aid_warehouse",
+      "transition": "cut",
+      "camera": {
+        "preset": "medium"
+      },
+      "assets": [
+        {
+          "id": "empty_sack"
+        }
+      ],
+      "actors": [
+        {
+          "id": "c0",
+          "action": "look"
+        }
+      ],
+      "caption": {
+        "text": "If it loses, that aid could disappear."
+      },
+      "sound": [],
+      "effects": [],
+      "visual": {
+        "asset": "empty_sack",
+        "label": "",
+        "layout": "medium",
+        "intensity": 0.34,
+        "side": -1
+      },
+      "source_direction": "Show empty sack in aid warehouse for If it loses, that aid could disappear."
+    },
+    {
+      "start": 19.3,
+      "end": 21.3,
+      "environment": "aid_warehouse",
+      "transition": "cut",
+      "camera": {
+        "preset": "wide"
+      },
+      "assets": [
+        {
+          "id": "grain_sacks"
+        }
+      ],
+      "actors": [],
+      "caption": {
+        "text": "Millions depend on imported food."
+      },
+      "sound": [],
+      "effects": [],
+      "visual": {
+        "asset": "grain_sacks",
+        "label": "",
+        "layout": "wide",
+        "intensity": 0.34,
+        "side": 1
+      },
+      "source_direction": "Show grain sacks in aid warehouse for Millions depend on imported food."
+    },
+    {
+      "start": 21.3,
+      "end": 25.733333333333334,
+      "environment": "polling_hall",
+      "transition": "cut",
+      "camera": {
+        "preset": "wide"
+      },
+      "assets": [
+        {
+          "id": "ballot_box"
+        }
+      ],
+      "actors": [
+        {
+          "id": "c0",
+          "action": "look"
+        }
+      ],
+      "caption": {
+        "text": "You could allow the election to proceed without revealing the agreement."
+      },
+      "sound": [],
+      "effects": [],
+      "visual": {
+        "asset": "ballot_box",
+        "label": "",
+        "layout": "wide",
+        "intensity": 0.34,
+        "side": -1
+      },
+      "source_direction": "Show ballot box in polling hall for You could allow the election to proceed without revealing the agreement."
+    },
+    {
+      "start": 25.733333333333334,
+      "end": 31.366666666666667,
+      "environment": "election_office",
+      "transition": "cut",
+      "camera": {
+        "preset": "macro"
+      },
+      "assets": [
+        {
+          "id": "paper"
+        }
+      ],
+      "actors": [
+        {
+          "id": "c0",
+          "action": "hold"
+        }
+      ],
+      "caption": {
+        "text": "You could publish the evidence, although voters might feel forced to support the government."
+      },
+      "sound": [
+        {
+          "at": 0.12,
+          "cue": "metal"
+        }
+      ],
+      "effects": [],
+      "visual": {
+        "asset": "paper",
+        "label": "AGREEMENT",
+        "layout": "macro",
+        "intensity": 0.34,
+        "side": 1
+      },
+      "source_direction": "Show paper in election office for You could publish the evidence, although voters might feel forced to support the government."
+    },
+    {
+      "start": 31.366666666666667,
+      "end": 35,
+      "environment": "election_office",
+      "transition": "cut",
+      "camera": {
+        "preset": "macro"
+      },
+      "assets": [
+        {
+          "id": "calendar"
+        }
+      ],
+      "actors": [
+        {
+          "id": "c0",
+          "action": "look"
+        }
+      ],
+      "caption": {
+        "text": "Or request a postponement while alternative supplies are negotiated."
+      },
+      "sound": [
+        {
+          "at": 0.12,
+          "cue": "tick"
+        }
+      ],
+      "effects": [],
+      "visual": {
+        "asset": "calendar",
+        "label": "SUPPLY TALKS",
+        "layout": "macro",
+        "intensity": 0.34,
+        "side": -1
+      },
+      "source_direction": "Show calendar in election office for Or request a postponement while alternative supplies are negotiated."
+    },
+    {
+      "start": 35,
+      "end": 37,
+      "environment": "polling_hall",
+      "transition": "cut",
+      "camera": {
+        "preset": "wide"
+      },
+      "assets": [
+        {
+          "id": "ballot_box"
+        }
+      ],
+      "actors": [],
+      "caption": {
+        "text": "The polling stations are ready."
+      },
+      "sound": [],
+      "effects": [],
+      "visual": {
+        "asset": "ballot_box",
+        "label": "",
+        "layout": "wide",
+        "intensity": 0.34,
+        "side": 1
+      },
+      "source_direction": "Show ballot box in polling hall for The polling stations are ready."
+    },
+    {
+      "start": 37,
+      "end": 44,
+      "environment": "polling_hall",
+      "transition": "cut",
+      "camera": {
+        "preset": "decision"
+      },
+      "assets": [
+        {
+          "id": "ballot_box"
+        }
+      ],
+      "actors": [],
+      "caption": {
+        "text": ""
+      },
+      "sound": [],
+      "effects": [],
+      "visual": {
+        "asset": "ballot_box",
+        "label": "",
+        "layout": "wide",
+        "intensity": 0.34,
+        "side": 1
+      },
+      "source_direction": "Show ballot box in polling hall for The polling stations are ready."
+    }
+  ],
+  "decision": {
+    "question": "WHAT WOULD YOU DO?",
+    "choices": [
+      "Hold the election as planned.",
+      "Reveal the secret agreement.",
+      "Seek a temporary postponement."
+    ]
+  },
+  "native_compiler": "perilvote_production_v1",
+  "registry": {
+    "worlds": {
+      "spirit_bridge": {
+        "family": "landscape",
+        "feature": "spirit_bridge",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "bridge_underpass": {
+        "family": "landscape",
+        "feature": "bridge_underpass",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "bridge_works": {
+        "family": "landscape",
+        "feature": "bridge_works",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "ancient_archive": {
+        "family": "vault",
+        "feature": "ancient_archive",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "silent_street": {
+        "family": "city",
+        "feature": "silent_street",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "subterranean_tunnel": {
+        "family": "corridor",
+        "feature": "subterranean_tunnel",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "evacuation_office": {
+        "family": "office",
+        "feature": "evacuation_office",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "rescue_harbor": {
+        "family": "landscape",
+        "feature": "rescue_harbor",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "silent_factory": {
+        "family": "warehouse",
+        "feature": "silent_factory",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "debt_lab": {
+        "family": "lab",
+        "feature": "debt_lab",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "neighbor_home": {
+        "family": "home",
+        "feature": "neighbor_home",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "debt_office": {
+        "family": "office",
+        "feature": "debt_office",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "passenger_ship": {
+        "family": "corridor",
+        "feature": "passenger_ship",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "ship_medbay": {
+        "family": "lab",
+        "feature": "ship_medbay",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "ship_bridge": {
+        "family": "office",
+        "feature": "ship_bridge",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "dream_cinema": {
+        "family": "gallery",
+        "feature": "dream_cinema",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "dream_lab": {
+        "family": "lab",
+        "feature": "dream_lab",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "volunteer_home": {
+        "family": "home",
+        "feature": "volunteer_home",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "dream_office": {
+        "family": "office",
+        "feature": "dream_office",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "winter_granary": {
+        "family": "warehouse",
+        "feature": "winter_granary",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "burned_fields": {
+        "family": "landscape",
+        "feature": "burned_fields",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "enemy_village": {
+        "family": "landscape",
+        "feature": "enemy_village",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "medieval_council": {
+        "family": "palace",
+        "feature": "medieval_council",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "clock_workshop": {
+        "family": "home",
+        "feature": "clock_workshop",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "grave_street": {
+        "family": "city",
+        "feature": "grave_street",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "memorial_square": {
+        "family": "landscape",
+        "feature": "memorial_square",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "lunar_surface": {
+        "family": "landscape",
+        "feature": "lunar_surface",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "lunar_habitat": {
+        "family": "lab",
+        "feature": "lunar_habitat",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "prison_meeting": {
+        "family": "corridor",
+        "feature": "prison_meeting",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "polling_hall": {
+        "family": "office",
+        "feature": "polling_hall",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "election_office": {
+        "family": "office",
+        "feature": "election_office",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "aid_warehouse": {
+        "family": "warehouse",
+        "feature": "winter_granary",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "giant_village": {
+        "family": "landscape",
+        "feature": "giant_village",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "mountain_pass": {
+        "family": "landscape",
+        "feature": "mountain_pass",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "sealed_archive": {
+        "family": "vault",
+        "feature": "ancient_archive",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "field_tent": {
+        "family": "tent",
+        "feature": "briefing",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "medieval_square": {
+        "family": "landscape",
+        "feature": "medieval_square",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "evacuation_street": {
+        "family": "city",
+        "feature": "silent_street",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "hospital_room": {
+        "family": "ward",
+        "feature": "bedside",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "river_village": {
+        "family": "landscape",
+        "feature": "river_village",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "river_valley": {
+        "family": "landscape",
+        "feature": "river_valley",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "royal_treasury": {
+        "family": "vault",
+        "feature": "royal_treasury",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "mountain_mine": {
+        "family": "landscape",
+        "feature": "mountain_mine",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "wrecked_coast": {
+        "family": "landscape",
+        "feature": "rescue_harbor",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "rescue_office": {
+        "family": "office",
+        "feature": "evacuation_office",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "virtual_cell": {
+        "family": "corridor",
+        "feature": "virtual_cell",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "home_entry": {
+        "family": "home",
+        "feature": "home_entry",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "sacred_temple": {
+        "family": "palace",
+        "feature": "sacred_temple",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "reconstruction_lab": {
+        "family": "lab",
+        "feature": "reconstruction_lab",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "restricted_archive": {
+        "family": "vault",
+        "feature": "restricted_archive",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "forgotten_street": {
+        "family": "city",
+        "feature": "forgotten_street",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "broadcast_tower": {
+        "family": "office",
+        "feature": "broadcast_tower",
+        "light": "#51545a",
+        "dark": "#25272d"
+      }
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "episode_id": "PV_59_the_soldier_who_remembers_tomorrow",
+  "brand": "perilvote",
+  "internal_title": "The Soldier Who Remembers Tomorrow",
+  "source_number": 59,
+  "genre": "Supernatural war thriller",
+  "narration": "You've already watched every soldier under your command die.\nTomorrow.\nWhenever you fall asleep, you experience the following day's events.\nTonight, you discover that your planned offensive ends in disaster.\nYou request permission to cancel it.\nYour commander refuses.\nThen you remember something from the vision.\nYour soldiers' attack prevents the enemy from reaching a civilian evacuation convoy.\nRetreating would save your troops but expose thousands of families.\nChanging the battle plan might protect both groups, but your prediction only shows what happens under the original orders.\nYour soldiers are preparing their equipment.\nThey trust you completely.",
+  "decision": {
+    "question": "WHAT WOULD YOU DO?",
+    "choices": [
+      "Follow the original orders.",
+      "Withdraw and protect your soldiers.",
+      "Change the plan. Risk everyone."
+    ]
+  },
+  "duration": 43,
+  "characters": [
+    {
+      "id": "character_1",
+      "description": "commander — field uniform"
+    },
+    {
+      "id": "character_2",
+      "description": "senior commander — uniform"
+    },
+    {
+      "id": "character_3",
+      "description": "soldiers — distinct uniforms"
+    },
+    {
+      "id": "character_4",
+      "description": "civilian evacuees — families"
+    }
+  ],
+  "story_beats": [
+    {
+      "text": "You've already watched every soldier under your command die.",
+      "description": "Dream tableau of abandoned helmets and empty formation, no bodies or gore; commander reaches toward fading silhouettes.",
+      "environment": "future_vision",
+      "camera_brief": "Wide silhouette",
+      "sound": []
+    },
+    {
+      "text": "Tomorrow.",
+      "description": "Commander wakes abruptly, looks at date on bedside clock; breath catches.",
+      "environment": "field_quarters",
+      "camera_brief": "Hard cut",
+      "sound": [
+        {
+          "at": 0.15,
+          "cue": "tick"
+        }
+      ]
+    },
+    {
+      "text": "Whenever you fall asleep, you experience the following day's events.",
+      "description": "Closed eyes and next-day calendar overlay establish repeating ability, not actual future choice.",
+      "environment": "field_quarters",
+      "camera_brief": "Match cut",
+      "sound": []
+    },
+    {
+      "text": "Tonight, you discover that your planned offensive ends in disaster.",
+      "description": "Fictional distant battlefield flashes, empty formation and ruined equipment; no operational map or attack detail.",
+      "environment": "future_vision",
+      "camera_brief": "Evidence-style montage",
+      "sound": [
+        {
+          "at": 0.15,
+          "cue": "metal"
+        }
+      ]
+    },
+    {
+      "text": "You request permission to cancel it.",
+      "description": "Commander slides cancellation request to superior; correct hand contact.",
+      "environment": "command_post",
+      "camera_brief": "Two-shot",
+      "sound": []
+    },
+    {
+      "text": "Your commander refuses.",
+      "description": "Superior returns request stamped denied; protagonist recoils slightly.",
+      "environment": "command_post",
+      "camera_brief": "Close-up",
+      "sound": [
+        {
+          "at": 0.15,
+          "cue": "tick"
+        }
+      ]
+    },
+    {
+      "text": "Then you remember something from the vision.",
+      "description": "Commander notices civilian evacuation schedule beside dream notes; eyes widen.",
+      "environment": "field_quarters",
+      "camera_brief": "Tight reaction",
+      "sound": []
+    },
+    {
+      "text": "Your soldiers' attack prevents the enemy from reaching a civilian evacuation convoy.",
+      "description": "Symbolic defensive silhouettes and civilian convoy separated by landscape; no tactical movement or positions detailed.",
+      "environment": "future_vision",
+      "camera_brief": "Distant wide",
+      "sound": []
+    },
+    {
+      "text": "Retreating would save your troops but expose thousands of families.",
+      "description": "Families board buses carrying bags; commander views headcount on neutral record, no hypothetical attack outcome.",
+      "environment": "evacuation_staging",
+      "camera_brief": "Medium-wide",
+      "sound": []
+    },
+    {
+      "text": "Changing the battle plan might protect both groups, but your prediction only shows what happens under the original orders.",
+      "description": "Original orders beside blank alternative sheet; only original bears vision marker, no operational plan shown.",
+      "environment": "command_post",
+      "camera_brief": "Over shoulder",
+      "sound": []
+    },
+    {
+      "text": "Your soldiers are preparing their equipment.",
+      "description": "Soldiers fasten packs and check clothing; routine preparation, no weapon details.",
+      "environment": "field_quarters",
+      "camera_brief": "Tracking medium",
+      "sound": [
+        {
+          "at": 0.15,
+          "cue": "metal"
+        }
+      ]
+    },
+    {
+      "text": "They trust you completely.",
+      "description": "Soldier offers reassuring nod to commander; commander holds unopened orders, uncertain.",
+      "environment": "field_quarters",
+      "camera_brief": "Close-up",
+      "sound": []
+    }
+  ],
+  "environment": "future_vision",
+  "required_environments": [
+    "future_vision",
+    "field_quarters",
+    "command_post",
+    "evacuation_staging"
+  ],
+  "visual_instructions": "Author original native Canvas sets, character rigs and assets for this exact story. Do not use relay-room fallback. Use corrected rig motion and socket contacts; obey hazard red palette, progressive reveals, 7-second equal voting card. Do not render until missing native sets are implemented.",
+  "preproduction_status": "blocked_missing_native_assets",
+  "approved": false
+}

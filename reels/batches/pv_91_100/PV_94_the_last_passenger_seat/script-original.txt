@@ -1,0 +1,29 @@
+94. The Last Passenger Seat
+
+Your spaceship has one passenger nobody remembers boarding.
+
+His documents are perfect.
+
+But your medical scanner reveals that he isn’t human.
+
+He belongs to a species capable of perfectly imitating people.
+
+Then he shows you his original appearance.
+
+He’s a refugee escaping extermination.
+
+Your destination prohibits his species because of previous infiltration incidents.
+
+You could report him, knowing he would probably be deported.
+
+You could request asylum publicly, but passengers might panic and demand his removal.
+
+Or you could negotiate with a neutral colony willing to accept him, delaying everyone’s journey.
+
+He’s already befriended your crew.
+
+WHAT WOULD YOU DO?
+
+A — Report him to the authorities.
+B — Request asylum at your destination.
+C — Divert to a neutral colony.

@@ -1,0 +1,34 @@
+{
+  "episode_id": "PV_65_the_animals_at_your_door",
+  "brand": "perilvote",
+  "internal_title": "The Animals at Your Door",
+  "source_number": 65,
+  "genre": "Environmental survival · Humanity versus nature",
+  "narration": "Ten thousand animals are approaching your farm.\nThey're escaping a wildfire.\nYour land contains the only remaining passage between the mountains and a protected valley.\nBut your fences block their migration.\nOpening them would allow the animals to cross your crops.\nYou borrowed everything to plant those fields.\nLosing the harvest could bankrupt your family.\nThe authorities offer to redirect the animals through neighboring farmland.\nThat would transfer the damage to dozens of smaller farmers.\nYou could harvest early and clear a passage, but the herd might arrive before you finish.\nThe first animals reach your fence.",
+  "decision": {
+    "question": "WHAT WOULD YOU DO?",
+    "choices": [
+      "Open your farm immediately.",
+      "Accept the alternative route.",
+      "Harvest early. Risk the delay."
+    ]
+  },
+  "characters": [
+    {
+      "id": "c0",
+      "description": "farmer — work jacket"
+    },
+    {
+      "id": "c1",
+      "description": "partner — civilian coat"
+    },
+    {
+      "id": "c2",
+      "description": "official — uniform"
+    }
+  ],
+  "story_beats": [],
+  "dialogue": [],
+  "visual_instructions": "Native Canvas, corrected rig, story-specific set and prop assets, no outcomes. Unapproved review.",
+  "approved": false
+}

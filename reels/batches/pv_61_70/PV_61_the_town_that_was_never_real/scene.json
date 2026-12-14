@@ -1,0 +1,719 @@
+{
+  "episode_id": "PV_61_the_town_that_was_never_real",
+  "brand": "perilvote",
+  "title": "The Town That Was Never Real",
+  "duration": 44,
+  "characters": [
+    {
+      "id": "c0",
+      "description": "parent — civilian coat"
+    },
+    {
+      "id": "c1",
+      "description": "father — older civilian"
+    },
+    {
+      "id": "c2",
+      "description": "producer — uniform"
+    },
+    {
+      "id": "c3",
+      "description": "daughter — child pale pajamas"
+    }
+  ],
+  "shots": [
+    {
+      "start": 0,
+      "end": 2.8,
+      "environment": "tv_archive",
+      "transition": "cut",
+      "camera": {
+        "preset": "macro"
+      },
+      "assets": [
+        {
+          "id": "filmstrip"
+        }
+      ],
+      "actors": [
+        {
+          "id": "c0",
+          "action": "point"
+        }
+      ],
+      "caption": {
+        "text": "Your entire childhood was a television show."
+      },
+      "sound": [
+        {
+          "at": 0.12,
+          "cue": "relay"
+        }
+      ],
+      "effects": [],
+      "visual": {
+        "asset": "filmstrip",
+        "label": "YOUR LIFE ON AIR",
+        "layout": "macro",
+        "intensity": 0.38,
+        "side": -1
+      },
+      "source_direction": "Show filmstrip in tv archive to communicate: Your entire childhood was a television show."
+    },
+    {
+      "start": 2.8,
+      "end": 6.033333333333333,
+      "environment": "renovation_house",
+      "transition": "cut",
+      "camera": {
+        "preset": "evidence"
+      },
+      "assets": [
+        {
+          "id": "spy_camera"
+        }
+      ],
+      "actors": [
+        {
+          "id": "c0",
+          "action": "point"
+        }
+      ],
+      "caption": {
+        "text": "You discover hidden cameras while renovating your house."
+      },
+      "sound": [
+        {
+          "at": 0.12,
+          "cue": "metal"
+        }
+      ],
+      "effects": [],
+      "visual": {
+        "asset": "spy_camera",
+        "label": "HIDDEN CAMERA",
+        "layout": "evidence",
+        "intensity": 0.38,
+        "side": 1
+      },
+      "source_direction": "Show spy camera in renovation house to communicate: You discover hidden cameras while renovating your house."
+    },
+    {
+      "start": 6.033333333333333,
+      "end": 9.266666666666667,
+      "environment": "tv_archive",
+      "transition": "cut",
+      "camera": {
+        "preset": "macro"
+      },
+      "assets": [
+        {
+          "id": "birthday_tape"
+        }
+      ],
+      "actors": [
+        {
+          "id": "c0",
+          "action": "hold"
+        }
+      ],
+      "caption": {
+        "text": "Then you find recordings of your first birthday."
+      },
+      "sound": [
+        {
+          "at": 0.12,
+          "cue": "tick"
+        }
+      ],
+      "effects": [],
+      "visual": {
+        "asset": "birthday_tape",
+        "label": "FIRST BIRTHDAY",
+        "layout": "macro",
+        "intensity": 0.38,
+        "side": -1
+      },
+      "source_direction": "Show birthday tape in tv archive to communicate: Then you find recordings of your first birthday."
+    },
+    {
+      "start": 9.266666666666667,
+      "end": 12.866666666666667,
+      "environment": "tv_archive",
+      "transition": "cut",
+      "camera": {
+        "preset": "over"
+      },
+      "assets": [
+        {
+          "id": "paper"
+        }
+      ],
+      "actors": [
+        {
+          "id": "c0",
+          "action": "hold"
+        },
+        {
+          "id": "c1",
+          "action": "hold"
+        }
+      ],
+      "caption": {
+        "text": "Your parents signed a contract before you were born."
+      },
+      "sound": [
+        {
+          "at": 0.12,
+          "cue": "metal"
+        }
+      ],
+      "effects": [],
+      "visual": {
+        "asset": "paper",
+        "label": "SIGNED BEFORE BIRTH",
+        "layout": "over",
+        "intensity": 0.38,
+        "side": 1
+      },
+      "source_direction": "Show paper in tv archive to communicate: Your parents signed a contract before you were born."
+    },
+    {
+      "start": 12.866666666666667,
+      "end": 16.1,
+      "environment": "studio_street",
+      "transition": "cut",
+      "camera": {
+        "preset": "wide"
+      },
+      "assets": [
+        {
+          "id": "suburb"
+        }
+      ],
+      "actors": [
+        {
+          "id": "c0",
+          "action": "look"
+        }
+      ],
+      "caption": {
+        "text": "Every resident receives money from the show's profits."
+      },
+      "sound": [],
+      "effects": [],
+      "visual": {
+        "asset": "suburb",
+        "label": "PROFIT SHARING",
+        "layout": "wide",
+        "intensity": 0.38,
+        "side": -1
+      },
+      "source_direction": "Show suburb in studio street to communicate: Every resident receives money from the show's profits."
+    },
+    {
+      "start": 16.1,
+      "end": 18.1,
+      "environment": "child_bedroom",
+      "transition": "cut",
+      "camera": {
+        "preset": "medium"
+      },
+      "assets": [
+        {
+          "id": "spy_camera"
+        }
+      ],
+      "actors": [
+        {
+          "id": "c3",
+          "action": "point"
+        }
+      ],
+      "caption": {
+        "text": "But the children never consented."
+      },
+      "sound": [],
+      "effects": [],
+      "visual": {
+        "asset": "spy_camera",
+        "label": "",
+        "layout": "medium",
+        "intensity": 0.38,
+        "side": 1
+      },
+      "source_direction": "Show spy camera in child bedroom to communicate: But the children never consented."
+    },
+    {
+      "start": 18.1,
+      "end": 22.933333333333334,
+      "environment": "tv_control",
+      "transition": "cut",
+      "camera": {
+        "preset": "medium"
+      },
+      "assets": [
+        {
+          "id": "monitor"
+        }
+      ],
+      "actors": [
+        {
+          "id": "c0",
+          "action": "point"
+        },
+        {
+          "id": "c1",
+          "action": "point"
+        },
+        {
+          "id": "c2",
+          "action": "point"
+        }
+      ],
+      "caption": {
+        "text": "The producers offer you control of the show when your father retires."
+      },
+      "sound": [
+        {
+          "at": 0.12,
+          "cue": "relay"
+        }
+      ],
+      "effects": [],
+      "visual": {
+        "asset": "monitor",
+        "label": "CONTROL TRANSFER",
+        "layout": "medium",
+        "intensity": 0.38,
+        "side": -1
+      },
+      "source_direction": "Show monitor in tv control to communicate: The producers offer you control of the show when your father retires."
+    },
+    {
+      "start": 22.933333333333334,
+      "end": 26.133333333333333,
+      "environment": "child_bedroom",
+      "transition": "cut",
+      "camera": {
+        "preset": "over"
+      },
+      "assets": [
+        {
+          "id": "spy_camera"
+        }
+      ],
+      "actors": [
+        {
+          "id": "c0",
+          "action": "point"
+        }
+      ],
+      "caption": {
+        "text": "You could remove the cameras from children's homes."
+      },
+      "sound": [],
+      "effects": [],
+      "visual": {
+        "asset": "spy_camera",
+        "label": "CAMERA ACCESS",
+        "layout": "over",
+        "intensity": 0.38,
+        "side": 1
+      },
+      "source_direction": "Show spy camera in child bedroom to communicate: You could remove the cameras from children's homes."
+    },
+    {
+      "start": 26.133333333333333,
+      "end": 29.766666666666666,
+      "environment": "studio_street",
+      "transition": "cut",
+      "camera": {
+        "preset": "wide"
+      },
+      "assets": [
+        {
+          "id": "ledger"
+        }
+      ],
+      "actors": [
+        {
+          "id": "c0",
+          "action": "hold"
+        }
+      ],
+      "caption": {
+        "text": "Cancel everything, and hundreds of families lose their income."
+      },
+      "sound": [],
+      "effects": [],
+      "visual": {
+        "asset": "ledger",
+        "label": "HOUSEHOLD INCOME",
+        "layout": "wide",
+        "intensity": 0.38,
+        "side": -1
+      },
+      "source_direction": "Show ledger in studio street to communicate: Cancel everything, and hundreds of families lose their income."
+    },
+    {
+      "start": 29.766666666666666,
+      "end": 34.2,
+      "environment": "tv_control",
+      "transition": "cut",
+      "camera": {
+        "preset": "macro"
+      },
+      "assets": [
+        {
+          "id": "archive_wall"
+        }
+      ],
+      "actors": [
+        {
+          "id": "c0",
+          "action": "point"
+        }
+      ],
+      "caption": {
+        "text": "Expose the recordings publicly, and everyone's private lives become searchable forever."
+      },
+      "sound": [
+        {
+          "at": 0.12,
+          "cue": "tick"
+        }
+      ],
+      "effects": [],
+      "visual": {
+        "asset": "archive_wall",
+        "label": "SEARCHABLE RECORDINGS",
+        "layout": "macro",
+        "intensity": 0.38,
+        "side": 1
+      },
+      "source_direction": "Show archive wall in tv control to communicate: Expose the recordings publicly, and everyone's private lives become searchable forever."
+    },
+    {
+      "start": 34.2,
+      "end": 37,
+      "environment": "child_bedroom",
+      "transition": "cut",
+      "camera": {
+        "preset": "wide"
+      },
+      "assets": [
+        {
+          "id": "sleeping_child"
+        }
+      ],
+      "actors": [
+        {
+          "id": "c0",
+          "action": "look"
+        },
+        {
+          "id": "c3",
+          "action": "look"
+        }
+      ],
+      "caption": {
+        "text": "Your daughter is asleep beneath another camera."
+      },
+      "sound": [],
+      "effects": [],
+      "visual": {
+        "asset": "sleeping_child",
+        "label": "",
+        "layout": "wide",
+        "intensity": 0.38,
+        "side": -1
+      },
+      "source_direction": "Show sleeping child in child bedroom to communicate: Your daughter is asleep beneath another camera."
+    },
+    {
+      "start": 37,
+      "end": 44,
+      "environment": "child_bedroom",
+      "transition": "cut",
+      "camera": {
+        "preset": "decision"
+      },
+      "assets": [
+        {
+          "id": "sleeping_child"
+        }
+      ],
+      "actors": [
+        {
+          "id": "c0",
+          "action": "look"
+        },
+        {
+          "id": "c3",
+          "action": "look"
+        }
+      ],
+      "caption": {
+        "text": ""
+      },
+      "sound": [],
+      "effects": [],
+      "visual": {
+        "asset": "sleeping_child",
+        "label": "",
+        "layout": "wide",
+        "intensity": 0.38,
+        "side": -1
+      },
+      "source_direction": "Show sleeping child in child bedroom to communicate: Your daughter is asleep beneath another camera."
+    }
+  ],
+  "decision": {
+    "question": "WHAT WOULD YOU DO?",
+    "choices": [
+      "Cancel the show.",
+      "Take control. Protect the children.",
+      "Publicly expose the entire operation."
+    ]
+  },
+  "native_compiler": "perilvote_production_v1",
+  "registry": {
+    "worlds": {
+      "tv_archive": {
+        "family": "gallery",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "film_archive"
+      },
+      "renovation_house": {
+        "family": "home",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "renovation"
+      },
+      "studio_street": {
+        "family": "city",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "studio_street"
+      },
+      "child_bedroom": {
+        "family": "home",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "child_room"
+      },
+      "tv_control": {
+        "family": "office",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "broadcast_wall"
+      },
+      "enchanted_gate": {
+        "family": "landscape",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "enchanted_gate"
+      },
+      "monster_valley": {
+        "family": "landscape",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "monster_valley"
+      },
+      "healer_room": {
+        "family": "ward",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "healer_room"
+      },
+      "aqueduct": {
+        "family": "corridor",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "aqueduct"
+      },
+      "wedding_hall": {
+        "family": "palace",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "wedding_hall"
+      },
+      "palace_garden": {
+        "family": "landscape",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "palace_garden"
+      },
+      "treaty_chamber": {
+        "family": "palace",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "treaty_chamber"
+      },
+      "wedding_square": {
+        "family": "city",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "wedding_square"
+      },
+      "simulation_lab": {
+        "family": "lab",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "simulation_lab"
+      },
+      "virtual_cell": {
+        "family": "corridor",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "virtual_cell"
+      },
+      "home_entry": {
+        "family": "home",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "home_entry"
+      },
+      "policy_office": {
+        "family": "office",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "policy_office"
+      },
+      "release_yard": {
+        "family": "landscape",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "release_yard"
+      },
+      "farm_field": {
+        "family": "landscape",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "farm_field"
+      },
+      "wildfire_ridge": {
+        "family": "landscape",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "wildfire_ridge"
+      },
+      "farm_fence": {
+        "family": "landscape",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "farm_fence"
+      },
+      "farm_kitchen": {
+        "family": "home",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "farm_kitchen"
+      },
+      "neighbor_fields": {
+        "family": "landscape",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "neighbor_fields"
+      },
+      "voice_studio": {
+        "family": "vault",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "voice_studio"
+      },
+      "ad_street": {
+        "family": "city",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "ad_street"
+      },
+      "school_corridor": {
+        "family": "corridor",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "school_corridor"
+      },
+      "legal_office": {
+        "family": "office",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "legal_office"
+      },
+      "lighthouse_cliff": {
+        "family": "landscape",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "lighthouse_cliff"
+      },
+      "sea_cliff": {
+        "family": "landscape",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "sea_cliff"
+      },
+      "keeper_cottage": {
+        "family": "home",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "keeper_cottage"
+      },
+      "lamp_room": {
+        "family": "vault",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "lamp_room"
+      },
+      "career_school": {
+        "family": "office",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "career_school"
+      },
+      "art_room": {
+        "family": "home",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "art_room"
+      },
+      "pain_lab": {
+        "family": "lab",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "pain_lab"
+      },
+      "boardroom": {
+        "family": "office",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "boardroom"
+      },
+      "construction_site": {
+        "family": "landscape",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "construction_site"
+      },
+      "housing_estate": {
+        "family": "city",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "housing_estate"
+      },
+      "design_workshop": {
+        "family": "warehouse",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "design_workshop"
+      },
+      "hospital_room": {
+        "family": "ward",
+        "light": "#5f6267",
+        "dark": "#2d333b",
+        "feature": "bedside"
+      }
+    }
+  }
+}

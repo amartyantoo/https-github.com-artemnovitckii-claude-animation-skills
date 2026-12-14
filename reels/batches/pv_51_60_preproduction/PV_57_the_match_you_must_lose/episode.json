@@ -1,0 +1,152 @@
+{
+  "episode_id": "PV_57_the_match_you_must_lose",
+  "brand": "perilvote",
+  "internal_title": "The Match You Must Lose",
+  "source_number": 57,
+  "genre": "Realistic psychological dilemma",
+  "narration": "Winning tonight's championship could destroy your younger brother.\nYou're a professional fighter.\nHours before the final, your brother admits he's accumulated enormous gambling debts.\nHis creditors have forced him to arrange a bet against you.\nIf you win, they'll demand money he cannot repay.\nIf you deliberately lose, you'll betray your supporters and risk your career.\nYou could report everything to investigators.\nBut the championship would probably be suspended, and your brother could face prosecution for his involvement.\nHe tells you he's ready to accept the consequences.\nYour mother doesn't know anything.\nThe arena begins chanting your name.",
+  "decision": {
+    "question": "WHAT WOULD YOU DO?",
+    "choices": [
+      "Fight honestly. Risk his safety.",
+      "Deliberately lose the championship.",
+      "Expose the arrangement."
+    ]
+  },
+  "duration": 43,
+  "characters": [
+    {
+      "id": "character_1",
+      "description": "fighter — athletic build, wrapped hands"
+    },
+    {
+      "id": "character_2",
+      "description": "younger brother — casual hoodie"
+    },
+    {
+      "id": "character_3",
+      "description": "mother — civilian coat"
+    },
+    {
+      "id": "character_4",
+      "description": "coach — tracksuit"
+    },
+    {
+      "id": "character_5",
+      "description": "crowd — silhouettes"
+    }
+  ],
+  "story_beats": [
+    {
+      "text": "Winning tonight's championship could destroy your younger brother.",
+      "description": "Fighter's wrapped fist tightens beside championship belt; brother waits in shadow.",
+      "environment": "arena_tunnel",
+      "camera_brief": "Close-up",
+      "sound": [
+        {
+          "at": 0.15,
+          "cue": "metal"
+        }
+      ]
+    },
+    {
+      "text": "You're a professional fighter.",
+      "description": "Coach adjusts fighter's gloves; equipment, benches and event poster identify setting.",
+      "environment": "locker_room",
+      "camera_brief": "Wide",
+      "sound": []
+    },
+    {
+      "text": "Hours before the final, your brother admits he's accumulated enormous gambling debts.",
+      "description": "Brother enters, shoulders hunched, shows debt notice; fighter stops wrapping hands.",
+      "environment": "locker_room",
+      "camera_brief": "Two-shot",
+      "sound": [
+        {
+          "at": 0.15,
+          "cue": "tick"
+        }
+      ]
+    },
+    {
+      "text": "His creditors have forced him to arrange a bet against you.",
+      "description": "A fictional message shows coercion and bet against fighter, no real wagering instructions.",
+      "environment": "locker_room",
+      "camera_brief": "Phone evidence insert",
+      "sound": [
+        {
+          "at": 0.15,
+          "cue": "relay"
+        }
+      ]
+    },
+    {
+      "text": "If you win, they'll demand money he cannot repay.",
+      "description": "Brother looks down at debt total; fighter's fist relaxes.",
+      "environment": "locker_room",
+      "camera_brief": "Reaction",
+      "sound": []
+    },
+    {
+      "text": "If you deliberately lose, you'll betray your supporters and risk your career.",
+      "description": "Fighter looks through tunnel at supporters holding banners and championship lights; career contract in locker memory.",
+      "environment": "arena_tunnel",
+      "camera_brief": "Wide reveal",
+      "sound": []
+    },
+    {
+      "text": "You could report everything to investigators.",
+      "description": "Fighter holds phone above investigator contact but does not call.",
+      "environment": "locker_room",
+      "camera_brief": "Macro",
+      "sound": [
+        {
+          "at": 0.15,
+          "cue": "tick"
+        }
+      ]
+    },
+    {
+      "text": "But the championship would probably be suspended, and your brother could face prosecution for his involvement.",
+      "description": "Fighter and brother study hearing/suspension possibilities on a fictional official notice; no outcome displayed.",
+      "environment": "locker_room",
+      "camera_brief": "Medium",
+      "sound": []
+    },
+    {
+      "text": "He tells you he's ready to accept the consequences.",
+      "description": "Brother lifts his gaze, hands open; fighter meets his eyes.",
+      "environment": "locker_room",
+      "camera_brief": "Tight two-shot",
+      "sound": []
+    },
+    {
+      "text": "Your mother doesn't know anything.",
+      "description": "Mother in crowd holding a supportive sign, unaware of the private conversation.",
+      "environment": "arena_concourse",
+      "camera_brief": "Medium",
+      "sound": []
+    },
+    {
+      "text": "The arena begins chanting your name.",
+      "description": "Arena entrance lights rise, crowd gestures in rhythm; fighter takes a breath but stays at threshold.",
+      "environment": "arena_tunnel",
+      "camera_brief": "Behind fighter",
+      "sound": [
+        {
+          "at": 0.15,
+          "cue": "motor"
+        }
+      ]
+    }
+  ],
+  "environment": "arena_tunnel",
+  "required_environments": [
+    "arena_tunnel",
+    "locker_room",
+    "arena_concourse"
+  ],
+  "visual_instructions": "Author original native Canvas sets, character rigs and assets for this exact story. Do not use relay-room fallback. Use corrected rig motion and socket contacts; obey hazard red palette, progressive reveals, 7-second equal voting card. Do not render until missing native sets are implemented.",
+  "preproduction_status": "blocked_missing_native_assets",
+  "approved": false
+}

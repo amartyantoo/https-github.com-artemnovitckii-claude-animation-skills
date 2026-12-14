@@ -1,0 +1,38 @@
+{
+  "episode_id": "PV_66_the_voice_you_sold",
+  "brand": "perilvote",
+  "internal_title": "The Voice You Sold",
+  "source_number": 66,
+  "genre": "Technological thriller · Identity versus responsibility",
+  "narration": "Your voice is telling people to do things you'd never agree to.\nYears ago, you sold its digital rights to pay for your mother's surgery.\nNow the company uses it in political advertisements.\nPeople believe you're personally endorsing them.\nYour daughter is being bullied because of it.\nThe company offers to return your voice rights if you repay the original amount, plus compensation.\nThat would cost you your home.\nYou could challenge the contract in court, but the advertisements would continue during the trial.\nOr launch a public campaign exposing the company's practices.\nDoing so would also reveal your mother's private medical history.",
+  "decision": {
+    "question": "WHAT WOULD YOU DO?",
+    "choices": [
+      "Sell your home. Buy back your voice.",
+      "Challenge the contract in court.",
+      "Expose the company publicly."
+    ]
+  },
+  "characters": [
+    {
+      "id": "c0",
+      "description": "voice owner — civilian coat"
+    },
+    {
+      "id": "c1",
+      "description": "mother — older patient"
+    },
+    {
+      "id": "c2",
+      "description": "daughter — child pale uniform"
+    },
+    {
+      "id": "c3",
+      "description": "company lawyer — uniform"
+    }
+  ],
+  "story_beats": [],
+  "dialogue": [],
+  "visual_instructions": "Native Canvas, corrected rig, story-specific set and prop assets, no outcomes. Unapproved review.",
+  "approved": false
+}

@@ -1,0 +1,198 @@
+{
+  "timing_source": "provisional word-count estimate at 165 words/min; not Kokoro aligned",
+  "duration": 45,
+  "decision_start": 38,
+  "shots": [
+    {
+      "shot": 1,
+      "start": 0,
+      "end": 2.933333333333333,
+      "environment": "spacecraft_lab",
+      "camera": "Close-up",
+      "narration": "Something aboard your spacecraft has learned to speak.",
+      "action": "Translucent containment wall, small alien face turns toward microphone; waveform changes into a speech pattern.",
+      "sound": [
+        {
+          "at": 0.15,
+          "cue": "relay"
+        }
+      ],
+      "status": "requires_native_asset_and_scene_implementation"
+    },
+    {
+      "shot": 2,
+      "start": 2.933333333333333,
+      "end": 6.566666666666666,
+      "environment": "spacecraft_lab",
+      "camera": "Insert flashback",
+      "narration": "It was discovered inside a rock collected from another planet.",
+      "action": "Gloved researcher places a split alien rock sample beneath microscope; sample label shows fictional planet.",
+      "sound": [
+        {
+          "at": 0.15,
+          "cue": "metal"
+        }
+      ],
+      "status": "requires_native_asset_and_scene_implementation"
+    },
+    {
+      "shot": 3,
+      "start": 6.566666666666666,
+      "end": 8.766666666666667,
+      "environment": "spacecraft_lab",
+      "camera": "Macro",
+      "narration": "Scientists initially believed it was microscopic.",
+      "action": "Microscope image and archival scale bar show tiny sample, match cut to growth record.",
+      "sound": [
+        {
+          "at": 0.15,
+          "cue": "tick"
+        }
+      ],
+      "status": "requires_native_asset_and_scene_implementation"
+    },
+    {
+      "shot": 4,
+      "start": 8.766666666666667,
+      "end": 11.333333333333334,
+      "environment": "spacecraft_lab",
+      "camera": "Wide reveal",
+      "narration": "Now it's the size of a child.",
+      "action": "Camera reveals creature upright beside measurement grid, human researcher behind barrier; it steps back cautiously.",
+      "sound": [],
+      "status": "requires_native_asset_and_scene_implementation"
+    },
+    {
+      "shot": 5,
+      "start": 11.333333333333334,
+      "end": 12.8,
+      "environment": "spacecraft_lab",
+      "camera": "Medium",
+      "narration": "It understands your language.",
+      "action": "Researcher speaks through intercom; creature tilts head and responds with expressive gestures.",
+      "sound": [],
+      "status": "requires_native_asset_and_scene_implementation"
+    },
+    {
+      "shot": 6,
+      "start": 12.8,
+      "end": 14.966666666666667,
+      "environment": "spacecraft_lab",
+      "camera": "Tight face",
+      "narration": "And it's terrified of being destroyed.",
+      "action": "Creature recoils from an alarm and clutches its own arms; researcher lowers hand gently.",
+      "sound": [
+        {
+          "at": 0.15,
+          "cue": "tick"
+        }
+      ],
+      "status": "requires_native_asset_and_scene_implementation"
+    },
+    {
+      "shot": 7,
+      "start": 14.966666666666667,
+      "end": 19.366666666666667,
+      "environment": "spacecraft_bridge",
+      "camera": "Over shoulder",
+      "narration": "Earth refuses to let your spacecraft land until the organism is eliminated.",
+      "action": "Earth visible through viewport; landing request denied with quarantine condition on monitor.",
+      "sound": [
+        {
+          "at": 0.15,
+          "cue": "relay"
+        }
+      ],
+      "status": "requires_native_asset_and_scene_implementation"
+    },
+    {
+      "shot": 8,
+      "start": 19.366666666666667,
+      "end": 23.033333333333335,
+      "environment": "spacecraft_lab",
+      "camera": "Evidence insert",
+      "narration": "But your researchers discover that its biology could revolutionize medicine.",
+      "action": "Researcher compares tissue sample readouts showing potential repair activity, marked hypothetical.",
+      "sound": [],
+      "status": "requires_native_asset_and_scene_implementation"
+    },
+    {
+      "shot": 9,
+      "start": 23.033333333333335,
+      "end": 25.566666666666666,
+      "environment": "spacecraft_bridge",
+      "camera": "Wide window",
+      "narration": "An orbital laboratory offers to contain it.",
+      "action": "Orbital station outside window; inbound containment offer appears on communication panel.",
+      "sound": [
+        {
+          "at": 0.15,
+          "cue": "relay"
+        }
+      ],
+      "status": "requires_native_asset_and_scene_implementation"
+    },
+    {
+      "shot": 10,
+      "start": 25.566666666666666,
+      "end": 28.5,
+      "environment": "spacecraft_bridge",
+      "camera": "Macro display",
+      "narration": "Unfortunately, transferring it carries an unknown contamination risk.",
+      "action": "Transfer simulation shows uncertain containment boundary; no specific real biological procedure.",
+      "sound": [
+        {
+          "at": 0.15,
+          "cue": "tick"
+        }
+      ],
+      "status": "requires_native_asset_and_scene_implementation"
+    },
+    {
+      "shot": 11,
+      "start": 28.5,
+      "end": 35.06666666666667,
+      "environment": "spacecraft_bridge",
+      "camera": "Medium",
+      "narration": "You could return it to its original planet, but your crew would spend another eight years in space.",
+      "action": "Navigation map displays return route and eight-year transit, crew exchange worried looks.",
+      "sound": [],
+      "status": "requires_native_asset_and_scene_implementation"
+    },
+    {
+      "shot": 12,
+      "start": 35.06666666666667,
+      "end": 38,
+      "environment": "spacecraft_lab",
+      "camera": "Intimate close-up",
+      "narration": "It asks whether it's being punished for existing.",
+      "action": "Creature reaches toward the transparent barrier; captain raises open palm opposite without contact.",
+      "sound": [],
+      "status": "requires_native_asset_and_scene_implementation"
+    },
+    {
+      "shot": 13,
+      "start": 38,
+      "end": 45,
+      "environment": "spacecraft_lab",
+      "camera": "Stable cinematic decision composition",
+      "action": "Maintain the unresolved final pose and subtle environmental movement. Display all three choices simultaneously, equal typography and emphasis, wrap long text; no outcome.",
+      "decision": {
+        "question": "WHAT WOULD YOU DO?",
+        "choices": [
+          "Eliminate the organism.",
+          "Transfer it to the laboratory.",
+          "Return it to its home planet."
+        ]
+      },
+      "sound": [],
+      "status": "requires_visual_QA"
+    }
+  ],
+  "review_note": "Speculative alien biology. Unknown contamination risk is explicit; orbital containment is not guaranteed. Keep child-sized creature nonhuman, vulnerable, not grotesque; no lethal outcome depicted.",
+  "blocking_missing_environments": [
+    "spacecraft_lab",
+    "spacecraft_bridge"
+  ],
+  "choice_length_blockers": []
+}

@@ -1,0 +1,728 @@
+{
+  "episode_id": "PV_106_the_captain_who_broke_the_rules",
+  "brand": "perilvote",
+  "title": "The Captain Who Broke the Rules",
+  "duration": 44,
+  "characters": [
+    {
+      "id": "c0",
+      "description": "rescue commander — officer"
+    },
+    {
+      "id": "c1",
+      "description": "captain — uniform"
+    },
+    {
+      "id": "c2",
+      "description": "survivor — civilian coat"
+    }
+  ],
+  "shots": [
+    {
+      "start": 0,
+      "end": 4.033333333333333,
+      "environment": "rescue_harbor",
+      "transition": "cut",
+      "camera": {
+        "preset": "wide"
+      },
+      "assets": [
+        {
+          "id": "rescue_boat"
+        }
+      ],
+      "actors": [],
+      "caption": {
+        "text": "Your best captain saved forty passengers by disobeying your orders."
+      },
+      "sound": [],
+      "effects": [],
+      "visual": {
+        "asset": "rescue_boat",
+        "label": "",
+        "layout": "wide",
+        "intensity": 0.34,
+        "side": -1
+      },
+      "source_direction": "Show rescue boat in rescue harbor for Your best captain saved forty passengers by disobeying your orders."
+    },
+    {
+      "start": 4.033333333333333,
+      "end": 6.833333333333333,
+      "environment": "wrecked_coast",
+      "transition": "cut",
+      "camera": {
+        "preset": "wide"
+      },
+      "assets": [
+        {
+          "id": "wrecked_boat"
+        }
+      ],
+      "actors": [],
+      "caption": {
+        "text": "But his rescue ship is now destroyed."
+      },
+      "sound": [],
+      "effects": [],
+      "visual": {
+        "asset": "wrecked_boat",
+        "label": "",
+        "layout": "wide",
+        "intensity": 0.34,
+        "side": 1
+      },
+      "source_direction": "Show wrecked boat in wrecked coast for But his rescue ship is now destroyed."
+    },
+    {
+      "start": 6.833333333333333,
+      "end": 10.466666666666667,
+      "environment": "rescue_office",
+      "transition": "cut",
+      "camera": {
+        "preset": "macro"
+      },
+      "assets": [
+        {
+          "id": "phone"
+        }
+      ],
+      "actors": [
+        {
+          "id": "c0",
+          "action": "look"
+        }
+      ],
+      "caption": {
+        "text": "You had ordered him to wait for safer conditions."
+      },
+      "sound": [
+        {
+          "at": 0.12,
+          "cue": "relay"
+        }
+      ],
+      "effects": [],
+      "visual": {
+        "asset": "phone",
+        "label": "HOLD POSITION",
+        "layout": "macro",
+        "intensity": 0.34,
+        "side": -1
+      },
+      "source_direction": "Show phone in rescue office for You had ordered him to wait for safer conditions."
+    },
+    {
+      "start": 10.466666666666667,
+      "end": 13.666666666666666,
+      "environment": "wrecked_coast",
+      "transition": "cut",
+      "camera": {
+        "preset": "wide"
+      },
+      "assets": [
+        {
+          "id": "stranded_passengers"
+        }
+      ],
+      "actors": [],
+      "caption": {
+        "text": "He knew the passengers might drown before then."
+      },
+      "sound": [],
+      "effects": [],
+      "visual": {
+        "asset": "stranded_passengers",
+        "label": "",
+        "layout": "wide",
+        "intensity": 0.34,
+        "side": 1
+      },
+      "source_direction": "Show stranded passengers in wrecked coast for He knew the passengers might drown before then."
+    },
+    {
+      "start": 13.666666666666666,
+      "end": 14.866666666666667,
+      "environment": "wrecked_coast",
+      "transition": "cut",
+      "camera": {
+        "preset": "tracking"
+      },
+      "assets": [
+        {
+          "id": "rescue_boat"
+        }
+      ],
+      "actors": [],
+      "caption": {
+        "text": "He acted anyway."
+      },
+      "sound": [],
+      "effects": [],
+      "visual": {
+        "asset": "rescue_boat",
+        "label": "",
+        "layout": "tracking",
+        "intensity": 0.34,
+        "side": -1
+      },
+      "source_direction": "Show rescue boat in wrecked coast for He acted anyway."
+    },
+    {
+      "start": 14.866666666666667,
+      "end": 19.7,
+      "environment": "rescue_harbor",
+      "transition": "cut",
+      "camera": {
+        "preset": "wide"
+      },
+      "assets": [
+        {
+          "id": "wrecked_boat"
+        }
+      ],
+      "actors": [],
+      "caption": {
+        "text": "Nobody died, but the coastline has lost its only heavy rescue vessel."
+      },
+      "sound": [],
+      "effects": [],
+      "visual": {
+        "asset": "wrecked_boat",
+        "label": "",
+        "layout": "wide",
+        "intensity": 0.34,
+        "side": 1
+      },
+      "source_direction": "Show wrecked boat in rescue harbor for Nobody died, but the coastline has lost its only heavy rescue vessel."
+    },
+    {
+      "start": 19.7,
+      "end": 21.733333333333334,
+      "environment": "rescue_office",
+      "transition": "cut",
+      "camera": {
+        "preset": "macro"
+      },
+      "assets": [
+        {
+          "id": "calendar"
+        }
+      ],
+      "actors": [
+        {
+          "id": "c0",
+          "action": "look"
+        }
+      ],
+      "caption": {
+        "text": "Replacing it will take months."
+      },
+      "sound": [
+        {
+          "at": 0.12,
+          "cue": "tick"
+        }
+      ],
+      "effects": [],
+      "visual": {
+        "asset": "calendar",
+        "label": "REPLACEMENT",
+        "layout": "macro",
+        "intensity": 0.34,
+        "side": -1
+      },
+      "source_direction": "Show calendar in rescue office for Replacing it will take months."
+    },
+    {
+      "start": 21.733333333333334,
+      "end": 25.733333333333334,
+      "environment": "rescue_office",
+      "transition": "cut",
+      "camera": {
+        "preset": "macro"
+      },
+      "assets": [
+        {
+          "id": "medal"
+        }
+      ],
+      "actors": [
+        {
+          "id": "c0",
+          "action": "look"
+        }
+      ],
+      "caption": {
+        "text": "Rewarding him could encourage other captains to ignore safety procedures."
+      },
+      "sound": [],
+      "effects": [],
+      "visual": {
+        "asset": "medal",
+        "label": "",
+        "layout": "macro",
+        "intensity": 0.34,
+        "side": 1
+      },
+      "source_direction": "Show medal in rescue office for Rewarding him could encourage other captains to ignore safety procedures."
+    },
+    {
+      "start": 25.733333333333334,
+      "end": 29.366666666666667,
+      "environment": "rescue_office",
+      "transition": "cut",
+      "camera": {
+        "preset": "macro"
+      },
+      "assets": [
+        {
+          "id": "paper"
+        }
+      ],
+      "actors": [
+        {
+          "id": "c0",
+          "action": "hold"
+        }
+      ],
+      "caption": {
+        "text": "Punishing him could make rescuers hesitate during future emergencies."
+      },
+      "sound": [
+        {
+          "at": 0.12,
+          "cue": "metal"
+        }
+      ],
+      "effects": [],
+      "visual": {
+        "asset": "paper",
+        "label": "DISCIPLINARY REVIEW",
+        "layout": "macro",
+        "intensity": 0.34,
+        "side": -1
+      },
+      "source_direction": "Show paper in rescue office for Punishing him could make rescuers hesitate during future emergencies."
+    },
+    {
+      "start": 29.366666666666667,
+      "end": 34.2,
+      "environment": "rescue_office",
+      "transition": "cut",
+      "camera": {
+        "preset": "macro"
+      },
+      "assets": [
+        {
+          "id": "paper"
+        }
+      ],
+      "actors": [
+        {
+          "id": "c0",
+          "action": "hold"
+        }
+      ],
+      "caption": {
+        "text": "You could retain him while introducing stricter independent reviews of emergency decisions."
+      },
+      "sound": [
+        {
+          "at": 0.12,
+          "cue": "metal"
+        }
+      ],
+      "effects": [],
+      "visual": {
+        "asset": "paper",
+        "label": "INDEPENDENT OVERSIGHT",
+        "layout": "macro",
+        "intensity": 0.34,
+        "side": 1
+      },
+      "source_direction": "Show paper in rescue office for You could retain him while introducing stricter independent reviews of emergency decisions."
+    },
+    {
+      "start": 34.2,
+      "end": 37,
+      "environment": "rescue_harbor",
+      "transition": "cut",
+      "camera": {
+        "preset": "wide"
+      },
+      "assets": [
+        {
+          "id": "quiet_group"
+        }
+      ],
+      "actors": [],
+      "caption": {
+        "text": "The rescued passengers are demanding a medal."
+      },
+      "sound": [],
+      "effects": [],
+      "visual": {
+        "asset": "quiet_group",
+        "label": "",
+        "layout": "wide",
+        "intensity": 0.34,
+        "side": -1
+      },
+      "source_direction": "Show quiet group in rescue harbor for The rescued passengers are demanding a medal."
+    },
+    {
+      "start": 37,
+      "end": 44,
+      "environment": "rescue_harbor",
+      "transition": "cut",
+      "camera": {
+        "preset": "decision"
+      },
+      "assets": [
+        {
+          "id": "quiet_group"
+        }
+      ],
+      "actors": [],
+      "caption": {
+        "text": ""
+      },
+      "sound": [],
+      "effects": [],
+      "visual": {
+        "asset": "quiet_group",
+        "label": "",
+        "layout": "wide",
+        "intensity": 0.34,
+        "side": -1
+      },
+      "source_direction": "Show quiet group in rescue harbor for The rescued passengers are demanding a medal."
+    }
+  ],
+  "decision": {
+    "question": "WHAT WOULD YOU DO?",
+    "choices": [
+      "Publicly reward his decision.",
+      "Suspend him for disobedience.",
+      "Retain him under stricter oversight."
+    ]
+  },
+  "native_compiler": "perilvote_production_v1",
+  "registry": {
+    "worlds": {
+      "spirit_bridge": {
+        "family": "landscape",
+        "feature": "spirit_bridge",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "bridge_underpass": {
+        "family": "landscape",
+        "feature": "bridge_underpass",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "bridge_works": {
+        "family": "landscape",
+        "feature": "bridge_works",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "ancient_archive": {
+        "family": "vault",
+        "feature": "ancient_archive",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "silent_street": {
+        "family": "city",
+        "feature": "silent_street",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "subterranean_tunnel": {
+        "family": "corridor",
+        "feature": "subterranean_tunnel",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "evacuation_office": {
+        "family": "office",
+        "feature": "evacuation_office",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "rescue_harbor": {
+        "family": "landscape",
+        "feature": "rescue_harbor",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "silent_factory": {
+        "family": "warehouse",
+        "feature": "silent_factory",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "debt_lab": {
+        "family": "lab",
+        "feature": "debt_lab",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "neighbor_home": {
+        "family": "home",
+        "feature": "neighbor_home",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "debt_office": {
+        "family": "office",
+        "feature": "debt_office",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "passenger_ship": {
+        "family": "corridor",
+        "feature": "passenger_ship",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "ship_medbay": {
+        "family": "lab",
+        "feature": "ship_medbay",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "ship_bridge": {
+        "family": "office",
+        "feature": "ship_bridge",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "dream_cinema": {
+        "family": "gallery",
+        "feature": "dream_cinema",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "dream_lab": {
+        "family": "lab",
+        "feature": "dream_lab",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "volunteer_home": {
+        "family": "home",
+        "feature": "volunteer_home",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "dream_office": {
+        "family": "office",
+        "feature": "dream_office",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "winter_granary": {
+        "family": "warehouse",
+        "feature": "winter_granary",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "burned_fields": {
+        "family": "landscape",
+        "feature": "burned_fields",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "enemy_village": {
+        "family": "landscape",
+        "feature": "enemy_village",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "medieval_council": {
+        "family": "palace",
+        "feature": "medieval_council",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "clock_workshop": {
+        "family": "home",
+        "feature": "clock_workshop",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "grave_street": {
+        "family": "city",
+        "feature": "grave_street",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "memorial_square": {
+        "family": "landscape",
+        "feature": "memorial_square",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "lunar_surface": {
+        "family": "landscape",
+        "feature": "lunar_surface",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "lunar_habitat": {
+        "family": "lab",
+        "feature": "lunar_habitat",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "prison_meeting": {
+        "family": "corridor",
+        "feature": "prison_meeting",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "polling_hall": {
+        "family": "office",
+        "feature": "polling_hall",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "election_office": {
+        "family": "office",
+        "feature": "election_office",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "aid_warehouse": {
+        "family": "warehouse",
+        "feature": "winter_granary",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "giant_village": {
+        "family": "landscape",
+        "feature": "giant_village",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "mountain_pass": {
+        "family": "landscape",
+        "feature": "mountain_pass",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "sealed_archive": {
+        "family": "vault",
+        "feature": "ancient_archive",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "field_tent": {
+        "family": "tent",
+        "feature": "briefing",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "medieval_square": {
+        "family": "landscape",
+        "feature": "medieval_square",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "evacuation_street": {
+        "family": "city",
+        "feature": "silent_street",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "hospital_room": {
+        "family": "ward",
+        "feature": "bedside",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "river_village": {
+        "family": "landscape",
+        "feature": "river_village",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "river_valley": {
+        "family": "landscape",
+        "feature": "river_valley",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "royal_treasury": {
+        "family": "vault",
+        "feature": "royal_treasury",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "mountain_mine": {
+        "family": "landscape",
+        "feature": "mountain_mine",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "wrecked_coast": {
+        "family": "landscape",
+        "feature": "rescue_harbor",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "rescue_office": {
+        "family": "office",
+        "feature": "evacuation_office",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "virtual_cell": {
+        "family": "corridor",
+        "feature": "virtual_cell",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "home_entry": {
+        "family": "home",
+        "feature": "home_entry",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "sacred_temple": {
+        "family": "palace",
+        "feature": "sacred_temple",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "reconstruction_lab": {
+        "family": "lab",
+        "feature": "reconstruction_lab",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "restricted_archive": {
+        "family": "vault",
+        "feature": "restricted_archive",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "forgotten_street": {
+        "family": "city",
+        "feature": "forgotten_street",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "broadcast_tower": {
+        "family": "office",
+        "feature": "broadcast_tower",
+        "light": "#51545a",
+        "dark": "#25272d"
+      }
+    }
+  }
+}

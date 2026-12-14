@@ -1,0 +1,700 @@
+{
+  "episode_id": "PV_92_the_city_that_must_stay_silent",
+  "brand": "perilvote",
+  "title": "The City That Must Stay Silent",
+  "duration": 44,
+  "characters": [
+    {
+      "id": "c0",
+      "description": "evacuation coordinator — officer"
+    },
+    {
+      "id": "c1",
+      "description": "engineer — work jacket"
+    },
+    {
+      "id": "c2",
+      "description": "resident — civilian coat"
+    }
+  ],
+  "shots": [
+    {
+      "start": 0,
+      "end": 3.6666666666666665,
+      "environment": "silent_street",
+      "transition": "cut",
+      "camera": {
+        "preset": "wide"
+      },
+      "assets": [
+        {
+          "id": "silent_city"
+        }
+      ],
+      "actors": [
+        {
+          "id": "c0",
+          "action": "look"
+        }
+      ],
+      "caption": {
+        "text": "Your entire city has been silent for three days."
+      },
+      "sound": [],
+      "effects": [],
+      "visual": {
+        "asset": "silent_city",
+        "label": "",
+        "layout": "wide",
+        "intensity": 0.34,
+        "side": -1
+      },
+      "source_direction": "Show silent city in silent street for Your entire city has been silent for three days."
+    },
+    {
+      "start": 3.6666666666666665,
+      "end": 6.1,
+      "environment": "subterranean_tunnel",
+      "transition": "cut",
+      "camera": {
+        "preset": "wide"
+      },
+      "assets": [
+        {
+          "id": "vibration_beast"
+        }
+      ],
+      "actors": [],
+      "caption": {
+        "text": "Creatures underground hunt by following vibrations."
+      },
+      "sound": [],
+      "effects": [],
+      "visual": {
+        "asset": "vibration_beast",
+        "label": "",
+        "layout": "wide",
+        "intensity": 0.34,
+        "side": 1
+      },
+      "source_direction": "Show vibration beast in subterranean tunnel for Creatures underground hunt by following vibrations."
+    },
+    {
+      "start": 6.1,
+      "end": 8.933333333333334,
+      "environment": "silent_street",
+      "transition": "cut",
+      "camera": {
+        "preset": "wide"
+      },
+      "assets": [
+        {
+          "id": "parked_car"
+        }
+      ],
+      "actors": [
+        {
+          "id": "c0",
+          "action": "look"
+        }
+      ],
+      "caption": {
+        "text": "Even starting a car could attract them."
+      },
+      "sound": [],
+      "effects": [],
+      "visual": {
+        "asset": "parked_car",
+        "label": "",
+        "layout": "wide",
+        "intensity": 0.34,
+        "side": -1
+      },
+      "source_direction": "Show parked car in silent street for Even starting a car could attract them."
+    },
+    {
+      "start": 8.933333333333334,
+      "end": 10.966666666666667,
+      "environment": "evacuation_office",
+      "transition": "cut",
+      "camera": {
+        "preset": "macro"
+      },
+      "assets": [
+        {
+          "id": "phone"
+        }
+      ],
+      "actors": [
+        {
+          "id": "c0",
+          "action": "look"
+        }
+      ],
+      "caption": {
+        "text": "Then an emergency message arrives."
+      },
+      "sound": [],
+      "effects": [],
+      "visual": {
+        "asset": "phone",
+        "label": "RESCUE MESSAGE",
+        "layout": "macro",
+        "intensity": 0.34,
+        "side": 1
+      },
+      "source_direction": "Show phone in evacuation office for Then an emergency message arrives."
+    },
+    {
+      "start": 10.966666666666667,
+      "end": 17.5,
+      "environment": "rescue_harbor",
+      "transition": "cut",
+      "camera": {
+        "preset": "wide"
+      },
+      "assets": [
+        {
+          "id": "rescue_fleet"
+        }
+      ],
+      "actors": [],
+      "caption": {
+        "text": "A rescue fleet is waiting offshore, but reaching it requires thousands of people to move simultaneously."
+      },
+      "sound": [],
+      "effects": [],
+      "visual": {
+        "asset": "rescue_fleet",
+        "label": "",
+        "layout": "wide",
+        "intensity": 0.34,
+        "side": -1
+      },
+      "source_direction": "Show rescue fleet in rescue harbor for A rescue fleet is waiting offshore, but reaching it requires thousands of people to move simultaneously."
+    },
+    {
+      "start": 17.5,
+      "end": 22.766666666666666,
+      "environment": "silent_factory",
+      "transition": "cut",
+      "camera": {
+        "preset": "wide"
+      },
+      "assets": [
+        {
+          "id": "factory_motor"
+        }
+      ],
+      "actors": [
+        {
+          "id": "c0",
+          "action": "look"
+        }
+      ],
+      "caption": {
+        "text": "Engineers propose using an abandoned factory to draw the creatures away with machinery."
+      },
+      "sound": [],
+      "effects": [],
+      "visual": {
+        "asset": "factory_motor",
+        "label": "",
+        "layout": "wide",
+        "intensity": 0.34,
+        "side": 1
+      },
+      "source_direction": "Show factory motor in silent factory for Engineers propose using an abandoned factory to draw the creatures away with machinery."
+    },
+    {
+      "start": 22.766666666666666,
+      "end": 26.833333333333332,
+      "environment": "silent_factory",
+      "transition": "cut",
+      "camera": {
+        "preset": "medium"
+      },
+      "assets": [
+        {
+          "id": "factory_motor"
+        }
+      ],
+      "actors": [
+        {
+          "id": "c1",
+          "action": "look"
+        }
+      ],
+      "caption": {
+        "text": "Unfortunately, workers would need to remain inside to operate it."
+      },
+      "sound": [],
+      "effects": [],
+      "visual": {
+        "asset": "factory_motor",
+        "label": "",
+        "layout": "medium",
+        "intensity": 0.34,
+        "side": -1
+      },
+      "source_direction": "Show factory motor in silent factory for Unfortunately, workers would need to remain inside to operate it."
+    },
+    {
+      "start": 26.833333333333332,
+      "end": 31.7,
+      "environment": "silent_street",
+      "transition": "cut",
+      "camera": {
+        "preset": "tracking"
+      },
+      "assets": [
+        {
+          "id": "quiet_group"
+        }
+      ],
+      "actors": [
+        {
+          "id": "c2",
+          "action": "look"
+        }
+      ],
+      "caption": {
+        "text": "You could evacuate small groups quietly instead, but supplies are running out."
+      },
+      "sound": [],
+      "effects": [],
+      "visual": {
+        "asset": "quiet_group",
+        "label": "",
+        "layout": "tracking",
+        "intensity": 0.34,
+        "side": 1
+      },
+      "source_direction": "Show quiet group in silent street for You could evacuate small groups quietly instead, but supplies are running out."
+    },
+    {
+      "start": 31.7,
+      "end": 35.36666666666667,
+      "environment": "evacuation_office",
+      "transition": "cut",
+      "camera": {
+        "preset": "macro"
+      },
+      "assets": [
+        {
+          "id": "map"
+        }
+      ],
+      "actors": [
+        {
+          "id": "c0",
+          "action": "look"
+        }
+      ],
+      "caption": {
+        "text": "Or wait for military assistance, whose arrival remains uncertain."
+      },
+      "sound": [],
+      "effects": [],
+      "visual": {
+        "asset": "map",
+        "label": "AID: ETA UNKNOWN",
+        "layout": "macro",
+        "intensity": 0.34,
+        "side": -1
+      },
+      "source_direction": "Show map in evacuation office for Or wait for military assistance, whose arrival remains uncertain."
+    },
+    {
+      "start": 35.36666666666667,
+      "end": 37,
+      "environment": "evacuation_office",
+      "transition": "cut",
+      "camera": {
+        "preset": "over"
+      },
+      "assets": [
+        {
+          "id": "evacuation_board"
+        }
+      ],
+      "actors": [
+        {
+          "id": "c0",
+          "action": "point"
+        }
+      ],
+      "caption": {
+        "text": "You’re coordinating the evacuation."
+      },
+      "sound": [],
+      "effects": [],
+      "visual": {
+        "asset": "evacuation_board",
+        "label": "",
+        "layout": "over",
+        "intensity": 0.34,
+        "side": 1
+      },
+      "source_direction": "Show evacuation board in evacuation office for You’re coordinating the evacuation."
+    },
+    {
+      "start": 37,
+      "end": 44,
+      "environment": "evacuation_office",
+      "transition": "cut",
+      "camera": {
+        "preset": "decision"
+      },
+      "assets": [
+        {
+          "id": "evacuation_board"
+        }
+      ],
+      "actors": [
+        {
+          "id": "c0",
+          "action": "look"
+        }
+      ],
+      "caption": {
+        "text": ""
+      },
+      "sound": [],
+      "effects": [],
+      "visual": {
+        "asset": "evacuation_board",
+        "label": "",
+        "layout": "wide",
+        "intensity": 0.34,
+        "side": 1
+      },
+      "source_direction": "Show evacuation board in evacuation office for You’re coordinating the evacuation."
+    }
+  ],
+  "decision": {
+    "question": "WHAT WOULD YOU DO?",
+    "choices": [
+      "Use the factory as a distraction.",
+      "Evacuate in small, quiet groups.",
+      "Shelter and await military aid."
+    ]
+  },
+  "native_compiler": "perilvote_production_v1",
+  "registry": {
+    "worlds": {
+      "spirit_bridge": {
+        "family": "landscape",
+        "feature": "spirit_bridge",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "bridge_underpass": {
+        "family": "landscape",
+        "feature": "bridge_underpass",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "bridge_works": {
+        "family": "landscape",
+        "feature": "bridge_works",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "ancient_archive": {
+        "family": "vault",
+        "feature": "ancient_archive",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "silent_street": {
+        "family": "city",
+        "feature": "silent_street",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "subterranean_tunnel": {
+        "family": "corridor",
+        "feature": "subterranean_tunnel",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "evacuation_office": {
+        "family": "office",
+        "feature": "evacuation_office",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "rescue_harbor": {
+        "family": "landscape",
+        "feature": "rescue_harbor",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "silent_factory": {
+        "family": "warehouse",
+        "feature": "silent_factory",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "debt_lab": {
+        "family": "lab",
+        "feature": "debt_lab",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "neighbor_home": {
+        "family": "home",
+        "feature": "neighbor_home",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "debt_office": {
+        "family": "office",
+        "feature": "debt_office",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "passenger_ship": {
+        "family": "corridor",
+        "feature": "passenger_ship",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "ship_medbay": {
+        "family": "lab",
+        "feature": "ship_medbay",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "ship_bridge": {
+        "family": "office",
+        "feature": "ship_bridge",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "dream_cinema": {
+        "family": "gallery",
+        "feature": "dream_cinema",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "dream_lab": {
+        "family": "lab",
+        "feature": "dream_lab",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "volunteer_home": {
+        "family": "home",
+        "feature": "volunteer_home",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "dream_office": {
+        "family": "office",
+        "feature": "dream_office",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "winter_granary": {
+        "family": "warehouse",
+        "feature": "winter_granary",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "burned_fields": {
+        "family": "landscape",
+        "feature": "burned_fields",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "enemy_village": {
+        "family": "landscape",
+        "feature": "enemy_village",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "medieval_council": {
+        "family": "palace",
+        "feature": "medieval_council",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "clock_workshop": {
+        "family": "home",
+        "feature": "clock_workshop",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "grave_street": {
+        "family": "city",
+        "feature": "grave_street",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "memorial_square": {
+        "family": "landscape",
+        "feature": "memorial_square",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "lunar_surface": {
+        "family": "landscape",
+        "feature": "lunar_surface",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "lunar_habitat": {
+        "family": "lab",
+        "feature": "lunar_habitat",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "prison_meeting": {
+        "family": "corridor",
+        "feature": "prison_meeting",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "polling_hall": {
+        "family": "office",
+        "feature": "polling_hall",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "election_office": {
+        "family": "office",
+        "feature": "election_office",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "aid_warehouse": {
+        "family": "warehouse",
+        "feature": "winter_granary",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "giant_village": {
+        "family": "landscape",
+        "feature": "giant_village",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "mountain_pass": {
+        "family": "landscape",
+        "feature": "mountain_pass",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "sealed_archive": {
+        "family": "vault",
+        "feature": "ancient_archive",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "field_tent": {
+        "family": "tent",
+        "feature": "briefing",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "medieval_square": {
+        "family": "landscape",
+        "feature": "medieval_square",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "evacuation_street": {
+        "family": "city",
+        "feature": "silent_street",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "hospital_room": {
+        "family": "ward",
+        "feature": "bedside",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "river_village": {
+        "family": "landscape",
+        "feature": "river_village",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "river_valley": {
+        "family": "landscape",
+        "feature": "river_valley",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "royal_treasury": {
+        "family": "vault",
+        "feature": "royal_treasury",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "mountain_mine": {
+        "family": "landscape",
+        "feature": "mountain_mine",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "wrecked_coast": {
+        "family": "landscape",
+        "feature": "rescue_harbor",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "rescue_office": {
+        "family": "office",
+        "feature": "evacuation_office",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "virtual_cell": {
+        "family": "corridor",
+        "feature": "virtual_cell",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "home_entry": {
+        "family": "home",
+        "feature": "home_entry",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "sacred_temple": {
+        "family": "palace",
+        "feature": "sacred_temple",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "reconstruction_lab": {
+        "family": "lab",
+        "feature": "reconstruction_lab",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "restricted_archive": {
+        "family": "vault",
+        "feature": "restricted_archive",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "forgotten_street": {
+        "family": "city",
+        "feature": "forgotten_street",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "broadcast_tower": {
+        "family": "office",
+        "feature": "broadcast_tower",
+        "light": "#51545a",
+        "dark": "#25272d"
+      }
+    }
+  }
+}

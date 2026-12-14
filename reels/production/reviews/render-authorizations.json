@@ -1,0 +1,190 @@
+{
+  "PV_51_the_second_sunrise": {
+    "input_digest": "2d80435996d30dc7b96e16f5194412b6813021f763e5607893aebe9f45527aa2",
+    "visual_preflight": "pass",
+    "critical_defects": [],
+    "observed": [
+      "Rail carriage angle, animated reversal ring, family photograph and bedside staging.",
+      "Fixed the Ward Video and opening photo grip. Checked the lowered elbow and exact phone contact in two positions, plus the wider incoming-call pose."
+    ],
+    "approved": false
+  },
+  "PV_52_the_dragon_beneath_the_city": {
+    "input_digest": "4c81d3e85f66aa78692ba9fa68499d12b5c049a4f7ac0cff481e9a1800758898",
+    "visual_preflight": "pass",
+    "critical_defects": [],
+    "observed": [
+      "Nonhuman dragon profile and opening eye, separate city grid and parchment archive, and full long choice.",
+      "Reviewed forward grip on the vitality console and shutdown control."
+    ],
+    "approved": false
+  },
+  "PV_53_the_broadcast": {
+    "input_digest": "4b3356b4ed2b7e5b6da37c2cac4d8559e898757e471f70df19ce37a75deb6ebe",
+    "visual_preflight": "pass",
+    "critical_defects": [],
+    "observed": [
+      "Newsroom edit suite and the distinct detention environment, letter and original-versus-redacted insert.",
+      "Reviewed the altered family photo and confidential inquiry grip."
+    ],
+    "approved": false
+  },
+  "PV_54_the_crown_of_obedience": {
+    "input_digest": "3eaebff254a95a29dfd967ddcbbe56eb933a673a4d8305d332a9c3e3c23449ba",
+    "visual_preflight": "pass",
+    "critical_defects": [],
+    "observed": [
+      "Crown silhouette, rampart depth, royal archives and symbolic binding effects.",
+      "Reviewed the two mirrored forward elbows in the oath scene."
+    ],
+    "approved": false
+  },
+  "PV_55_the_passenger_who_cannot_land": {
+    "input_digest": "1acfc4fc2ed42f7de40742d9634d3be00a9a4bb60de3312234441dc55ecef886",
+    "visual_preflight": "pass",
+    "critical_defects": [],
+    "observed": [
+      "Separate animated nonhuman support chains, containment bay, bridge and sample images.",
+      "Reviewed the archived sample grip and wider intercom contact."
+    ],
+    "approved": false
+  },
+  "PV_56_the_city_of_borrowed_luck": {
+    "input_digest": "db2c28340b29daceb1d34a2c2d1f698b676dae38955c0fc7fe4b76503fa8dc4e",
+    "visual_preflight": "pass",
+    "critical_defects": [],
+    "observed": [
+      "Coin contact edge, archive ledger, hospital memory and home reflection.",
+      "Reviewed the coin at two rotation widths and the compensation paper grip."
+    ],
+    "approved": false
+  },
+  "PV_57_the_match_you_must_lose": {
+    "input_digest": "ee1c1824b4a6fe8fd799e07390a93e309bd40400d455a0299ebefbef598ce309",
+    "visual_preflight": "pass",
+    "critical_defects": [],
+    "observed": [
+      "Arena gate, locker frames, wrapped glove and debt evidence.",
+      "Reviewed the title belt, private-message phone and debt paper grip."
+    ],
+    "approved": false
+  },
+  "PV_58_the_last_seed": {
+    "input_digest": "61e61fc2eeb100db866617f30dcd741875a23a198e9c64f9af5ef09390df3eb7",
+    "visual_preflight": "pass",
+    "critical_defects": [],
+    "observed": [
+      "Laboratory seed and root inserts, glacier setting, and distinct greenhouse and distribution sets.",
+      "Reviewed the seed and nutrient sample with both jacket treatments."
+    ],
+    "approved": false
+  },
+  "PV_59_the_soldier_who_remembers_tomorrow": {
+    "input_digest": "e97e12b38c4e2868e9881f88c64a8b17574983b0ec85a579912c17301eac5543",
+    "visual_preflight": "pass",
+    "critical_defects": [],
+    "observed": [
+      "Symbolic far battlefield, field quarters, command post and evacuation transport.",
+      "Reviewed the request-denied letter grip and sealed-orders grip."
+    ],
+    "approved": false
+  },
+  "PV_60_the_hotel_for_the_dead": {
+    "input_digest": "59173bf6febc31e9151341a5a4d4528ff0be1da9a9ac2791051f0540805493c9",
+    "visual_preflight": "pass",
+    "critical_defects": [],
+    "observed": [
+      "Lobby and hall continuity, two clocks, corrected close-up contact, and preserved hotel decision.",
+      "Reviewed the room key and both wrist chains in the handclasp."
+    ],
+    "approved": false
+  },
+  "AUTO-perilvote-a-voice-from-tomorrow": {
+    "input_digest": "e8d3790f552966a66ebebcf28c69f90b935f499767e5fc614e301b2c8379cfaf",
+    "visual_preflight": "pass",
+    "critical_defects": [],
+    "observed": [
+      "Reels rotate inside a bolted housing",
+      "Insert arm contacts the original document",
+      "A/B/C wrap equally without clipping",
+      "Reviewed the close-up original seal and left-facing phone hold."
+    ],
+    "approved": false,
+    "autonomous_selection": [
+      {
+        "internal_title": "A Voice From Tomorrow",
+        "genre": "speculative mystery",
+        "subgenre": "evidence ethics",
+        "setting": "acoustic archive",
+        "period": "near future",
+        "profession": "sound archivist",
+        "relationship": "siblings",
+        "stakes": "a brother's privacy and another person's exoneration",
+        "conflict": "authentication depends on preserving identifying evidence",
+        "twist_mechanism": "future testimony authenticated by the unbroken archive seal",
+        "decision_structure": "original evidence versus witness privacy versus independent authentication",
+        "central_premise": "A sealed archive holds tomorrow's confession spoken in your brother's voice.",
+        "rules": [
+          "An opening permanently records the time and breaks the authentication seal.",
+          "The confession can clear a falsely accused person.",
+          "A copy can conceal identity but loses the original's evidentiary seal.",
+          "An independent examiner can authenticate privately before a deadline, with a risk of delay."
+        ],
+        "revelations": [
+          "the voice is your brother",
+          "the seal records the origin",
+          "verification has a deadline"
+        ],
+        "narration": "A sealed archive is already playing tomorrow's confession.\nThe voice is your brother's.\nHis words could clear a woman blamed for a crime.\nA disguised copy protects him, but only the original carries the seal.\nA private examiner could verify it. The hearing starts in an hour.",
+        "decision": {
+          "question": "What do you do with the recording?",
+          "choices": [
+            "Submit the authenticated original and expose your brother's identity.",
+            "Give the defense an anonymous copy that the court may reject.",
+            "Trust an examiner to verify it privately before the hearing."
+          ]
+        },
+        "environment": "acoustic_archive",
+        "characters": [
+          {
+            "id": "archivist",
+            "description": "sound archivist — charcoal civilian coat"
+          },
+          {
+            "id": "examiner",
+            "description": "examiner — work jacket"
+          }
+        ],
+        "episode_id": "AUTO-perilvote-a-voice-from-tomorrow",
+        "brand": "perilvote",
+        "story_beats": [],
+        "dialogue": [],
+        "visual_instructions": "",
+        "duration": 28
+      },
+      {
+        "candidates_reviewed": [
+          {
+            "title": "A Voice From Tomorrow",
+            "editorial_score": 21.0,
+            "issues": []
+          },
+          {
+            "title": "The Promise in the Margin",
+            "editorial_score": 15.0,
+            "issues": []
+          },
+          {
+            "title": "One Empty Chair",
+            "editorial_score": 15.0,
+            "issues": []
+          }
+        ],
+        "provider": "authored-offline",
+        "history_scope": "available repository and batch inventory only",
+        "editorial_pass": "deterministic separate validation pass with authored case review",
+        "selected": "A Voice From Tomorrow"
+      }
+    ]
+  }
+}

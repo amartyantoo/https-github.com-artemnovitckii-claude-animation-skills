@@ -1,0 +1,163 @@
+{
+  "episode_id": "PV_52_the_dragon_beneath_the_city",
+  "brand": "perilvote",
+  "internal_title": "The Dragon Beneath the City",
+  "source_number": 52,
+  "genre": "Fantasy · Survival dilemma",
+  "narration": "Your city's power station is keeping a dragon unconscious.\nFor centuries, electricity has been generated from its body heat.\nToday, its heartbeat becomes irregular.\nEngineers discover that the extraction process is slowly killing it.\nShutting everything down would allow it to recover.\nBut hospitals, heating systems and emergency services would lose power.\nAn ancient document reveals something worse.\nThe dragon originally agreed to provide energy in exchange for protection.\nYour ancestors gradually increased the extraction without its consent.\nEngineers can reduce consumption, but recovery isn't guaranteed.\nThe dragon opens one eye.",
+  "decision": {
+    "question": "WHAT WOULD YOU DO?",
+    "choices": [
+      "Release the dragon immediately.",
+      "Reduce extraction. Risk its life.",
+      "Maintain power until alternatives exist."
+    ]
+  },
+  "duration": 41,
+  "characters": [
+    {
+      "id": "character_1",
+      "description": "engineer — work jacket"
+    },
+    {
+      "id": "character_2",
+      "description": "city operator — uniform"
+    },
+    {
+      "id": "character_3",
+      "description": "dragon — massive articulated charcoal scales"
+    },
+    {
+      "id": "character_4",
+      "description": "hospital patient and clinician"
+    }
+  ],
+  "story_beats": [
+    {
+      "text": "Your city's power station is keeping a dragon unconscious.",
+      "description": "Reveal immense sleeping dragon behind industrial platforms and thermal conduits, with engineer tiny in foreground; chest rises slowly.",
+      "environment": "dragon_vault",
+      "camera_brief": "Low wide reveal",
+      "sound": [
+        {
+          "at": 0.15,
+          "cue": "motor"
+        }
+      ]
+    },
+    {
+      "text": "For centuries, electricity has been generated from its body heat.",
+      "description": "Trace pulsing thermal conduits from dragon's scales through exchanger toward the city grid; no invasive gore.",
+      "environment": "dragon_vault",
+      "camera_brief": "Tracking detail",
+      "sound": [
+        {
+          "at": 0.15,
+          "cue": "motor"
+        }
+      ]
+    },
+    {
+      "text": "Today, its heartbeat becomes irregular.",
+      "description": "Heartbeat trace visibly loses its steady rhythm; warning lamp changes state; engineer looks up.",
+      "environment": "dragon_vault",
+      "camera_brief": "Macro monitor",
+      "sound": [
+        {
+          "at": 0.15,
+          "cue": "relay"
+        }
+      ]
+    },
+    {
+      "text": "Engineers discover that the extraction process is slowly killing it.",
+      "description": "Engineer compares falling vitality readings with extraction power, then reaches toward the shutoff but stops.",
+      "environment": "dragon_vault",
+      "camera_brief": "Medium",
+      "sound": [
+        {
+          "at": 0.15,
+          "cue": "tick"
+        }
+      ]
+    },
+    {
+      "text": "Shutting everything down would allow it to recover.",
+      "description": "Show unpressed shutdown and model preview of decreasing extraction, not an actual choice.",
+      "environment": "dragon_vault",
+      "camera_brief": "Over shoulder",
+      "sound": []
+    },
+    {
+      "text": "But hospitals, heating systems and emergency services would lose power.",
+      "description": "City skyline, ward ventilator power, district heat pipes and emergency dispatch map connected by illuminated grid; no outage shown.",
+      "environment": "city_essential_services",
+      "camera_brief": "Three linked cuts",
+      "sound": [
+        {
+          "at": 0.15,
+          "cue": "relay"
+        }
+      ]
+    },
+    {
+      "text": "An ancient document reveals something worse.",
+      "description": "Gloved hands carefully unroll old parchment with dragon and city seal.",
+      "environment": "archive_chamber",
+      "camera_brief": "Macro",
+      "sound": [
+        {
+          "at": 0.15,
+          "cue": "metal"
+        }
+      ]
+    },
+    {
+      "text": "The dragon originally agreed to provide energy in exchange for protection.",
+      "description": "Inscribed exchange depicts protected dragon and shared energy; the engineer traces both sides of the agreement.",
+      "environment": "archive_chamber",
+      "camera_brief": "Illustrated parchment insert",
+      "sound": []
+    },
+    {
+      "text": "Your ancestors gradually increased the extraction without its consent.",
+      "description": "Successive stamped extraction limits increase beside the original signed agreement; engineer clenches hand.",
+      "environment": "archive_chamber",
+      "camera_brief": "Evidence close-up",
+      "sound": [
+        {
+          "at": 0.15,
+          "cue": "tick"
+        }
+      ]
+    },
+    {
+      "text": "Engineers can reduce consumption, but recovery isn't guaranteed.",
+      "description": "Operator reviews three unselected control states; low-output curve has uncertain recovery marker.",
+      "environment": "dragon_vault",
+      "camera_brief": "Medium profile",
+      "sound": []
+    },
+    {
+      "text": "The dragon opens one eye.",
+      "description": "Dragon eyelid lifts; pupil tracks engineer; claws remain still. End before any decision.",
+      "environment": "dragon_vault",
+      "camera_brief": "Extreme close-up",
+      "sound": [
+        {
+          "at": 0.15,
+          "cue": "relay"
+        }
+      ]
+    }
+  ],
+  "environment": "dragon_vault",
+  "required_environments": [
+    "dragon_vault",
+    "city_essential_services",
+    "archive_chamber"
+  ],
+  "visual_instructions": "Author original native Canvas sets, character rigs and assets for this exact story. Do not use relay-room fallback. Use corrected rig motion and socket contacts; obey hazard red palette, progressive reveals, 7-second equal voting card. Do not render until missing native sets are implemented.",
+  "preproduction_status": "blocked_missing_native_assets",
+  "approved": false
+}

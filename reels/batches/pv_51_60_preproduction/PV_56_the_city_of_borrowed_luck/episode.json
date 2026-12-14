@@ -1,0 +1,151 @@
+{
+  "episode_id": "PV_56_the_city_of_borrowed_luck",
+  "brand": "perilvote",
+  "internal_title": "The City of Borrowed Luck",
+  "source_number": 56,
+  "genre": "Supernatural · Psychological dilemma",
+  "narration": "Every lucky event in your life has been stolen from someone else.\nYou discover this after winning the lottery.\nAn antique coin you've carried since childhood transfers good fortune to its owner.\nYour financial success.\nYour miraculous recovery from an accident.\nEven your daughter's survival during childbirth.\nSomewhere, other people suffered the opposite fortune.\nDestroying the coin would stop future transfers.\nBut its previous victims would receive nothing.\nReturning their stolen luck requires surrendering the benefits you've accumulated.\nYou could also use your fortune to compensate the people you identify.\nHowever, not every loss can be repaired with money.",
+  "decision": {
+    "question": "WHAT WOULD YOU DO?",
+    "choices": [
+      "Destroy the coin. Keep your gains.",
+      "Return the stolen fortune.",
+      "Compensate its victims yourself."
+    ]
+  },
+  "duration": 43,
+  "characters": [
+    {
+      "id": "character_1",
+      "description": "coin owner — civilian coat"
+    },
+    {
+      "id": "character_2",
+      "description": "daughter — child"
+    },
+    {
+      "id": "character_3",
+      "description": "antique dealer — older civilian"
+    },
+    {
+      "id": "character_4",
+      "description": "unidentified victims — distinct silhouettes"
+    }
+  ],
+  "story_beats": [
+    {
+      "text": "Every lucky event in your life has been stolen from someone else.",
+      "description": "Antique coin rotates between fingers, reflected opposite fortune motifs in dark glass.",
+      "environment": "apartment",
+      "camera_brief": "Macro",
+      "sound": [
+        {
+          "at": 0.15,
+          "cue": "metal"
+        }
+      ]
+    },
+    {
+      "text": "You discover this after winning the lottery.",
+      "description": "Owner stares at winning ticket and coin as hidden markings catch red light; expression changes from relief to worry.",
+      "environment": "apartment",
+      "camera_brief": "Medium",
+      "sound": [
+        {
+          "at": 0.15,
+          "cue": "tick"
+        }
+      ]
+    },
+    {
+      "text": "An antique coin you've carried since childhood transfers good fortune to its owner.",
+      "description": "Dealer compares coin to old ledger diagram of one fortune moving between people; owner holds coin still.",
+      "environment": "antique_shop",
+      "camera_brief": "Evidence close-up",
+      "sound": []
+    },
+    {
+      "text": "Your financial success.",
+      "description": "Owner receives signed contract at office desk; symbolic opposite ledger mark appears, no fabricated specific victim.",
+      "environment": "memory_office",
+      "camera_brief": "Match cut",
+      "sound": []
+    },
+    {
+      "text": "Your miraculous recovery from an accident.",
+      "description": "Owner sits up recovering in hospital, bandage visible; non-graphic memory.",
+      "environment": "memory_hospital",
+      "camera_brief": "Medium",
+      "sound": []
+    },
+    {
+      "text": "Even your daughter's survival during childbirth.",
+      "description": "Newborn wrapped in blanket held by mother; owner reaches for tiny hand.",
+      "environment": "memory_hospital",
+      "camera_brief": "Intimate wide",
+      "sound": []
+    },
+    {
+      "text": "Somewhere, other people suffered the opposite fortune.",
+      "description": "Mirror-like symbolic montage of unknown people facing loss; do not specify unsupported victims or outcomes.",
+      "environment": "apartment",
+      "camera_brief": "Layered reflection",
+      "sound": [
+        {
+          "at": 0.15,
+          "cue": "tick"
+        }
+      ]
+    },
+    {
+      "text": "Destroying the coin would stop future transfers.",
+      "description": "Coin held over an unlit crucible beside ledger showing future transfer ceasing; no action taken.",
+      "environment": "antique_shop",
+      "camera_brief": "Macro",
+      "sound": [
+        {
+          "at": 0.15,
+          "cue": "metal"
+        }
+      ]
+    },
+    {
+      "text": "But its previous victims would receive nothing.",
+      "description": "Dealer points to earlier entries unchanged beneath future stop symbol.",
+      "environment": "antique_shop",
+      "camera_brief": "Over shoulder",
+      "sound": []
+    },
+    {
+      "text": "Returning their stolen luck requires surrendering the benefits you've accumulated.",
+      "description": "Owner studies house key, contract and family photo beside coin; hand pulls back.",
+      "environment": "apartment",
+      "camera_brief": "Profile",
+      "sound": []
+    },
+    {
+      "text": "You could also use your fortune to compensate the people you identify.",
+      "description": "Open list of possible recipients and compensation documents; no payments initiated.",
+      "environment": "apartment",
+      "camera_brief": "Desk insert",
+      "sound": []
+    },
+    {
+      "text": "However, not every loss can be repaired with money.",
+      "description": "Owner looks at daughter's photograph and an unidentified memorial symbol; coin rests untouched.",
+      "environment": "apartment",
+      "camera_brief": "Close-up",
+      "sound": []
+    }
+  ],
+  "environment": "apartment",
+  "required_environments": [
+    "apartment",
+    "antique_shop",
+    "memory_office",
+    "memory_hospital"
+  ],
+  "visual_instructions": "Author original native Canvas sets, character rigs and assets for this exact story. Do not use relay-room fallback. Use corrected rig motion and socket contacts; obey hazard red palette, progressive reveals, 7-second equal voting card. Do not render until missing native sets are implemented.",
+  "preproduction_status": "blocked_missing_native_assets",
+  "approved": false
+}

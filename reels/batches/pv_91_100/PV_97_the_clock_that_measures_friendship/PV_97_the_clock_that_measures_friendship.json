@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "brand": "Perilvote",
+  "brand_slug": "perilvote",
+  "video_id": "PV_97_the_clock_that_measures_friendship",
+  "story_id": "PV_97_the_clock_that_measures_friendship",
+  "sequence": 97,
+  "source_number": 97,
+  "internal_title": "The Clock That Measures Friendship",
+  "language": "en",
+  "category": "interactive fiction",
+  "hook": "You discover a clock that reveals how much time someone would sacrifice for you.",
+  "summary": "You discover a clock that reveals how much time someone would sacrifice for you. Your closest friend touches it. The display shows three seconds.",
+  "keywords": [
+    "The Clock That Measures Friendship",
+    "Psychological science fiction",
+    "interactive dilemma"
+  ],
+  "part": 1,
+  "total_parts": 1,
+  "approved": false,
+  "ai_generated": true,
+  "commercial_content": false,
+  "id_status": "provisional_source_number_not_reconciled",
+  "status": "unapproved_preflight",
+  "decision": {
+    "question": "WHAT WOULD YOU DO?",
+    "choices": [
+      "Make the clocks publicly available.",
+      "Destroy the discovery.",
+      "Restrict them to voluntary research."
+    ]
+  },
+  "show_outcome": false,
+  "hashtags": [
+    "#Perilvote",
+    "#InteractiveStory",
+    "#MoralDilemma",
+    "#ScienceFiction"
+  ],
+  "instagram": {
+    "caption": "You discover a clock that reveals how much time someone would sacrifice for you. Where would you draw the line? Vote A, B or C and explain why.",
+    "hashtags": [
+      "#Perilvote",
+      "#InteractiveStory",
+      "#MoralDilemma",
+      "#ScienceFiction"
+    ],
+    "pinned_comment": "A, B or C — which cost could you live with?",
+    "cover_text": "THE CLOCK THAT MEASURES FRIENDSHIP"
+  },
+  "tiktok": {
+    "caption": "You discover a clock that reveals how much time someone would sacrifice for you. Your decision: A, B or C?",
+    "hashtags": [
+      "#Perilvote",
+      "#InteractiveStory",
+      "#MoralDilemma",
+      "#ScienceFiction"
+    ],
+    "pinned_comment": "Explain your choice.",
+    "cover_text": "THE CLOCK THAT MEASURES FRIENDSHIP"
+  },
+  "youtube": {
+    "title": "The Clock That Measures Friendship — What Would You Do?",
+    "description": "You discover a clock that reveals how much time someone would sacrifice for you. Your closest friend touches it. The display shows three seconds.\n\nAn original fictional interactive dilemma. Choose A, B or C and explain your decision.\n#Perilvote #InteractiveStory #MoralDilemma #ScienceFiction",
+    "hashtags": [
+      "#Perilvote",
+      "#InteractiveStory",
+      "#MoralDilemma",
+      "#ScienceFiction"
+    ],
+    "search_tags": [
+      "The Clock That Measures Friendship",
+      "Perilvote",
+      "Psychological science fiction"
+    ],
+    "pinned_comment": "Which option would you choose?",
+    "category": "Entertainment"
+  },
+  "instagram_caption": "You discover a clock that reveals how much time someone would sacrifice for you. Where would you draw the line? Vote A, B or C and explain why.",
+  "tiktok_caption": "You discover a clock that reveals how much time someone would sacrifice for you. Your decision: A, B or C?",
+  "youtube_title": "The Clock That Measures Friendship — What Would You Do?",
+  "youtube_description": "You discover a clock that reveals how much time someone would sacrifice for you. Your closest friend touches it. The display shows three seconds.\n\nAn original fictional interactive dilemma. Choose A, B or C and explain your decision.\n#Perilvote #InteractiveStory #MoralDilemma #ScienceFiction"
+}

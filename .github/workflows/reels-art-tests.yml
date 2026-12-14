@@ -1,0 +1,83 @@
+name: Reels art direction tests
+on:
+  workflow_dispatch:
+    inputs:
+      stills_only:
+        description: Render representative frames only
+        type: boolean
+        default: false
+  push:
+    branches: [reels-production]
+    paths:
+      - '.github/workflows/reels-art-tests.yml'
+      - 'reels/art_v2/**'
+      - 'reels/render_art_v2.py'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      max-parallel: 3
+      matrix:
+        include:
+          - brand: whyomaly
+            title: Whyomaly
+          - brand: clue_after_dark
+            title: Clue_After_Dark
+          - brand: perilvote
+            title: Perilvote
+    env:
+      GL: swiftshader
+      ANIM_BROWSER: bundled
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Set up original engines
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y ffmpeg
+          bash kit/setup.sh
+          cd kit
+          npx playwright install-deps chromium
+      - name: Render and validate V2
+        env:
+          STILLS_ONLY: ${{ inputs.stills_only }}
+        run: |
+          args=()
+          if [[ "$STILLS_ONLY" == true ]]; then args+=(--stills-only); fi
+          python3 reels/render_art_v2.py "${{ matrix.brand }}" "$RUNNER_TEMP/reels-v2" "${args[@]}"
+      - name: Download V1 comparison source
+        if: ${{ !inputs.stills_only }}
+        id: baseline
+        continue-on-error: true
+        uses: actions/download-artifact@v4
+        with:
+          name: art-test-${{ matrix.brand }}
+          path: ${{ runner.temp }}/reels-v1
+          run-id: 47854647727
+          github-token: ${{ github.token }}
+      - name: Assemble before-and-after contact sheet
+        if: ${{ steps.baseline.outcome == 'success' }}
+        run: |
+          python3 reels/render_art_v2.py "${{ matrix.brand }}" "$RUNNER_TEMP/reels-v2" --compare "$RUNNER_TEMP/reels-v1"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: Reels-V2-${{ matrix.title }}-Package
+          path: ${{ runner.temp }}/reels-v2/
+          retention-days: 30
+          if-no-files-found: warn
+      - uses: actions/upload-artifact@v4
+        if: ${{ success() && !inputs.stills_only }}
+        with:
+          name: ${{ matrix.title }}_V2_Preview
+          path: ${{ runner.temp }}/reels-v2/${{ matrix.title }}_V2_Preview.mp4
+          retention-days: 30
+          compression-level: 0
+          if-no-files-found: error

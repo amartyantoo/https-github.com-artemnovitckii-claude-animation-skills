@@ -1,0 +1,195 @@
+{
+  "timing_source": "provisional word-count estimate at 165 words/min; not Kokoro aligned",
+  "duration": 41,
+  "decision_start": 34,
+  "shots": [
+    {
+      "shot": 1,
+      "start": 0,
+      "end": 3.3666666666666667,
+      "environment": "dragon_vault",
+      "camera": "Low wide reveal",
+      "narration": "Your city's power station is keeping a dragon unconscious.",
+      "action": "Reveal immense sleeping dragon behind industrial platforms and thermal conduits, with engineer tiny in foreground; chest rises slowly.",
+      "sound": [
+        {
+          "at": 0.15,
+          "cue": "motor"
+        }
+      ],
+      "status": "requires_native_asset_and_scene_implementation"
+    },
+    {
+      "shot": 2,
+      "start": 3.3666666666666667,
+      "end": 7.1,
+      "environment": "dragon_vault",
+      "camera": "Tracking detail",
+      "narration": "For centuries, electricity has been generated from its body heat.",
+      "action": "Trace pulsing thermal conduits from dragon's scales through exchanger toward the city grid; no invasive gore.",
+      "sound": [
+        {
+          "at": 0.15,
+          "cue": "motor"
+        }
+      ],
+      "status": "requires_native_asset_and_scene_implementation"
+    },
+    {
+      "shot": 3,
+      "start": 7.1,
+      "end": 8.966666666666667,
+      "environment": "dragon_vault",
+      "camera": "Macro monitor",
+      "narration": "Today, its heartbeat becomes irregular.",
+      "action": "Heartbeat trace visibly loses its steady rhythm; warning lamp changes state; engineer looks up.",
+      "sound": [
+        {
+          "at": 0.15,
+          "cue": "relay"
+        }
+      ],
+      "status": "requires_native_asset_and_scene_implementation"
+    },
+    {
+      "shot": 4,
+      "start": 8.966666666666667,
+      "end": 12.7,
+      "environment": "dragon_vault",
+      "camera": "Medium",
+      "narration": "Engineers discover that the extraction process is slowly killing it.",
+      "action": "Engineer compares falling vitality readings with extraction power, then reaches toward the shutoff but stops.",
+      "sound": [
+        {
+          "at": 0.15,
+          "cue": "tick"
+        }
+      ],
+      "status": "requires_native_asset_and_scene_implementation"
+    },
+    {
+      "shot": 5,
+      "start": 12.7,
+      "end": 15.7,
+      "environment": "dragon_vault",
+      "camera": "Over shoulder",
+      "narration": "Shutting everything down would allow it to recover.",
+      "action": "Show unpressed shutdown and model preview of decreasing extraction, not an actual choice.",
+      "sound": [],
+      "status": "requires_native_asset_and_scene_implementation"
+    },
+    {
+      "shot": 6,
+      "start": 15.7,
+      "end": 19.433333333333334,
+      "environment": "city_essential_services",
+      "camera": "Three linked cuts",
+      "narration": "But hospitals, heating systems and emergency services would lose power.",
+      "action": "City skyline, ward ventilator power, district heat pipes and emergency dispatch map connected by illuminated grid; no outage shown.",
+      "sound": [
+        {
+          "at": 0.15,
+          "cue": "relay"
+        }
+      ],
+      "status": "requires_native_asset_and_scene_implementation"
+    },
+    {
+      "shot": 7,
+      "start": 19.433333333333334,
+      "end": 21.666666666666668,
+      "environment": "archive_chamber",
+      "camera": "Macro",
+      "narration": "An ancient document reveals something worse.",
+      "action": "Gloved hands carefully unroll old parchment with dragon and city seal.",
+      "sound": [
+        {
+          "at": 0.15,
+          "cue": "metal"
+        }
+      ],
+      "status": "requires_native_asset_and_scene_implementation"
+    },
+    {
+      "shot": 8,
+      "start": 21.666666666666668,
+      "end": 25.766666666666666,
+      "environment": "archive_chamber",
+      "camera": "Illustrated parchment insert",
+      "narration": "The dragon originally agreed to provide energy in exchange for protection.",
+      "action": "Inscribed exchange depicts protected dragon and shared energy; the engineer traces both sides of the agreement.",
+      "sound": [],
+      "status": "requires_native_asset_and_scene_implementation"
+    },
+    {
+      "shot": 9,
+      "start": 25.766666666666666,
+      "end": 29.133333333333333,
+      "environment": "archive_chamber",
+      "camera": "Evidence close-up",
+      "narration": "Your ancestors gradually increased the extraction without its consent.",
+      "action": "Successive stamped extraction limits increase beside the original signed agreement; engineer clenches hand.",
+      "sound": [
+        {
+          "at": 0.15,
+          "cue": "tick"
+        }
+      ],
+      "status": "requires_native_asset_and_scene_implementation"
+    },
+    {
+      "shot": 10,
+      "start": 29.133333333333333,
+      "end": 32.13333333333333,
+      "environment": "dragon_vault",
+      "camera": "Medium profile",
+      "narration": "Engineers can reduce consumption, but recovery isn't guaranteed.",
+      "action": "Operator reviews three unselected control states; low-output curve has uncertain recovery marker.",
+      "sound": [],
+      "status": "requires_native_asset_and_scene_implementation"
+    },
+    {
+      "shot": 11,
+      "start": 32.13333333333333,
+      "end": 34,
+      "environment": "dragon_vault",
+      "camera": "Extreme close-up",
+      "narration": "The dragon opens one eye.",
+      "action": "Dragon eyelid lifts; pupil tracks engineer; claws remain still. End before any decision.",
+      "sound": [
+        {
+          "at": 0.15,
+          "cue": "relay"
+        }
+      ],
+      "status": "requires_native_asset_and_scene_implementation"
+    },
+    {
+      "shot": 12,
+      "start": 34,
+      "end": 41,
+      "environment": "dragon_vault",
+      "camera": "Stable cinematic decision composition",
+      "action": "Maintain the unresolved final pose and subtle environmental movement. Display all three choices simultaneously, equal typography and emphasis, wrap long text; no outcome.",
+      "decision": {
+        "question": "WHAT WOULD YOU DO?",
+        "choices": [
+          "Release the dragon immediately.",
+          "Reduce extraction. Risk its life.",
+          "Maintain power until alternatives exist."
+        ]
+      },
+      "sound": [],
+      "status": "requires_visual_QA"
+    }
+  ],
+  "review_note": "Fantasy heat extraction. Immediate shutdown endangers essential services; reduction is a distinct uncertain compromise. Establish consent betrayal before the vote. The longest exact choice needs wrapping, not truncation.",
+  "blocking_missing_environments": [
+    "dragon_vault",
+    "city_essential_services",
+    "archive_chamber"
+  ],
+  "choice_length_blockers": [
+    "Maintain power until alternatives exist."
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "episode_id": "PV_91_the_bridge_of_the_dead",
+  "brand": "perilvote",
+  "internal_title": "The Bridge of the Dead",
+  "source_number": 91,
+  "genre": "Supernatural fantasy",
+  "narration": "The dead are holding your city’s bridge together.\nEvery stone contains the spirit of a former citizen.\nFor centuries, people believed their ancestors volunteered.\nThen you hear a voice beneath the bridge.\nIt’s your grandfather.\nHe reveals that the spirits were bound without consent.\nFreeing them would destroy the only crossing used to deliver food during winter.\nA replacement bridge will take months to build.\nThe spirits could also be released gradually, but some would remain trapped longer than others.\nYour grandfather asks how much longer he must wait.",
+  "decision": {
+    "question": "WHAT WOULD YOU DO?",
+    "choices": [
+      "Free every spirit immediately.",
+      "Release them gradually.",
+      "Wait for a replacement bridge."
+    ]
+  },
+  "characters": [
+    {
+      "id": "c0",
+      "description": "city steward — civilian coat"
+    },
+    {
+      "id": "c1",
+      "description": "grandfather — elderly civilian"
+    },
+    {
+      "id": "c2",
+      "description": "builder — work jacket"
+    }
+  ],
+  "story_beats": [],
+  "dialogue": [],
+  "visual_instructions": "Original externally supplied script. Native cinematic candidate. No outcome. All three options simultaneous seven seconds.",
+  "approved": false
+}

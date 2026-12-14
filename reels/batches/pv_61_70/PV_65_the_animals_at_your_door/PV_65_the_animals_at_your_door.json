@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "brand": "Perilvote",
+  "brand_slug": "perilvote",
+  "video_id": "PV_65_the_animals_at_your_door",
+  "story_id": "PV_65_the_animals_at_your_door",
+  "sequence": 65,
+  "source_number": 65,
+  "internal_title": "The Animals at Your Door",
+  "language": "en",
+  "category": "interactive fiction",
+  "hook": "Ten thousand animals are approaching your farm.",
+  "summary": "Ten thousand animals are approaching your farm. They're escaping a wildfire. Your land contains the only remaining passage between the mountains and a protected valley.",
+  "keywords": [
+    "The Animals at Your Door",
+    "Environmental survival",
+    "Humanity versus nature",
+    "interactive dilemma"
+  ],
+  "part": 1,
+  "total_parts": 1,
+  "approved": false,
+  "ai_generated": true,
+  "commercial_content": false,
+  "id_status": "provisional_source_number_not_reconciled",
+  "status": "unapproved_review",
+  "hashtags": [
+    "#Perilvote",
+    "#InteractiveStory",
+    "#MoralDilemma",
+    "#Wildlife"
+  ],
+  "instagram": {
+    "caption": "Ten thousand animals are approaching your farm. Which cost could you accept? Vote A, B or C and explain why.",
+    "hashtags": [
+      "#Perilvote",
+      "#InteractiveStory",
+      "#MoralDilemma",
+      "#Wildlife"
+    ],
+    "pinned_comment": "A, B or C — which cost could you live with?",
+    "cover_text": "THE ANIMALS AT YOUR DOOR"
+  },
+  "tiktok": {
+    "caption": "Ten thousand animals are approaching your farm. A, B or C?",
+    "hashtags": [
+      "#Perilvote",
+      "#InteractiveStory",
+      "#MoralDilemma",
+      "#Wildlife"
+    ],
+    "pinned_comment": "Explain your choice.",
+    "cover_text": "THE ANIMALS AT YOUR DOOR"
+  },
+  "youtube": {
+    "title": "The Animals at Your Door — What Would You Do?",
+    "description": "Ten thousand animals are approaching your farm. They're escaping a wildfire. Your land contains the only remaining passage between the mountains and a protected valley.\n\nAn original fictional interactive dilemma. Vote A, B or C and explain your choice.\n#Perilvote #InteractiveStory #MoralDilemma #Wildlife",
+    "hashtags": [
+      "#Perilvote",
+      "#InteractiveStory",
+      "#MoralDilemma",
+      "#Wildlife"
+    ],
+    "search_tags": [
+      "The Animals at Your Door",
+      "Perilvote",
+      "Environmental survival · Humanity versus nature"
+    ],
+    "pinned_comment": "Which option would you choose?",
+    "category": "Entertainment"
+  },
+  "instagram_caption": "Ten thousand animals are approaching your farm. Which cost could you accept? Vote A, B or C and explain why.",
+  "tiktok_caption": "Ten thousand animals are approaching your farm. A, B or C?",
+  "youtube_title": "The Animals at Your Door — What Would You Do?",
+  "youtube_description": "Ten thousand animals are approaching your farm. They're escaping a wildfire. Your land contains the only remaining passage between the mountains and a protected valley.\n\nAn original fictional interactive dilemma. Vote A, B or C and explain your choice.\n#Perilvote #InteractiveStory #MoralDilemma #Wildlife"
+}

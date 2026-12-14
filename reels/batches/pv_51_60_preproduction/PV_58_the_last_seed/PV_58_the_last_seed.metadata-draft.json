@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "brand": "Perilvote",
+  "brand_slug": "perilvote",
+  "video_id": "PV_58_the_last_seed",
+  "story_id": "PV_58_the_last_seed",
+  "sequence": 58,
+  "source_number": 58,
+  "internal_title": "The Last Seed",
+  "language": "en",
+  "category": "interactive fiction",
+  "hook": "A single seed could end world hunger.",
+  "summary": "A plant could feed millions—or threaten the crops they depend on. Which risk would you accept?",
+  "keywords": [
+    "The Last Seed",
+    "Environmental Dilemma",
+    "Speculative Science",
+    "Food Security",
+    "interactive dilemma"
+  ],
+  "part": 1,
+  "total_parts": 1,
+  "approved": false,
+  "ai_generated": true,
+  "commercial_content": false,
+  "id_status": "provisional_source_number_not_reconciled",
+  "status": "preproduction_draft_not_publishable",
+  "hashtags": [
+    "#Perilvote",
+    "#EnvironmentalDilemma",
+    "#SpeculativeScience",
+    "#FoodSecurity"
+  ],
+  "instagram": {
+    "caption": "A plant could feed millions—or threaten the crops they depend on. Which risk would you accept? Vote A, B or C and explain why.",
+    "hashtags": [
+      "#Perilvote",
+      "#EnvironmentalDilemma",
+      "#SpeculativeScience",
+      "#FoodSecurity"
+    ],
+    "pinned_comment": "A, B or C — which cost could you live with?",
+    "cover_text": "ONE SEED. TWO FUTURES."
+  },
+  "tiktok": {
+    "caption": "The seed that could end hunger might destroy agriculture. A, B or C?",
+    "hashtags": [
+      "#Perilvote",
+      "#EnvironmentalDilemma",
+      "#SpeculativeScience",
+      "#FoodSecurity"
+    ],
+    "pinned_comment": "Vote and explain your reason.",
+    "cover_text": "ONE SEED. TWO FUTURES."
+  },
+  "youtube": {
+    "title": "Would You Release a Plant That Could End World Hunger?",
+    "description": "A plant could feed millions—or threaten the crops they depend on. Which risk would you accept?\n\nChoose A, B or C and explain your decision in the comments. An original fictional interactive dilemma.\n#Perilvote #EnvironmentalDilemma #SpeculativeScience #FoodSecurity",
+    "hashtags": [
+      "#Perilvote",
+      "#EnvironmentalDilemma",
+      "#SpeculativeScience",
+      "#FoodSecurity"
+    ],
+    "search_tags": [
+      "The Last Seed",
+      "Perilvote",
+      "EnvironmentalDilemma",
+      "SpeculativeScience",
+      "FoodSecurity"
+    ],
+    "pinned_comment": "Which option would you choose, and why?",
+    "category": "Entertainment"
+  },
+  "instagram_caption": "A plant could feed millions—or threaten the crops they depend on. Which risk would you accept? Vote A, B or C and explain why.",
+  "tiktok_caption": "The seed that could end hunger might destroy agriculture. A, B or C?",
+  "youtube_title": "Would You Release a Plant That Could End World Hunger?",
+  "youtube_description": "A plant could feed millions—or threaten the crops they depend on. Which risk would you accept?\n\nChoose A, B or C and explain your decision in the comments. An original fictional interactive dilemma.\n#Perilvote #EnvironmentalDilemma #SpeculativeScience #FoodSecurity"
+}

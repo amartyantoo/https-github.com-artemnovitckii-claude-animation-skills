@@ -1,0 +1,6500 @@
+{
+  "schema_version": 1,
+  "assets": [
+    {
+      "asset_id": "acoustic_archive",
+      "version": 1,
+      "category": "environment",
+      "description": "acoustic archive",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_sets.js",
+      "parameters": {
+        "light": "#434858",
+        "dark": "#232332",
+        "family": "vault",
+        "feature": "sound_archive"
+      },
+      "dimensions": {
+        "units": "stage pixels",
+        "scale": "configurable"
+      },
+      "materials": [],
+      "textures": [
+        "procedural canvas facets and grain"
+      ],
+      "rig": null,
+      "attachment_sockets": [],
+      "supported_actions": [],
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "antique_shop",
+      "version": 1,
+      "category": "environment",
+      "description": "antique shop",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_sets.js",
+      "parameters": {
+        "light": "#584b43",
+        "dark": "#29232a",
+        "family": "gallery",
+        "feature": "antiques"
+      },
+      "dimensions": {
+        "units": "stage pixels",
+        "scale": "configurable"
+      },
+      "materials": [],
+      "textures": [
+        "procedural canvas facets and grain"
+      ],
+      "rig": null,
+      "attachment_sockets": [],
+      "supported_actions": [],
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "apartment",
+      "version": 1,
+      "category": "environment",
+      "description": "apartment",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_sets.js",
+      "parameters": {
+        "light": "#534347",
+        "dark": "#28232b",
+        "family": "home",
+        "feature": "apartment"
+      },
+      "dimensions": {
+        "units": "stage pixels",
+        "scale": "configurable"
+      },
+      "materials": [],
+      "textures": [
+        "procedural canvas facets and grain"
+      ],
+      "rig": null,
+      "attachment_sockets": [],
+      "supported_actions": [],
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "archive_chamber",
+      "version": 1,
+      "category": "environment",
+      "description": "archive chamber",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_sets.js",
+      "parameters": {
+        "light": "#514440",
+        "dark": "#211e23",
+        "family": "gallery",
+        "feature": "scrolls"
+      },
+      "dimensions": {
+        "units": "stage pixels",
+        "scale": "configurable"
+      },
+      "materials": [],
+      "textures": [
+        "procedural canvas facets and grain"
+      ],
+      "rig": null,
+      "attachment_sockets": [],
+      "supported_actions": [],
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "arena_concourse",
+      "version": 1,
+      "category": "environment",
+      "description": "arena concourse",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_sets.js",
+      "parameters": {
+        "light": "#464251",
+        "dark": "#26242e",
+        "family": "city",
+        "feature": "arena_crowd"
+      },
+      "dimensions": {
+        "units": "stage pixels",
+        "scale": "configurable"
+      },
+      "materials": [],
+      "textures": [
+        "procedural canvas facets and grain"
+      ],
+      "rig": null,
+      "attachment_sockets": [],
+      "supported_actions": [],
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "arena_tunnel",
+      "version": 1,
+      "category": "environment",
+      "description": "arena tunnel",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_sets.js",
+      "parameters": {
+        "light": "#493e4a",
+        "dark": "#181a23",
+        "family": "corridor",
+        "feature": "arena_gate"
+      },
+      "dimensions": {
+        "units": "stage pixels",
+        "scale": "configurable"
+      },
+      "materials": [],
+      "textures": [
+        "procedural canvas facets and grain"
+      ],
+      "rig": null,
+      "attachment_sockets": [],
+      "supported_actions": [],
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "castle_rampart",
+      "version": 1,
+      "category": "environment",
+      "description": "castle rampart",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_sets.js",
+      "parameters": {
+        "light": "#4b5362",
+        "dark": "#2b303a",
+        "family": "landscape",
+        "feature": "battlement"
+      },
+      "dimensions": {
+        "units": "stage pixels",
+        "scale": "configurable"
+      },
+      "materials": [],
+      "textures": [
+        "procedural canvas facets and grain"
+      ],
+      "rig": null,
+      "attachment_sockets": [],
+      "supported_actions": [],
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "city_essential_services",
+      "version": 1,
+      "category": "environment",
+      "description": "city essential services",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_sets.js",
+      "parameters": {
+        "light": "#394858",
+        "dark": "#181e29",
+        "family": "city",
+        "feature": "power_grid"
+      },
+      "dimensions": {
+        "units": "stage pixels",
+        "scale": "configurable"
+      },
+      "materials": [],
+      "textures": [
+        "procedural canvas facets and grain"
+      ],
+      "rig": null,
+      "attachment_sockets": [],
+      "supported_actions": [],
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "command_post",
+      "version": 1,
+      "category": "environment",
+      "description": "command post",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_sets.js",
+      "parameters": {
+        "light": "#4a4b53",
+        "dark": "#252630",
+        "family": "tent",
+        "feature": "briefing"
+      },
+      "dimensions": {
+        "units": "stage pixels",
+        "scale": "configurable"
+      },
+      "materials": [],
+      "textures": [
+        "procedural canvas facets and grain"
+      ],
+      "rig": null,
+      "attachment_sockets": [],
+      "supported_actions": [],
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "contained_greenhouse",
+      "version": 1,
+      "category": "environment",
+      "description": "contained greenhouse",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_sets.js",
+      "parameters": {
+        "light": "#465753",
+        "dark": "#212e32",
+        "family": "greenhouse",
+        "feature": "planters"
+      },
+      "dimensions": {
+        "units": "stage pixels",
+        "scale": "configurable"
+      },
+      "materials": [],
+      "textures": [
+        "procedural canvas facets and grain"
+      ],
+      "rig": null,
+      "attachment_sockets": [],
+      "supported_actions": [],
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "council_chamber",
+      "version": 1,
+      "category": "environment",
+      "description": "council chamber",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_sets.js",
+      "parameters": {
+        "light": "#47414f",
+        "dark": "#24212c",
+        "family": "palace",
+        "feature": "council"
+      },
+      "dimensions": {
+        "units": "stage pixels",
+        "scale": "configurable"
+      },
+      "materials": [],
+      "textures": [
+        "procedural canvas facets and grain"
+      ],
+      "rig": null,
+      "attachment_sockets": [],
+      "supported_actions": [],
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "dragon_vault",
+      "version": 1,
+      "category": "environment",
+      "description": "dragon vault",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_sets.js",
+      "parameters": {
+        "light": "#51464a",
+        "dark": "#201d26",
+        "family": "vault",
+        "feature": "thermal"
+      },
+      "dimensions": {
+        "units": "stage pixels",
+        "scale": "configurable"
+      },
+      "materials": [],
+      "textures": [
+        "procedural canvas facets and grain"
+      ],
+      "rig": null,
+      "attachment_sockets": [],
+      "supported_actions": [],
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "evacuation_staging",
+      "version": 1,
+      "category": "environment",
+      "description": "evacuation staging",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_sets.js",
+      "parameters": {
+        "light": "#4d515b",
+        "dark": "#2a2f39",
+        "family": "landscape",
+        "feature": "evacuation"
+      },
+      "dimensions": {
+        "units": "stage pixels",
+        "scale": "configurable"
+      },
+      "materials": [],
+      "textures": [
+        "procedural canvas facets and grain"
+      ],
+      "rig": null,
+      "attachment_sockets": [],
+      "supported_actions": [],
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "fictional_detention_recording",
+      "version": 1,
+      "category": "environment",
+      "description": "fictional detention recording",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_sets.js",
+      "parameters": {
+        "light": "#515951",
+        "dark": "#222831",
+        "family": "corridor",
+        "feature": "bars"
+      },
+      "dimensions": {
+        "units": "stage pixels",
+        "scale": "configurable"
+      },
+      "materials": [],
+      "textures": [
+        "procedural canvas facets and grain"
+      ],
+      "rig": null,
+      "attachment_sockets": [],
+      "supported_actions": [],
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "field_quarters",
+      "version": 1,
+      "category": "environment",
+      "description": "field quarters",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_sets.js",
+      "parameters": {
+        "light": "#4c494d",
+        "dark": "#29282f",
+        "family": "tent",
+        "feature": "bunks"
+      },
+      "dimensions": {
+        "units": "stage pixels",
+        "scale": "configurable"
+      },
+      "materials": [],
+      "textures": [
+        "procedural canvas facets and grain"
+      ],
+      "rig": null,
+      "attachment_sockets": [],
+      "supported_actions": [],
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "food_distribution",
+      "version": 1,
+      "category": "environment",
+      "description": "food distribution",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_sets.js",
+      "parameters": {
+        "light": "#4d4d53",
+        "dark": "#262833",
+        "family": "warehouse",
+        "feature": "crates"
+      },
+      "dimensions": {
+        "units": "stage pixels",
+        "scale": "configurable"
+      },
+      "materials": [],
+      "textures": [
+        "procedural canvas facets and grain"
+      ],
+      "rig": null,
+      "attachment_sockets": [],
+      "supported_actions": [],
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "future_vision",
+      "version": 1,
+      "category": "environment",
+      "description": "future vision",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_sets.js",
+      "parameters": {
+        "light": "#434451",
+        "dark": "#292630",
+        "family": "landscape",
+        "feature": "dream"
+      },
+      "dimensions": {
+        "units": "stage pixels",
+        "scale": "configurable"
+      },
+      "materials": [],
+      "textures": [
+        "procedural canvas facets and grain"
+      ],
+      "rig": null,
+      "attachment_sockets": [],
+      "supported_actions": [],
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "glacier_sample_site",
+      "version": 1,
+      "category": "environment",
+      "description": "glacier sample site",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_sets.js",
+      "parameters": {
+        "light": "#667686",
+        "dark": "#374752",
+        "family": "landscape",
+        "feature": "glacier"
+      },
+      "dimensions": {
+        "units": "stage pixels",
+        "scale": "configurable"
+      },
+      "materials": [],
+      "textures": [
+        "procedural canvas facets and grain"
+      ],
+      "rig": null,
+      "attachment_sockets": [],
+      "supported_actions": [],
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "hospital_room",
+      "version": 1,
+      "category": "environment",
+      "description": "hospital room",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_sets.js",
+      "parameters": {
+        "light": "#5f6267",
+        "dark": "#2d333b",
+        "family": "ward",
+        "feature": "bedside"
+      },
+      "dimensions": {
+        "units": "stage pixels",
+        "scale": "configurable"
+      },
+      "materials": [],
+      "textures": [
+        "procedural canvas facets and grain"
+      ],
+      "rig": null,
+      "attachment_sockets": [],
+      "supported_actions": [],
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "hotel_corridor",
+      "version": 1,
+      "category": "environment",
+      "description": "hotel corridor",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_sets.js",
+      "parameters": {
+        "light": "#51424f",
+        "dark": "#252131",
+        "family": "corridor",
+        "feature": "hotel_doors"
+      },
+      "dimensions": {
+        "units": "stage pixels",
+        "scale": "configurable"
+      },
+      "materials": [],
+      "textures": [
+        "procedural canvas facets and grain"
+      ],
+      "rig": null,
+      "attachment_sockets": [],
+      "supported_actions": [],
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "hotel_lobby",
+      "version": 1,
+      "category": "environment",
+      "description": "hotel lobby",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_sets.js",
+      "parameters": {
+        "light": "#50434f",
+        "dark": "#2d242e",
+        "family": "palace",
+        "feature": "reception"
+      },
+      "dimensions": {
+        "units": "stage pixels",
+        "scale": "configurable"
+      },
+      "materials": [],
+      "textures": [
+        "procedural canvas facets and grain"
+      ],
+      "rig": null,
+      "attachment_sockets": [],
+      "supported_actions": [],
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "hotel_room",
+      "version": 1,
+      "category": "environment",
+      "description": "hotel room",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_sets.js",
+      "parameters": {
+        "light": "#514957",
+        "dark": "#2a2431",
+        "family": "home",
+        "feature": "hotel_bed"
+      },
+      "dimensions": {
+        "units": "stage pixels",
+        "scale": "configurable"
+      },
+      "materials": [],
+      "textures": [
+        "procedural canvas facets and grain"
+      ],
+      "rig": null,
+      "attachment_sockets": [],
+      "supported_actions": [],
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "locker_room",
+      "version": 1,
+      "category": "environment",
+      "description": "locker room",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_sets.js",
+      "parameters": {
+        "light": "#414957",
+        "dark": "#20252c",
+        "family": "ward",
+        "feature": "lockers"
+      },
+      "dimensions": {
+        "units": "stage pixels",
+        "scale": "configurable"
+      },
+      "materials": [],
+      "textures": [
+        "procedural canvas facets and grain"
+      ],
+      "rig": null,
+      "attachment_sockets": [],
+      "supported_actions": [],
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "memory_hospital",
+      "version": 1,
+      "category": "environment",
+      "description": "memory hospital",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_sets.js",
+      "parameters": {
+        "light": "#5c5760",
+        "dark": "#2c3039",
+        "family": "ward",
+        "feature": "recovery"
+      },
+      "dimensions": {
+        "units": "stage pixels",
+        "scale": "configurable"
+      },
+      "materials": [],
+      "textures": [
+        "procedural canvas facets and grain"
+      ],
+      "rig": null,
+      "attachment_sockets": [],
+      "supported_actions": [],
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "memory_office",
+      "version": 1,
+      "category": "environment",
+      "description": "memory office",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_sets.js",
+      "parameters": {
+        "light": "#494953",
+        "dark": "#22242d",
+        "family": "office",
+        "feature": "contract"
+      },
+      "dimensions": {
+        "units": "stage pixels",
+        "scale": "configurable"
+      },
+      "materials": [],
+      "textures": [
+        "procedural canvas facets and grain"
+      ],
+      "rig": null,
+      "attachment_sockets": [],
+      "supported_actions": [],
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "newsroom",
+      "version": 1,
+      "category": "environment",
+      "description": "newsroom",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_sets.js",
+      "parameters": {
+        "light": "#3b414e",
+        "dark": "#171b24",
+        "family": "office",
+        "feature": "editing"
+      },
+      "dimensions": {
+        "units": "stage pixels",
+        "scale": "configurable"
+      },
+      "materials": [],
+      "textures": [
+        "procedural canvas facets and grain"
+      ],
+      "rig": null,
+      "attachment_sockets": [],
+      "supported_actions": [],
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "plant_lab",
+      "version": 1,
+      "category": "environment",
+      "description": "plant lab",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_sets.js",
+      "parameters": {
+        "light": "#404c4d",
+        "dark": "#1f282d",
+        "family": "lab",
+        "feature": "root_chamber"
+      },
+      "dimensions": {
+        "units": "stage pixels",
+        "scale": "configurable"
+      },
+      "materials": [],
+      "textures": [
+        "procedural canvas facets and grain"
+      ],
+      "rig": null,
+      "attachment_sockets": [],
+      "supported_actions": [],
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "rail_disaster",
+      "version": 1,
+      "category": "environment",
+      "description": "rail disaster",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_sets.js",
+      "parameters": {
+        "light": "#465360",
+        "dark": "#25292f",
+        "family": "landscape",
+        "feature": "derailment"
+      },
+      "dimensions": {
+        "units": "stage pixels",
+        "scale": "configurable"
+      },
+      "materials": [],
+      "textures": [
+        "procedural canvas facets and grain"
+      ],
+      "rig": null,
+      "attachment_sockets": [],
+      "supported_actions": [],
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "reversal_lab",
+      "version": 1,
+      "category": "environment",
+      "description": "reversal lab",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_sets.js",
+      "parameters": {
+        "light": "#313846",
+        "dark": "#15191f",
+        "family": "lab",
+        "feature": "chronometer"
+      },
+      "dimensions": {
+        "units": "stage pixels",
+        "scale": "configurable"
+      },
+      "materials": [],
+      "textures": [
+        "procedural canvas facets and grain"
+      ],
+      "rig": null,
+      "attachment_sockets": [],
+      "supported_actions": [],
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "royal_archive",
+      "version": 1,
+      "category": "environment",
+      "description": "royal archive",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_sets.js",
+      "parameters": {
+        "light": "#524950",
+        "dark": "#29212a",
+        "family": "gallery",
+        "feature": "reliefs"
+      },
+      "dimensions": {
+        "units": "stage pixels",
+        "scale": "configurable"
+      },
+      "materials": [],
+      "textures": [
+        "procedural canvas facets and grain"
+      ],
+      "rig": null,
+      "attachment_sockets": [],
+      "supported_actions": [],
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "spacecraft_bridge",
+      "version": 1,
+      "category": "environment",
+      "description": "spacecraft bridge",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_sets.js",
+      "parameters": {
+        "light": "#3d4758",
+        "dark": "#161c2a",
+        "family": "space",
+        "feature": "viewport"
+      },
+      "dimensions": {
+        "units": "stage pixels",
+        "scale": "configurable"
+      },
+      "materials": [],
+      "textures": [
+        "procedural canvas facets and grain"
+      ],
+      "rig": null,
+      "attachment_sockets": [],
+      "supported_actions": [],
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "spacecraft_lab",
+      "version": 1,
+      "category": "environment",
+      "description": "spacecraft lab",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_sets.js",
+      "parameters": {
+        "light": "#4b5361",
+        "dark": "#222633",
+        "family": "space",
+        "feature": "containment"
+      },
+      "dimensions": {
+        "units": "stage pixels",
+        "scale": "configurable"
+      },
+      "materials": [],
+      "textures": [
+        "procedural canvas facets and grain"
+      ],
+      "rig": null,
+      "attachment_sockets": [],
+      "supported_actions": [],
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "throne_hall",
+      "version": 1,
+      "category": "environment",
+      "description": "throne hall",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_sets.js",
+      "parameters": {
+        "light": "#50383a",
+        "dark": "#271d23",
+        "family": "palace",
+        "feature": "throne"
+      },
+      "dimensions": {
+        "units": "stage pixels",
+        "scale": "configurable"
+      },
+      "materials": [],
+      "textures": [
+        "procedural canvas facets and grain"
+      ],
+      "rig": null,
+      "attachment_sockets": [],
+      "supported_actions": [],
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "alien",
+      "version": 1,
+      "category": "prop",
+      "description": "alien",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dimensions": {
+        "units": "stage pixels",
+        "scale": "configurable"
+      },
+      "materials": [],
+      "textures": [],
+      "rig": "articulated_nonhuman",
+      "attachment_sockets": [
+        "grip"
+      ],
+      "supported_actions": [
+        "reach"
+      ],
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "bag",
+      "version": 1,
+      "category": "prop",
+      "description": "bag",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dimensions": {
+        "units": "stage pixels",
+        "scale": "configurable"
+      },
+      "materials": [],
+      "textures": [],
+      "rig": null,
+      "attachment_sockets": [
+        "grip"
+      ],
+      "supported_actions": [
+        "pull"
+      ],
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "bars",
+      "version": 1,
+      "category": "prop",
+      "description": "bars",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dimensions": {
+        "units": "stage pixels",
+        "scale": "configurable"
+      },
+      "materials": [],
+      "textures": [],
+      "rig": null,
+      "attachment_sockets": [
+        "grip"
+      ],
+      "supported_actions": [
+        "walk"
+      ],
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "bed",
+      "version": 1,
+      "category": "prop",
+      "description": "bed",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dimensions": {
+        "units": "stage pixels",
+        "scale": "configurable"
+      },
+      "materials": [],
+      "textures": [],
+      "rig": null,
+      "attachment_sockets": [
+        "grip"
+      ],
+      "supported_actions": [
+        "sit"
+      ],
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "belt",
+      "version": 1,
+      "category": "prop",
+      "description": "belt",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dimensions": {
+        "units": "stage pixels",
+        "scale": "configurable"
+      },
+      "materials": [],
+      "textures": [],
+      "rig": null,
+      "attachment_sockets": [
+        "grip"
+      ],
+      "supported_actions": [
+        "hold"
+      ],
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "blanket",
+      "version": 1,
+      "category": "prop",
+      "description": "blanket",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dimensions": {
+        "units": "stage pixels",
+        "scale": "configurable"
+      },
+      "materials": [],
+      "textures": [],
+      "rig": null,
+      "attachment_sockets": [
+        "grip"
+      ],
+      "supported_actions": [
+        "sit"
+      ],
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "bus",
+      "version": 1,
+      "category": "prop",
+      "description": "bus",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dimensions": {
+        "units": "stage pixels",
+        "scale": "configurable"
+      },
+      "materials": [],
+      "textures": [],
+      "rig": null,
+      "attachment_sockets": [
+        "grip"
+      ],
+      "supported_actions": [
+        "walk"
+      ],
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "calendar",
+      "version": 1,
+      "category": "prop",
+      "description": "calendar",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dimensions": {
+        "units": "stage pixels",
+        "scale": "configurable"
+      },
+      "materials": [],
+      "textures": [],
+      "rig": null,
+      "attachment_sockets": [
+        "grip"
+      ],
+      "supported_actions": [
+        "point"
+      ],
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "clock",
+      "version": 1,
+      "category": "prop",
+      "description": "clock",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dimensions": {
+        "units": "stage pixels",
+        "scale": "configurable"
+      },
+      "materials": [],
+      "textures": [],
+      "rig": null,
+      "attachment_sockets": [
+        "grip"
+      ],
+      "supported_actions": [
+        "look"
+      ],
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "coin",
+      "version": 1,
+      "category": "prop",
+      "description": "coin",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dimensions": {
+        "units": "stage pixels",
+        "scale": "configurable"
+      },
+      "materials": [],
+      "textures": [],
+      "rig": null,
+      "attachment_sockets": [
+        "grip"
+      ],
+      "supported_actions": [
+        "hold"
+      ],
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "compare",
+      "version": 1,
+      "category": "prop",
+      "description": "compare",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dimensions": {
+        "units": "stage pixels",
+        "scale": "configurable"
+      },
+      "materials": [],
+      "textures": [],
+      "rig": null,
+      "attachment_sockets": [
+        "grip"
+      ],
+      "supported_actions": [
+        "look"
+      ],
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "crate",
+      "version": 1,
+      "category": "prop",
+      "description": "crate",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dimensions": {
+        "units": "stage pixels",
+        "scale": "configurable"
+      },
+      "materials": [],
+      "textures": [],
+      "rig": null,
+      "attachment_sockets": [
+        "grip"
+      ],
+      "supported_actions": [
+        "push"
+      ],
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "crown",
+      "version": 1,
+      "category": "prop",
+      "description": "crown",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dimensions": {
+        "units": "stage pixels",
+        "scale": "configurable"
+      },
+      "materials": [],
+      "textures": [],
+      "rig": null,
+      "attachment_sockets": [
+        "grip"
+      ],
+      "supported_actions": [
+        "hold"
+      ],
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "dragon",
+      "version": 1,
+      "category": "prop",
+      "description": "dragon",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dimensions": {
+        "units": "stage pixels",
+        "scale": "configurable"
+      },
+      "materials": [],
+      "textures": [],
+      "rig": "articulated_nonhuman",
+      "attachment_sockets": [
+        "grip"
+      ],
+      "supported_actions": [
+        "look"
+      ],
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "dragon_eye",
+      "version": 1,
+      "category": "prop",
+      "description": "dragon eye",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dimensions": {
+        "units": "stage pixels",
+        "scale": "configurable"
+      },
+      "materials": [],
+      "textures": [],
+      "rig": "articulated_nonhuman",
+      "attachment_sockets": [
+        "grip"
+      ],
+      "supported_actions": [
+        "look"
+      ],
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "flag",
+      "version": 1,
+      "category": "prop",
+      "description": "flag",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dimensions": {
+        "units": "stage pixels",
+        "scale": "configurable"
+      },
+      "materials": [],
+      "textures": [],
+      "rig": null,
+      "attachment_sockets": [
+        "grip"
+      ],
+      "supported_actions": [
+        "look"
+      ],
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "fruit",
+      "version": 1,
+      "category": "prop",
+      "description": "fruit",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dimensions": {
+        "units": "stage pixels",
+        "scale": "configurable"
+      },
+      "materials": [],
+      "textures": [],
+      "rig": null,
+      "attachment_sockets": [
+        "grip"
+      ],
+      "supported_actions": [
+        "hold"
+      ],
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "glove",
+      "version": 1,
+      "category": "prop",
+      "description": "glove",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dimensions": {
+        "units": "stage pixels",
+        "scale": "configurable"
+      },
+      "materials": [],
+      "textures": [],
+      "rig": null,
+      "attachment_sockets": [
+        "grip"
+      ],
+      "supported_actions": [
+        "grab"
+      ],
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "grid",
+      "version": 1,
+      "category": "prop",
+      "description": "grid",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dimensions": {
+        "units": "stage pixels",
+        "scale": "configurable"
+      },
+      "materials": [],
+      "textures": [],
+      "rig": null,
+      "attachment_sockets": [
+        "grip"
+      ],
+      "supported_actions": [
+        "look"
+      ],
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "hands",
+      "version": 1,
+      "category": "prop",
+      "description": "hands",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dimensions": {
+        "units": "stage pixels",
+        "scale": "configurable"
+      },
+      "materials": [],
+      "textures": [],
+      "rig": null,
+      "attachment_sockets": [
+        "grip"
+      ],
+      "supported_actions": [
+        "reach"
+      ],
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "helmet",
+      "version": 1,
+      "category": "prop",
+      "description": "helmet",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dimensions": {
+        "units": "stage pixels",
+        "scale": "configurable"
+      },
+      "materials": [],
+      "textures": [],
+      "rig": null,
+      "attachment_sockets": [
+        "grip"
+      ],
+      "supported_actions": [
+        "look"
+      ],
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "key",
+      "version": 1,
+      "category": "prop",
+      "description": "key",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dimensions": {
+        "units": "stage pixels",
+        "scale": "configurable"
+      },
+      "materials": [],
+      "textures": [],
+      "rig": null,
+      "attachment_sockets": [
+        "grip"
+      ],
+      "supported_actions": [
+        "hold"
+      ],
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "ledger",
+      "version": 1,
+      "category": "prop",
+      "description": "ledger",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dimensions": {
+        "units": "stage pixels",
+        "scale": "configurable"
+      },
+      "materials": [],
+      "textures": [],
+      "rig": null,
+      "attachment_sockets": [
+        "grip"
+      ],
+      "supported_actions": [
+        "point"
+      ],
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "letter",
+      "version": 1,
+      "category": "prop",
+      "description": "letter",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dimensions": {
+        "units": "stage pixels",
+        "scale": "configurable"
+      },
+      "materials": [],
+      "textures": [],
+      "rig": null,
+      "attachment_sockets": [
+        "grip"
+      ],
+      "supported_actions": [
+        "hold"
+      ],
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "map",
+      "version": 1,
+      "category": "prop",
+      "description": "map",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dimensions": {
+        "units": "stage pixels",
+        "scale": "configurable"
+      },
+      "materials": [],
+      "textures": [],
+      "rig": null,
+      "attachment_sockets": [
+        "grip"
+      ],
+      "supported_actions": [
+        "point"
+      ],
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "mirror",
+      "version": 1,
+      "category": "prop",
+      "description": "mirror",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dimensions": {
+        "units": "stage pixels",
+        "scale": "configurable"
+      },
+      "materials": [],
+      "textures": [],
+      "rig": null,
+      "attachment_sockets": [
+        "grip"
+      ],
+      "supported_actions": [
+        "look"
+      ],
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "monitor",
+      "version": 1,
+      "category": "prop",
+      "description": "monitor",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dimensions": {
+        "units": "stage pixels",
+        "scale": "configurable"
+      },
+      "materials": [],
+      "textures": [],
+      "rig": null,
+      "attachment_sockets": [
+        "grip"
+      ],
+      "supported_actions": [
+        "point"
+      ],
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "panel",
+      "version": 1,
+      "category": "prop",
+      "description": "panel",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dimensions": {
+        "units": "stage pixels",
+        "scale": "configurable"
+      },
+      "materials": [],
+      "textures": [],
+      "rig": null,
+      "attachment_sockets": [
+        "grip"
+      ],
+      "supported_actions": [
+        "reach"
+      ],
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "paper",
+      "version": 1,
+      "category": "prop",
+      "description": "paper",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dimensions": {
+        "units": "stage pixels",
+        "scale": "configurable"
+      },
+      "materials": [],
+      "textures": [],
+      "rig": null,
+      "attachment_sockets": [
+        "grip"
+      ],
+      "supported_actions": [
+        "hold"
+      ],
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "phone",
+      "version": 1,
+      "category": "prop",
+      "description": "phone",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dimensions": {
+        "units": "stage pixels",
+        "scale": "configurable"
+      },
+      "materials": [],
+      "textures": [],
+      "rig": null,
+      "attachment_sockets": [
+        "grip"
+      ],
+      "supported_actions": [
+        "grab"
+      ],
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "photo",
+      "version": 1,
+      "category": "prop",
+      "description": "photo",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dimensions": {
+        "units": "stage pixels",
+        "scale": "configurable"
+      },
+      "materials": [],
+      "textures": [],
+      "rig": null,
+      "attachment_sockets": [
+        "grip"
+      ],
+      "supported_actions": [
+        "hold"
+      ],
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "pipe",
+      "version": 1,
+      "category": "prop",
+      "description": "pipe",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dimensions": {
+        "units": "stage pixels",
+        "scale": "configurable"
+      },
+      "materials": [],
+      "textures": [],
+      "rig": null,
+      "attachment_sockets": [
+        "grip"
+      ],
+      "supported_actions": [
+        "point"
+      ],
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "plant",
+      "version": 1,
+      "category": "prop",
+      "description": "plant",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dimensions": {
+        "units": "stage pixels",
+        "scale": "configurable"
+      },
+      "materials": [],
+      "textures": [],
+      "rig": null,
+      "attachment_sockets": [
+        "grip"
+      ],
+      "supported_actions": [
+        "point"
+      ],
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "root",
+      "version": 1,
+      "category": "prop",
+      "description": "root",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dimensions": {
+        "units": "stage pixels",
+        "scale": "configurable"
+      },
+      "materials": [],
+      "textures": [],
+      "rig": null,
+      "attachment_sockets": [
+        "grip"
+      ],
+      "supported_actions": [
+        "point"
+      ],
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "sample",
+      "version": 1,
+      "category": "prop",
+      "description": "sample",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dimensions": {
+        "units": "stage pixels",
+        "scale": "configurable"
+      },
+      "materials": [],
+      "textures": [],
+      "rig": null,
+      "attachment_sockets": [
+        "grip"
+      ],
+      "supported_actions": [
+        "hold"
+      ],
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "scope",
+      "version": 1,
+      "category": "prop",
+      "description": "scope",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dimensions": {
+        "units": "stage pixels",
+        "scale": "configurable"
+      },
+      "materials": [],
+      "textures": [],
+      "rig": null,
+      "attachment_sockets": [
+        "grip"
+      ],
+      "supported_actions": [
+        "look"
+      ],
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "screen",
+      "version": 1,
+      "category": "prop",
+      "description": "screen",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dimensions": {
+        "units": "stage pixels",
+        "scale": "configurable"
+      },
+      "materials": [],
+      "textures": [],
+      "rig": null,
+      "attachment_sockets": [
+        "grip"
+      ],
+      "supported_actions": [
+        "point"
+      ],
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "scroll",
+      "version": 1,
+      "category": "prop",
+      "description": "scroll",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dimensions": {
+        "units": "stage pixels",
+        "scale": "configurable"
+      },
+      "materials": [],
+      "textures": [],
+      "rig": null,
+      "attachment_sockets": [
+        "grip"
+      ],
+      "supported_actions": [
+        "pull"
+      ],
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "seed",
+      "version": 1,
+      "category": "prop",
+      "description": "seed",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dimensions": {
+        "units": "stage pixels",
+        "scale": "configurable"
+      },
+      "materials": [],
+      "textures": [],
+      "rig": null,
+      "attachment_sockets": [
+        "grip"
+      ],
+      "supported_actions": [
+        "hold"
+      ],
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "spool",
+      "version": 1,
+      "category": "prop",
+      "description": "spool",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dimensions": {
+        "units": "stage pixels",
+        "scale": "configurable"
+      },
+      "materials": [],
+      "textures": [],
+      "rig": null,
+      "attachment_sockets": [
+        "grip"
+      ],
+      "supported_actions": [
+        "pull"
+      ],
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "station",
+      "version": 1,
+      "category": "prop",
+      "description": "station",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dimensions": {
+        "units": "stage pixels",
+        "scale": "configurable"
+      },
+      "materials": [],
+      "textures": [],
+      "rig": null,
+      "attachment_sockets": [
+        "grip"
+      ],
+      "supported_actions": [
+        "look"
+      ],
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "switch",
+      "version": 1,
+      "category": "prop",
+      "description": "switch",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dimensions": {
+        "units": "stage pixels",
+        "scale": "configurable"
+      },
+      "materials": [],
+      "textures": [],
+      "rig": null,
+      "attachment_sockets": [
+        "grip"
+      ],
+      "supported_actions": [
+        "reach"
+      ],
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "thread",
+      "version": 1,
+      "category": "prop",
+      "description": "thread",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dimensions": {
+        "units": "stage pixels",
+        "scale": "configurable"
+      },
+      "materials": [],
+      "textures": [],
+      "rig": null,
+      "attachment_sockets": [
+        "grip"
+      ],
+      "supported_actions": [
+        "kneel"
+      ],
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "trace",
+      "version": 1,
+      "category": "prop",
+      "description": "trace",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dimensions": {
+        "units": "stage pixels",
+        "scale": "configurable"
+      },
+      "materials": [],
+      "textures": [],
+      "rig": null,
+      "attachment_sockets": [
+        "grip"
+      ],
+      "supported_actions": [
+        "point"
+      ],
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "train",
+      "version": 1,
+      "category": "prop",
+      "description": "train",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dimensions": {
+        "units": "stage pixels",
+        "scale": "configurable"
+      },
+      "materials": [],
+      "textures": [],
+      "rig": null,
+      "attachment_sockets": [
+        "grip"
+      ],
+      "supported_actions": [
+        "look"
+      ],
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "tv_archive",
+      "version": 1,
+      "category": "environment",
+      "description": "tv archive",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_sets.js",
+      "parameters": {
+        "family": "gallery",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "film_archive"
+      },
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "renovation_house",
+      "version": 1,
+      "category": "environment",
+      "description": "renovation house",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_sets.js",
+      "parameters": {
+        "family": "home",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "renovation"
+      },
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "studio_street",
+      "version": 1,
+      "category": "environment",
+      "description": "studio street",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_sets.js",
+      "parameters": {
+        "family": "city",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "studio_street"
+      },
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "child_bedroom",
+      "version": 1,
+      "category": "environment",
+      "description": "child bedroom",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_sets.js",
+      "parameters": {
+        "family": "home",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "child_room"
+      },
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "tv_control",
+      "version": 1,
+      "category": "environment",
+      "description": "tv control",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_sets.js",
+      "parameters": {
+        "family": "office",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "broadcast_wall"
+      },
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "enchanted_gate",
+      "version": 1,
+      "category": "environment",
+      "description": "enchanted gate",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_sets.js",
+      "parameters": {
+        "family": "landscape",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "enchanted_gate"
+      },
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "monster_valley",
+      "version": 1,
+      "category": "environment",
+      "description": "monster valley",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_sets.js",
+      "parameters": {
+        "family": "landscape",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "monster_valley"
+      },
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "healer_room",
+      "version": 1,
+      "category": "environment",
+      "description": "healer room",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_sets.js",
+      "parameters": {
+        "family": "ward",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "healer_room"
+      },
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "aqueduct",
+      "version": 1,
+      "category": "environment",
+      "description": "aqueduct",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_sets.js",
+      "parameters": {
+        "family": "corridor",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "aqueduct"
+      },
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "wedding_hall",
+      "version": 1,
+      "category": "environment",
+      "description": "wedding hall",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_sets.js",
+      "parameters": {
+        "family": "palace",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "wedding_hall"
+      },
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "palace_garden",
+      "version": 1,
+      "category": "environment",
+      "description": "palace garden",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_sets.js",
+      "parameters": {
+        "family": "landscape",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "palace_garden"
+      },
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "treaty_chamber",
+      "version": 1,
+      "category": "environment",
+      "description": "treaty chamber",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_sets.js",
+      "parameters": {
+        "family": "palace",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "treaty_chamber"
+      },
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "wedding_square",
+      "version": 1,
+      "category": "environment",
+      "description": "wedding square",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_sets.js",
+      "parameters": {
+        "family": "city",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "wedding_square"
+      },
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "simulation_lab",
+      "version": 1,
+      "category": "environment",
+      "description": "simulation lab",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_sets.js",
+      "parameters": {
+        "family": "lab",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "simulation_lab"
+      },
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "virtual_cell",
+      "version": 1,
+      "category": "environment",
+      "description": "virtual cell",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_sets.js",
+      "parameters": {
+        "family": "corridor",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "virtual_cell"
+      },
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "home_entry",
+      "version": 1,
+      "category": "environment",
+      "description": "home entry",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_sets.js",
+      "parameters": {
+        "family": "home",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "home_entry"
+      },
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "policy_office",
+      "version": 1,
+      "category": "environment",
+      "description": "policy office",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_sets.js",
+      "parameters": {
+        "family": "office",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "policy_office"
+      },
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "release_yard",
+      "version": 1,
+      "category": "environment",
+      "description": "release yard",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_sets.js",
+      "parameters": {
+        "family": "landscape",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "release_yard"
+      },
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "farm_field",
+      "version": 1,
+      "category": "environment",
+      "description": "farm field",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_sets.js",
+      "parameters": {
+        "family": "landscape",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "farm_field"
+      },
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "wildfire_ridge",
+      "version": 1,
+      "category": "environment",
+      "description": "wildfire ridge",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_sets.js",
+      "parameters": {
+        "family": "landscape",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "wildfire_ridge"
+      },
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "farm_fence",
+      "version": 1,
+      "category": "environment",
+      "description": "farm fence",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_sets.js",
+      "parameters": {
+        "family": "landscape",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "farm_fence"
+      },
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "farm_kitchen",
+      "version": 1,
+      "category": "environment",
+      "description": "farm kitchen",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_sets.js",
+      "parameters": {
+        "family": "home",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "farm_kitchen"
+      },
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "neighbor_fields",
+      "version": 1,
+      "category": "environment",
+      "description": "neighbor fields",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_sets.js",
+      "parameters": {
+        "family": "landscape",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "neighbor_fields"
+      },
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "voice_studio",
+      "version": 1,
+      "category": "environment",
+      "description": "voice studio",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_sets.js",
+      "parameters": {
+        "family": "vault",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "voice_studio"
+      },
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "ad_street",
+      "version": 1,
+      "category": "environment",
+      "description": "ad street",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_sets.js",
+      "parameters": {
+        "family": "city",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "ad_street"
+      },
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "school_corridor",
+      "version": 1,
+      "category": "environment",
+      "description": "school corridor",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_sets.js",
+      "parameters": {
+        "family": "corridor",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "school_corridor"
+      },
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "legal_office",
+      "version": 1,
+      "category": "environment",
+      "description": "legal office",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_sets.js",
+      "parameters": {
+        "family": "office",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "legal_office"
+      },
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "lighthouse_cliff",
+      "version": 1,
+      "category": "environment",
+      "description": "lighthouse cliff",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_sets.js",
+      "parameters": {
+        "family": "landscape",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "lighthouse_cliff"
+      },
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "sea_cliff",
+      "version": 1,
+      "category": "environment",
+      "description": "sea cliff",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_sets.js",
+      "parameters": {
+        "family": "landscape",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "sea_cliff"
+      },
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "keeper_cottage",
+      "version": 1,
+      "category": "environment",
+      "description": "keeper cottage",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_sets.js",
+      "parameters": {
+        "family": "home",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "keeper_cottage"
+      },
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "lamp_room",
+      "version": 1,
+      "category": "environment",
+      "description": "lamp room",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_sets.js",
+      "parameters": {
+        "family": "vault",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "lamp_room"
+      },
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "career_school",
+      "version": 1,
+      "category": "environment",
+      "description": "career school",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_sets.js",
+      "parameters": {
+        "family": "office",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "career_school"
+      },
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "art_room",
+      "version": 1,
+      "category": "environment",
+      "description": "art room",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_sets.js",
+      "parameters": {
+        "family": "home",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "art_room"
+      },
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "pain_lab",
+      "version": 1,
+      "category": "environment",
+      "description": "pain lab",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_sets.js",
+      "parameters": {
+        "family": "lab",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "pain_lab"
+      },
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "boardroom",
+      "version": 1,
+      "category": "environment",
+      "description": "boardroom",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_sets.js",
+      "parameters": {
+        "family": "office",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "boardroom"
+      },
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "construction_site",
+      "version": 1,
+      "category": "environment",
+      "description": "construction site",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_sets.js",
+      "parameters": {
+        "family": "landscape",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "construction_site"
+      },
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "housing_estate",
+      "version": 1,
+      "category": "environment",
+      "description": "housing estate",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_sets.js",
+      "parameters": {
+        "family": "city",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "housing_estate"
+      },
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "design_workshop",
+      "version": 1,
+      "category": "environment",
+      "description": "design workshop",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_sets.js",
+      "parameters": {
+        "family": "warehouse",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "design_workshop"
+      },
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "filmstrip",
+      "version": 1,
+      "category": "prop",
+      "description": "filmstrip",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "parameters": {},
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "spy_camera",
+      "version": 1,
+      "category": "prop",
+      "description": "spy camera",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "parameters": {},
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "birthday_tape",
+      "version": 1,
+      "category": "prop",
+      "description": "birthday tape",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "parameters": {},
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "suburb",
+      "version": 1,
+      "category": "prop",
+      "description": "suburb",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "parameters": {},
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "archive_wall",
+      "version": 1,
+      "category": "prop",
+      "description": "archive wall",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "parameters": {},
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "sleeping_child",
+      "version": 1,
+      "category": "prop",
+      "description": "sleeping child",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "parameters": {},
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "ward_gate",
+      "version": 1,
+      "category": "prop",
+      "description": "ward gate",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "parameters": {},
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "beast_pack",
+      "version": 1,
+      "category": "prop",
+      "description": "beast pack",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "parameters": {},
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "med_kit",
+      "version": 1,
+      "category": "prop",
+      "description": "med kit",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "parameters": {},
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "ward_rune",
+      "version": 1,
+      "category": "prop",
+      "description": "ward rune",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "parameters": {},
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "tunnel_beast",
+      "version": 1,
+      "category": "prop",
+      "description": "tunnel beast",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "parameters": {},
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "wedding_arch",
+      "version": 1,
+      "category": "prop",
+      "description": "wedding arch",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "parameters": {},
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "rings",
+      "version": 1,
+      "category": "prop",
+      "description": "rings",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "parameters": {},
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "treaty",
+      "version": 1,
+      "category": "prop",
+      "description": "treaty",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "parameters": {},
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "festival_crowd",
+      "version": 1,
+      "category": "prop",
+      "description": "festival crowd",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "parameters": {},
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "sim_chair",
+      "version": 1,
+      "category": "prop",
+      "description": "sim chair",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "parameters": {},
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "sim_visor",
+      "version": 1,
+      "category": "prop",
+      "description": "sim visor",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "parameters": {},
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "cell_calendar",
+      "version": 1,
+      "category": "prop",
+      "description": "cell calendar",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "parameters": {},
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "door_leaf",
+      "version": 1,
+      "category": "prop",
+      "description": "door leaf",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "parameters": {},
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "family_group",
+      "version": 1,
+      "category": "prop",
+      "description": "family group",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "parameters": {},
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "crowded_cells",
+      "version": 1,
+      "category": "prop",
+      "description": "crowded cells",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "parameters": {},
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "animal_herd",
+      "version": 1,
+      "category": "prop",
+      "description": "animal herd",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "parameters": {},
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "wildfire",
+      "version": 1,
+      "category": "prop",
+      "description": "wildfire",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "parameters": {},
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "migration_map",
+      "version": 1,
+      "category": "prop",
+      "description": "migration map",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "parameters": {},
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "herd_fence",
+      "version": 1,
+      "category": "prop",
+      "description": "herd fence",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "parameters": {},
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "crop_rows",
+      "version": 1,
+      "category": "prop",
+      "description": "crop rows",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "parameters": {},
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "harvester",
+      "version": 1,
+      "category": "prop",
+      "description": "harvester",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "parameters": {},
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "speaker_wave",
+      "version": 1,
+      "category": "prop",
+      "description": "speaker wave",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "parameters": {},
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "ad_board",
+      "version": 1,
+      "category": "prop",
+      "description": "ad board",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "parameters": {},
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "house_key",
+      "version": 1,
+      "category": "prop",
+      "description": "house key",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "parameters": {},
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "med_record",
+      "version": 1,
+      "category": "prop",
+      "description": "med record",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "parameters": {},
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "lighthouse",
+      "version": 1,
+      "category": "prop",
+      "description": "lighthouse",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "parameters": {},
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "reef_ship",
+      "version": 1,
+      "category": "prop",
+      "description": "reef ship",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "parameters": {},
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "sea_creatures",
+      "version": 1,
+      "category": "prop",
+      "description": "sea creatures",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "parameters": {},
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "broken_radio",
+      "version": 1,
+      "category": "prop",
+      "description": "broken radio",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "parameters": {},
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "lamp_control",
+      "version": 1,
+      "category": "prop",
+      "description": "lamp control",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "parameters": {},
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "claw_door",
+      "version": 1,
+      "category": "prop",
+      "description": "claw door",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "parameters": {},
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "career_card",
+      "version": 1,
+      "category": "prop",
+      "description": "career card",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "parameters": {},
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "easel",
+      "version": 1,
+      "category": "prop",
+      "description": "easel",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "parameters": {},
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "diving_helmet",
+      "version": 1,
+      "category": "prop",
+      "description": "diving helmet",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "parameters": {},
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "benefits_board",
+      "version": 1,
+      "category": "prop",
+      "description": "benefits board",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "parameters": {},
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "allocation_chart",
+      "version": 1,
+      "category": "prop",
+      "description": "allocation chart",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "parameters": {},
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "pain_transfer",
+      "version": 1,
+      "category": "prop",
+      "description": "pain transfer",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "parameters": {},
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "house_robot",
+      "version": 1,
+      "category": "prop",
+      "description": "house robot",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "parameters": {},
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "toolbox",
+      "version": 1,
+      "category": "prop",
+      "description": "toolbox",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "parameters": {},
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "modular_houses",
+      "version": 1,
+      "category": "prop",
+      "description": "modular houses",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "parameters": {},
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "blueprint",
+      "version": 1,
+      "category": "prop",
+      "description": "blueprint",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "parameters": {},
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "spirit_bridge",
+      "version": 1,
+      "category": "environment",
+      "description": "spirit bridge",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_sets.js",
+      "parameters": {
+        "family": "landscape",
+        "feature": "spirit_bridge",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "bridge_underpass",
+      "version": 1,
+      "category": "environment",
+      "description": "bridge underpass",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_sets.js",
+      "parameters": {
+        "family": "landscape",
+        "feature": "bridge_underpass",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "bridge_works",
+      "version": 1,
+      "category": "environment",
+      "description": "bridge works",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_sets.js",
+      "parameters": {
+        "family": "landscape",
+        "feature": "bridge_works",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "ancient_archive",
+      "version": 1,
+      "category": "environment",
+      "description": "ancient archive",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_sets.js",
+      "parameters": {
+        "family": "vault",
+        "feature": "ancient_archive",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "silent_street",
+      "version": 1,
+      "category": "environment",
+      "description": "silent street",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_sets.js",
+      "parameters": {
+        "family": "city",
+        "feature": "silent_street",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "subterranean_tunnel",
+      "version": 1,
+      "category": "environment",
+      "description": "subterranean tunnel",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_sets.js",
+      "parameters": {
+        "family": "corridor",
+        "feature": "subterranean_tunnel",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "evacuation_office",
+      "version": 1,
+      "category": "environment",
+      "description": "evacuation office",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_sets.js",
+      "parameters": {
+        "family": "office",
+        "feature": "evacuation_office",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "rescue_harbor",
+      "version": 1,
+      "category": "environment",
+      "description": "rescue harbor",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_sets.js",
+      "parameters": {
+        "family": "landscape",
+        "feature": "rescue_harbor",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "silent_factory",
+      "version": 1,
+      "category": "environment",
+      "description": "silent factory",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_sets.js",
+      "parameters": {
+        "family": "warehouse",
+        "feature": "silent_factory",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "debt_lab",
+      "version": 1,
+      "category": "environment",
+      "description": "debt lab",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_sets.js",
+      "parameters": {
+        "family": "lab",
+        "feature": "debt_lab",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "neighbor_home",
+      "version": 1,
+      "category": "environment",
+      "description": "neighbor home",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_sets.js",
+      "parameters": {
+        "family": "home",
+        "feature": "neighbor_home",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "debt_office",
+      "version": 1,
+      "category": "environment",
+      "description": "debt office",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_sets.js",
+      "parameters": {
+        "family": "office",
+        "feature": "debt_office",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "passenger_ship",
+      "version": 1,
+      "category": "environment",
+      "description": "passenger ship",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_sets.js",
+      "parameters": {
+        "family": "corridor",
+        "feature": "passenger_ship",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "ship_medbay",
+      "version": 1,
+      "category": "environment",
+      "description": "ship medbay",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_sets.js",
+      "parameters": {
+        "family": "lab",
+        "feature": "ship_medbay",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "ship_bridge",
+      "version": 1,
+      "category": "environment",
+      "description": "ship bridge",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_sets.js",
+      "parameters": {
+        "family": "office",
+        "feature": "ship_bridge",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "dream_cinema",
+      "version": 1,
+      "category": "environment",
+      "description": "dream cinema",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_sets.js",
+      "parameters": {
+        "family": "gallery",
+        "feature": "dream_cinema",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "dream_lab",
+      "version": 1,
+      "category": "environment",
+      "description": "dream lab",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_sets.js",
+      "parameters": {
+        "family": "lab",
+        "feature": "dream_lab",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "volunteer_home",
+      "version": 1,
+      "category": "environment",
+      "description": "volunteer home",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_sets.js",
+      "parameters": {
+        "family": "home",
+        "feature": "volunteer_home",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "dream_office",
+      "version": 1,
+      "category": "environment",
+      "description": "dream office",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_sets.js",
+      "parameters": {
+        "family": "office",
+        "feature": "dream_office",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "winter_granary",
+      "version": 1,
+      "category": "environment",
+      "description": "winter granary",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_sets.js",
+      "parameters": {
+        "family": "warehouse",
+        "feature": "winter_granary",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "burned_fields",
+      "version": 1,
+      "category": "environment",
+      "description": "burned fields",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_sets.js",
+      "parameters": {
+        "family": "landscape",
+        "feature": "burned_fields",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "enemy_village",
+      "version": 1,
+      "category": "environment",
+      "description": "enemy village",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_sets.js",
+      "parameters": {
+        "family": "landscape",
+        "feature": "enemy_village",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "medieval_council",
+      "version": 1,
+      "category": "environment",
+      "description": "medieval council",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_sets.js",
+      "parameters": {
+        "family": "palace",
+        "feature": "medieval_council",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "clock_workshop",
+      "version": 1,
+      "category": "environment",
+      "description": "clock workshop",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_sets.js",
+      "parameters": {
+        "family": "home",
+        "feature": "clock_workshop",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "grave_street",
+      "version": 1,
+      "category": "environment",
+      "description": "grave street",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_sets.js",
+      "parameters": {
+        "family": "city",
+        "feature": "grave_street",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "memorial_square",
+      "version": 1,
+      "category": "environment",
+      "description": "memorial square",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_sets.js",
+      "parameters": {
+        "family": "landscape",
+        "feature": "memorial_square",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "lunar_surface",
+      "version": 1,
+      "category": "environment",
+      "description": "lunar surface",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_sets.js",
+      "parameters": {
+        "family": "landscape",
+        "feature": "lunar_surface",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "lunar_habitat",
+      "version": 1,
+      "category": "environment",
+      "description": "lunar habitat",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_sets.js",
+      "parameters": {
+        "family": "lab",
+        "feature": "lunar_habitat",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "prison_meeting",
+      "version": 1,
+      "category": "environment",
+      "description": "prison meeting",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_sets.js",
+      "parameters": {
+        "family": "corridor",
+        "feature": "prison_meeting",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "polling_hall",
+      "version": 1,
+      "category": "environment",
+      "description": "polling hall",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_sets.js",
+      "parameters": {
+        "family": "office",
+        "feature": "polling_hall",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "election_office",
+      "version": 1,
+      "category": "environment",
+      "description": "election office",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_sets.js",
+      "parameters": {
+        "family": "office",
+        "feature": "election_office",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "aid_warehouse",
+      "version": 1,
+      "category": "environment",
+      "description": "aid warehouse",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_sets.js",
+      "parameters": {
+        "family": "warehouse",
+        "feature": "winter_granary",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "giant_village",
+      "version": 1,
+      "category": "environment",
+      "description": "giant village",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_sets.js",
+      "parameters": {
+        "family": "landscape",
+        "feature": "giant_village",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "mountain_pass",
+      "version": 1,
+      "category": "environment",
+      "description": "mountain pass",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_sets.js",
+      "parameters": {
+        "family": "landscape",
+        "feature": "mountain_pass",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "sealed_archive",
+      "version": 1,
+      "category": "environment",
+      "description": "sealed archive",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_sets.js",
+      "parameters": {
+        "family": "vault",
+        "feature": "ancient_archive",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "field_tent",
+      "version": 1,
+      "category": "environment",
+      "description": "field tent",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_sets.js",
+      "parameters": {
+        "family": "tent",
+        "feature": "briefing",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "medieval_square",
+      "version": 1,
+      "category": "environment",
+      "description": "medieval square",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_sets.js",
+      "parameters": {
+        "family": "landscape",
+        "feature": "medieval_square",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "evacuation_street",
+      "version": 1,
+      "category": "environment",
+      "description": "evacuation street",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_sets.js",
+      "parameters": {
+        "family": "city",
+        "feature": "silent_street",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "river_village",
+      "version": 1,
+      "category": "environment",
+      "description": "river village",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_sets.js",
+      "parameters": {
+        "family": "landscape",
+        "feature": "river_village",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "river_valley",
+      "version": 1,
+      "category": "environment",
+      "description": "river valley",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_sets.js",
+      "parameters": {
+        "family": "landscape",
+        "feature": "river_valley",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "royal_treasury",
+      "version": 1,
+      "category": "environment",
+      "description": "royal treasury",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_sets.js",
+      "parameters": {
+        "family": "vault",
+        "feature": "royal_treasury",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "mountain_mine",
+      "version": 1,
+      "category": "environment",
+      "description": "mountain mine",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_sets.js",
+      "parameters": {
+        "family": "landscape",
+        "feature": "mountain_mine",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "wrecked_coast",
+      "version": 1,
+      "category": "environment",
+      "description": "wrecked coast",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_sets.js",
+      "parameters": {
+        "family": "landscape",
+        "feature": "rescue_harbor",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "rescue_office",
+      "version": 1,
+      "category": "environment",
+      "description": "rescue office",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_sets.js",
+      "parameters": {
+        "family": "office",
+        "feature": "evacuation_office",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "sacred_temple",
+      "version": 1,
+      "category": "environment",
+      "description": "sacred temple",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_sets.js",
+      "parameters": {
+        "family": "palace",
+        "feature": "sacred_temple",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "reconstruction_lab",
+      "version": 1,
+      "category": "environment",
+      "description": "reconstruction lab",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_sets.js",
+      "parameters": {
+        "family": "lab",
+        "feature": "reconstruction_lab",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "restricted_archive",
+      "version": 1,
+      "category": "environment",
+      "description": "restricted archive",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_sets.js",
+      "parameters": {
+        "family": "vault",
+        "feature": "restricted_archive",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "forgotten_street",
+      "version": 1,
+      "category": "environment",
+      "description": "forgotten street",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_sets.js",
+      "parameters": {
+        "family": "city",
+        "feature": "forgotten_street",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "broadcast_tower",
+      "version": 1,
+      "category": "environment",
+      "description": "broadcast tower",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_sets.js",
+      "parameters": {
+        "family": "office",
+        "feature": "broadcast_tower",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "spirit_bridge_model",
+      "version": 1,
+      "category": "prop",
+      "description": "spirit bridge model",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "spirit_stone",
+      "version": 1,
+      "category": "prop",
+      "description": "spirit stone",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "grandfather_spirit",
+      "version": 1,
+      "category": "prop",
+      "description": "grandfather spirit",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "bound_spirits",
+      "version": 1,
+      "category": "prop",
+      "description": "bound spirits",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "winter_convoy",
+      "version": 1,
+      "category": "prop",
+      "description": "winter convoy",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "bridge_scaffold",
+      "version": 1,
+      "category": "prop",
+      "description": "bridge scaffold",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "silent_city",
+      "version": 1,
+      "category": "prop",
+      "description": "silent city",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "vibration_beast",
+      "version": 1,
+      "category": "prop",
+      "description": "vibration beast",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "parked_car",
+      "version": 1,
+      "category": "prop",
+      "description": "parked car",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "rescue_fleet",
+      "version": 1,
+      "category": "prop",
+      "description": "rescue fleet",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "factory_motor",
+      "version": 1,
+      "category": "prop",
+      "description": "factory motor",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "quiet_group",
+      "version": 1,
+      "category": "prop",
+      "description": "quiet group",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "evacuation_board",
+      "version": 1,
+      "category": "prop",
+      "description": "evacuation board",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "debt_machine",
+      "version": 1,
+      "category": "prop",
+      "description": "debt machine",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "debt_display",
+      "version": 1,
+      "category": "prop",
+      "description": "debt display",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "debt_transfer",
+      "version": 1,
+      "category": "prop",
+      "description": "debt transfer",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "factory_employment",
+      "version": 1,
+      "category": "prop",
+      "description": "factory employment",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "passenger_seat",
+      "version": 1,
+      "category": "prop",
+      "description": "passenger seat",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "identity_scan",
+      "version": 1,
+      "category": "prop",
+      "description": "identity scan",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "mimic_form",
+      "version": 1,
+      "category": "prop",
+      "description": "mimic form",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "refugee_form",
+      "version": 1,
+      "category": "prop",
+      "description": "refugee form",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "passenger_group",
+      "version": 1,
+      "category": "prop",
+      "description": "passenger group",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "orbital_routes",
+      "version": 1,
+      "category": "prop",
+      "description": "orbital routes",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "dream_screen",
+      "version": 1,
+      "category": "prop",
+      "description": "dream screen",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "dream_recorder",
+      "version": 1,
+      "category": "prop",
+      "description": "dream recorder",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "nightmare_frame",
+      "version": 1,
+      "category": "prop",
+      "description": "nightmare frame",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "empty_sack",
+      "version": 1,
+      "category": "prop",
+      "description": "empty sack",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "grain_sacks",
+      "version": 1,
+      "category": "prop",
+      "description": "grain sacks",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "burned_crops",
+      "version": 1,
+      "category": "prop",
+      "description": "burned crops",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "seed_bowl",
+      "version": 1,
+      "category": "prop",
+      "description": "seed bowl",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "grain_cart",
+      "version": 1,
+      "category": "prop",
+      "description": "grain cart",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "friend_clock",
+      "version": 1,
+      "category": "prop",
+      "description": "friend clock",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "clock_network",
+      "version": 1,
+      "category": "prop",
+      "description": "clock network",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "exposed_graves",
+      "version": 1,
+      "category": "prop",
+      "description": "exposed graves",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "forgotten_spirits",
+      "version": 1,
+      "category": "prop",
+      "description": "forgotten spirits",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "nameless_marker",
+      "version": 1,
+      "category": "prop",
+      "description": "nameless marker",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "old_ruins",
+      "version": 1,
+      "category": "prop",
+      "description": "old ruins",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "erased_register",
+      "version": 1,
+      "category": "prop",
+      "description": "erased register",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "name_register",
+      "version": 1,
+      "category": "prop",
+      "description": "name register",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "moon_colony",
+      "version": 1,
+      "category": "prop",
+      "description": "moon colony",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "colony_life",
+      "version": 1,
+      "category": "prop",
+      "description": "colony life",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "colony_infrastructure",
+      "version": 1,
+      "category": "prop",
+      "description": "colony infrastructure",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "ballot_box",
+      "version": 1,
+      "category": "prop",
+      "description": "ballot box",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "ballot_system",
+      "version": 1,
+      "category": "prop",
+      "description": "ballot system",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "ruined_village",
+      "version": 1,
+      "category": "prop",
+      "description": "ruined village",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "giant_builder",
+      "version": 1,
+      "category": "prop",
+      "description": "giant builder",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "giant_walking",
+      "version": 1,
+      "category": "prop",
+      "description": "giant walking",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "six_markers",
+      "version": 1,
+      "category": "prop",
+      "description": "six markers",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "giant_prison",
+      "version": 1,
+      "category": "prop",
+      "description": "giant prison",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "voice_seal",
+      "version": 1,
+      "category": "prop",
+      "description": "voice seal",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "sealed_chest",
+      "version": 1,
+      "category": "prop",
+      "description": "sealed chest",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "emergency_alert",
+      "version": 1,
+      "category": "prop",
+      "description": "emergency alert",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "moving_river",
+      "version": 1,
+      "category": "prop",
+      "description": "moving river",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "river_map",
+      "version": 1,
+      "category": "prop",
+      "description": "river map",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "border_villages",
+      "version": 1,
+      "category": "prop",
+      "description": "border villages",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "moving_gold",
+      "version": 1,
+      "category": "prop",
+      "description": "moving gold",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "gold_vault",
+      "version": 1,
+      "category": "prop",
+      "description": "gold vault",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "mine_cart",
+      "version": 1,
+      "category": "prop",
+      "description": "mine cart",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "mine_gate",
+      "version": 1,
+      "category": "prop",
+      "description": "mine gate",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "rescue_boat",
+      "version": 1,
+      "category": "prop",
+      "description": "rescue boat",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "wrecked_boat",
+      "version": 1,
+      "category": "prop",
+      "description": "wrecked boat",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "stranded_passengers",
+      "version": 1,
+      "category": "prop",
+      "description": "stranded passengers",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "medal",
+      "version": 1,
+      "category": "prop",
+      "description": "medal",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "opening_locks",
+      "version": 1,
+      "category": "prop",
+      "description": "opening locks",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "vault_door",
+      "version": 1,
+      "category": "prop",
+      "description": "vault door",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "lock_network",
+      "version": 1,
+      "category": "prop",
+      "description": "lock network",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "master_key",
+      "version": 1,
+      "category": "prop",
+      "description": "master key",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "midnight_clock",
+      "version": 1,
+      "category": "prop",
+      "description": "midnight clock",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "sacred_flame",
+      "version": 1,
+      "category": "prop",
+      "description": "sacred flame",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "trial_dais",
+      "version": 1,
+      "category": "prop",
+      "description": "trial dais",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "soldier_flame",
+      "version": 1,
+      "category": "prop",
+      "description": "soldier flame",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "defense_scene",
+      "version": 1,
+      "category": "prop",
+      "description": "defense scene",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "reconstructor",
+      "version": 1,
+      "category": "prop",
+      "description": "reconstructor",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "rebuild_satellite",
+      "version": 1,
+      "category": "prop",
+      "description": "rebuild satellite",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "rebuild_manuscript",
+      "version": 1,
+      "category": "prop",
+      "description": "rebuild manuscript",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "sealed_fragment",
+      "version": 1,
+      "category": "prop",
+      "description": "sealed fragment",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "worker_spirits",
+      "version": 1,
+      "category": "prop",
+      "description": "worker spirits",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "radio_tower",
+      "version": 1,
+      "category": "prop",
+      "description": "radio tower",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    },
+    {
+      "asset_id": "fading_spirit",
+      "version": 1,
+      "category": "prop",
+      "description": "fading spirit",
+      "compatible_brands": [
+        "perilvote"
+      ],
+      "style": "cinematic native Canvas",
+      "native_source": "reels/art_v2/perilvote/production_props.js",
+      "parameters": {},
+      "dependencies": [
+        "reels/art_v2/perilvote/production_scene.js"
+      ],
+      "technical_validation": "candidate",
+      "visual_quality": "unapproved"
+    }
+  ]
+}

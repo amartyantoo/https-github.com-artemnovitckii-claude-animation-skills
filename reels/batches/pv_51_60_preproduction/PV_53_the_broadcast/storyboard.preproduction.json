@@ -1,0 +1,193 @@
+{
+  "timing_source": "provisional word-count estimate at 165 words/min; not Kokoro aligned",
+  "duration": 41,
+  "decision_start": 34,
+  "shots": [
+    {
+      "shot": 1,
+      "start": 0,
+      "end": 3.3,
+      "environment": "newsroom",
+      "camera": "Close-up",
+      "narration": "You have evidence that could bring down your government.",
+      "action": "Reporter opens a protected video on editing monitor; timestamp and indistinct prison corridor visible.",
+      "sound": [
+        {
+          "at": 0.15,
+          "cue": "relay"
+        }
+      ],
+      "status": "requires_native_asset_and_scene_implementation"
+    },
+    {
+      "shot": 2,
+      "start": 3.3,
+      "end": 6.2,
+      "environment": "newsroom",
+      "camera": "Reaction close-up",
+      "narration": "But publishing it could get your sister killed.",
+      "action": "Reporter freezes on sister's recognizable face and looks toward a family photograph.",
+      "sound": [
+        {
+          "at": 0.15,
+          "cue": "tick"
+        }
+      ],
+      "status": "requires_native_asset_and_scene_implementation"
+    },
+    {
+      "shot": 3,
+      "start": 6.2,
+      "end": 7.666666666666667,
+      "environment": "newsroom",
+      "camera": "Wide establishing",
+      "narration": "You're an investigative journalist.",
+      "action": "Reveal editing suite, research folders, press badge and deadline clock; reporter turns to keyboard.",
+      "sound": [],
+      "status": "requires_native_asset_and_scene_implementation"
+    },
+    {
+      "shot": 4,
+      "start": 7.666666666666667,
+      "end": 10.6,
+      "environment": "fictional_detention_recording",
+      "camera": "In-world video insert",
+      "narration": "Your source recorded officials illegally imprisoning political opponents.",
+      "action": "Show fictional detention corridor, indistinct officials escorting prisoners through barred door; no explicit violence.",
+      "sound": [
+        {
+          "at": 0.15,
+          "cue": "metal"
+        }
+      ],
+      "status": "requires_native_asset_and_scene_implementation"
+    },
+    {
+      "shot": 5,
+      "start": 10.6,
+      "end": 12.8,
+      "environment": "fictional_detention_recording",
+      "camera": "Zoomed evidence insert",
+      "narration": "Your sister appears in the footage.",
+      "action": "Sister's distinctive collar and face enter recorded frame; freeze on her.",
+      "sound": [],
+      "status": "requires_native_asset_and_scene_implementation"
+    },
+    {
+      "shot": 6,
+      "start": 12.8,
+      "end": 15.733333333333333,
+      "environment": "fictional_detention_recording",
+      "camera": "Medium",
+      "narration": "She's secretly helping prisoners communicate with their families.",
+      "action": "Sister passes a folded letter to a prisoner through an opening; hand contact visible, no operational detail.",
+      "sound": [],
+      "status": "requires_native_asset_and_scene_implementation"
+    },
+    {
+      "shot": 7,
+      "start": 15.733333333333333,
+      "end": 18.266666666666666,
+      "environment": "newsroom",
+      "camera": "Over shoulder",
+      "narration": "Publishing the original recording would prove everything.",
+      "action": "Reporter moves cursor over original clip; continuous context remains visible.",
+      "sound": [
+        {
+          "at": 0.15,
+          "cue": "tick"
+        }
+      ],
+      "status": "requires_native_asset_and_scene_implementation"
+    },
+    {
+      "shot": 8,
+      "start": 18.266666666666666,
+      "end": 20.466666666666665,
+      "environment": "newsroom",
+      "camera": "Tight insert",
+      "narration": "It would also reveal her involvement.",
+      "action": "Original frame shows sister beside the prisoners; reporter's hand stops before publication.",
+      "sound": [],
+      "status": "requires_native_asset_and_scene_implementation"
+    },
+    {
+      "shot": 9,
+      "start": 20.466666666666665,
+      "end": 24.866666666666667,
+      "environment": "newsroom",
+      "camera": "Split editing preview",
+      "narration": "You could conceal her identity, but the missing footage weakens the evidence.",
+      "action": "Show original and redacted versions equally; obscured frames remove context; no actual upload.",
+      "sound": [
+        {
+          "at": 0.15,
+          "cue": "relay"
+        }
+      ],
+      "status": "requires_native_asset_and_scene_implementation"
+    },
+    {
+      "shot": 10,
+      "start": 24.866666666666667,
+      "end": 27.433333333333334,
+      "environment": "newsroom",
+      "camera": "Phone insert",
+      "narration": "An international organization offers to investigate privately.",
+      "action": "A fictional neutral organization message offers confidential investigation; reporter reads it.",
+      "sound": [
+        {
+          "at": 0.15,
+          "cue": "tick"
+        }
+      ],
+      "status": "requires_native_asset_and_scene_implementation"
+    },
+    {
+      "shot": 11,
+      "start": 27.433333333333334,
+      "end": 31.066666666666666,
+      "environment": "newsroom",
+      "camera": "Slow push-in",
+      "narration": "That could take months, during which more prisoners might disappear.",
+      "action": "Calendar pages and case folders indicate months of delay; no invented specific future victims or outcomes.",
+      "sound": [],
+      "status": "requires_native_asset_and_scene_implementation"
+    },
+    {
+      "shot": 12,
+      "start": 31.066666666666666,
+      "end": 34,
+      "environment": "newsroom",
+      "camera": "Two-shot",
+      "narration": "Your editor is waiting for permission to publish.",
+      "action": "Editor stands at desk, waiting; reporter's hand hovers over keyboard, then holds still.",
+      "sound": [],
+      "status": "requires_native_asset_and_scene_implementation"
+    },
+    {
+      "shot": 13,
+      "start": 34,
+      "end": 41,
+      "environment": "newsroom",
+      "camera": "Stable cinematic decision composition",
+      "action": "Maintain the unresolved final pose and subtle environmental movement. Display all three choices simultaneously, equal typography and emphasis, wrap long text; no outcome.",
+      "decision": {
+        "question": "WHAT WOULD YOU DO?",
+        "choices": [
+          "Publish the original evidence.",
+          "Conceal your sister's identity.",
+          "Request a confidential investigation."
+        ]
+      },
+      "sound": [],
+      "status": "requires_visual_QA"
+    }
+  ],
+  "review_note": "Fictional government, no real politician or country. Treat evidence as a protected fictional recording. Redaction reduces evidentiary context, not necessarily every proof. Avoid procedural instructions for illegal activity.",
+  "blocking_missing_environments": [
+    "newsroom",
+    "fictional_detention_recording"
+  ],
+  "choice_length_blockers": []
+}

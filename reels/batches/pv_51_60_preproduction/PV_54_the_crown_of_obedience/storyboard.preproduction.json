@@ -1,0 +1,179 @@
+{
+  "timing_source": "provisional word-count estimate at 165 words/min; not Kokoro aligned",
+  "duration": 42,
+  "decision_start": 35,
+  "shots": [
+    {
+      "shot": 1,
+      "start": 0,
+      "end": 4.066666666666666,
+      "environment": "throne_hall",
+      "camera": "Extreme low angle",
+      "narration": "Every soldier in your kingdom must obey whoever wears the crown.",
+      "action": "Crown on throne's pedestal; rows of armored soldiers halt in synchrony at a raised royal hand.",
+      "sound": [
+        {
+          "at": 0.15,
+          "cue": "metal"
+        }
+      ],
+      "status": "requires_native_asset_and_scene_implementation"
+    },
+    {
+      "shot": 2,
+      "start": 4.066666666666666,
+      "end": 5.533333333333333,
+      "environment": "throne_hall",
+      "camera": "Medium",
+      "narration": "Today, you inherit it.",
+      "action": "Attendant places crown above monarch's head; monarch accepts carefully, then notices soldiers' rigid poses.",
+      "sound": [],
+      "status": "requires_native_asset_and_scene_implementation"
+    },
+    {
+      "shot": 3,
+      "start": 5.533333333333333,
+      "end": 9.2,
+      "environment": "royal_archive",
+      "camera": "Evidence insert",
+      "narration": "You discover that your father's greatest military victories weren't voluntary.",
+      "action": "Unroll campaign record beside father's portrait and a magical oath seal; monarch reads with growing concern.",
+      "sound": [
+        {
+          "at": 0.15,
+          "cue": "tick"
+        }
+      ],
+      "status": "requires_native_asset_and_scene_implementation"
+    },
+    {
+      "shot": 4,
+      "start": 9.2,
+      "end": 11.8,
+      "environment": "royal_archive",
+      "camera": "Memory tableau",
+      "narration": "His soldiers were magically forced to fight.",
+      "action": "Archival relief animates into soldiers stepping forward under crown-linked red threads; symbolic, not actual new battle.",
+      "sound": [],
+      "status": "requires_native_asset_and_scene_implementation"
+    },
+    {
+      "shot": 5,
+      "start": 11.8,
+      "end": 14,
+      "environment": "royal_archive",
+      "camera": "Reaction",
+      "narration": "They couldn't even refuse suicidal orders.",
+      "action": "One soldier in remembered tableau attempts to lower weapon, but his arm is pulled back upright; no self-harm depicted.",
+      "sound": [],
+      "status": "requires_native_asset_and_scene_implementation"
+    },
+    {
+      "shot": 6,
+      "start": 14,
+      "end": 16.566666666666666,
+      "environment": "throne_hall",
+      "camera": "Macro",
+      "narration": "Destroying the crown would restore their freedom.",
+      "action": "Monarch turns crown toward ceremonial anvil; broken-crown inscription explains release, no destruction.",
+      "sound": [
+        {
+          "at": 0.15,
+          "cue": "metal"
+        }
+      ],
+      "status": "requires_native_asset_and_scene_implementation"
+    },
+    {
+      "shot": 7,
+      "start": 16.566666666666666,
+      "end": 22.466666666666665,
+      "environment": "castle_rampart",
+      "camera": "Wide",
+      "narration": "But an enemy army is approaching, and thousands of exhausted soldiers want to abandon their posts.",
+      "action": "Distant enemy banners approach beyond fortress; tired defenders lower shoulders and look toward city gates.",
+      "sound": [
+        {
+          "at": 0.15,
+          "cue": "motor"
+        }
+      ],
+      "status": "requires_native_asset_and_scene_implementation"
+    },
+    {
+      "shot": 8,
+      "start": 22.466666666666665,
+      "end": 25.8,
+      "environment": "throne_hall",
+      "camera": "Close-up",
+      "narration": "You could use the crown for one final defense.",
+      "action": "Monarch studies crown and defense map; never issues command.",
+      "sound": [],
+      "status": "requires_native_asset_and_scene_implementation"
+    },
+    {
+      "shot": 9,
+      "start": 25.8,
+      "end": 32.06666666666667,
+      "environment": "council_chamber",
+      "camera": "Over shoulder",
+      "narration": "An ancient ritual could instead transfer its authority to an elected council, although the enchantment would survive.",
+      "action": "Ritual scroll depicts crown authority passing to multiple elected seats with binding symbol remaining intact.",
+      "sound": [
+        {
+          "at": 0.15,
+          "cue": "tick"
+        }
+      ],
+      "status": "requires_native_asset_and_scene_implementation"
+    },
+    {
+      "shot": 10,
+      "start": 32.06666666666667,
+      "end": 33.53333333333333,
+      "environment": "throne_hall",
+      "camera": "Wide",
+      "narration": "Your soldiers are kneeling.",
+      "action": "Ranks kneel in sequence as magical compulsion glows subtly around the crown; no camera shake.",
+      "sound": [],
+      "status": "requires_native_asset_and_scene_implementation"
+    },
+    {
+      "shot": 11,
+      "start": 33.53333333333333,
+      "end": 35,
+      "environment": "throne_hall",
+      "camera": "Close-up",
+      "narration": "Not one chose to.",
+      "action": "Captain's reluctant face and clenched hand; monarch looks at the crown in silence.",
+      "sound": [],
+      "status": "requires_native_asset_and_scene_implementation"
+    },
+    {
+      "shot": 12,
+      "start": 35,
+      "end": 42,
+      "environment": "throne_hall",
+      "camera": "Stable cinematic decision composition",
+      "action": "Maintain the unresolved final pose and subtle environmental movement. Display all three choices simultaneously, equal typography and emphasis, wrap long text; no outcome.",
+      "decision": {
+        "question": "WHAT WOULD YOU DO?",
+        "choices": [
+          "Destroy the crown immediately.",
+          "Use it for one final battle.",
+          "Transfer its power to a council."
+        ]
+      },
+      "sound": [],
+      "status": "requires_visual_QA"
+    }
+  ],
+  "review_note": "Fantasy compulsion. Council option transfers authority, not the enchantment's harm; preserve that distinction. No tactical combat guidance, no graphic violence.",
+  "blocking_missing_environments": [
+    "throne_hall",
+    "royal_archive",
+    "castle_rampart",
+    "council_chamber"
+  ],
+  "choice_length_blockers": []
+}

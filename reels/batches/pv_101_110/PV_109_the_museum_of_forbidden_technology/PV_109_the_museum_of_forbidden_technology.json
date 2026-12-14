@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "brand": "Perilvote",
+  "brand_slug": "perilvote",
+  "video_id": "PV_109_the_museum_of_forbidden_technology",
+  "story_id": "PV_109_the_museum_of_forbidden_technology",
+  "sequence": 109,
+  "source_number": 109,
+  "internal_title": "The Museum of Forbidden Technology",
+  "language": "en",
+  "category": "interactive fiction",
+  "hook": "You discover a machine capable of rebuilding any object from its smallest surviving fragment.",
+  "summary": "You discover a machine capable of rebuilding any object from its smallest surviving fragment. A broken satellite becomes operational again. An ancient manuscript is restored completely.",
+  "keywords": [
+    "The Museum of Forbidden Technology",
+    "Speculative technology ethics",
+    "interactive dilemma"
+  ],
+  "part": 1,
+  "total_parts": 1,
+  "approved": false,
+  "ai_generated": true,
+  "commercial_content": false,
+  "id_status": "provisional_source_number_not_reconciled",
+  "status": "unapproved_preflight",
+  "decision": {
+    "question": "WHAT WOULD YOU DO?",
+    "choices": [
+      "Destroy the machine.",
+      "Establish a restricted facility.",
+      "Release a limited version publicly."
+    ]
+  },
+  "show_outcome": false,
+  "hashtags": [
+    "#Perilvote",
+    "#InteractiveStory",
+    "#MoralDilemma",
+    "#ScienceFiction"
+  ],
+  "instagram": {
+    "caption": "You discover a machine capable of rebuilding any object from its smallest surviving fragment. Where would you draw the line? Vote A, B or C and explain why.",
+    "hashtags": [
+      "#Perilvote",
+      "#InteractiveStory",
+      "#MoralDilemma",
+      "#ScienceFiction"
+    ],
+    "pinned_comment": "A, B or C — which cost could you live with?",
+    "cover_text": "THE MUSEUM OF FORBIDDEN TECHNOLOGY"
+  },
+  "tiktok": {
+    "caption": "You discover a machine capable of rebuilding any object from its smallest surviving fragment. Your decision: A, B or C?",
+    "hashtags": [
+      "#Perilvote",
+      "#InteractiveStory",
+      "#MoralDilemma",
+      "#ScienceFiction"
+    ],
+    "pinned_comment": "Explain your choice.",
+    "cover_text": "THE MUSEUM OF FORBIDDEN TECHNOLOGY"
+  },
+  "youtube": {
+    "title": "The Museum of Forbidden Technology — What Would You Do?",
+    "description": "You discover a machine capable of rebuilding any object from its smallest surviving fragment. A broken satellite becomes operational again. An ancient manuscript is restored completely.\n\nAn original fictional interactive dilemma. Choose A, B or C and explain your decision.\n#Perilvote #InteractiveStory #MoralDilemma #ScienceFiction",
+    "hashtags": [
+      "#Perilvote",
+      "#InteractiveStory",
+      "#MoralDilemma",
+      "#ScienceFiction"
+    ],
+    "search_tags": [
+      "The Museum of Forbidden Technology",
+      "Perilvote",
+      "Speculative technology ethics"
+    ],
+    "pinned_comment": "Which option would you choose?",
+    "category": "Entertainment"
+  },
+  "instagram_caption": "You discover a machine capable of rebuilding any object from its smallest surviving fragment. Where would you draw the line? Vote A, B or C and explain why.",
+  "tiktok_caption": "You discover a machine capable of rebuilding any object from its smallest surviving fragment. Your decision: A, B or C?",
+  "youtube_title": "The Museum of Forbidden Technology — What Would You Do?",
+  "youtube_description": "You discover a machine capable of rebuilding any object from its smallest surviving fragment. A broken satellite becomes operational again. An ancient manuscript is restored completely.\n\nAn original fictional interactive dilemma. Choose A, B or C and explain your decision.\n#Perilvote #InteractiveStory #MoralDilemma #ScienceFiction"
+}

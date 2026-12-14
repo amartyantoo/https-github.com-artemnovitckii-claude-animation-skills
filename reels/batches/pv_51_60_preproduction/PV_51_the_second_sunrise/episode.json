@@ -1,0 +1,167 @@
+{
+  "episode_id": "PV_51_the_second_sunrise",
+  "brand": "perilvote",
+  "internal_title": "The Second Sunrise",
+  "source_number": 51,
+  "genre": "Science fiction · Emotional dilemma",
+  "narration": "You have one chance to undo your daughter's death.\nTen minutes ago, a train derailed.\nAn experimental machine can reverse those ten minutes.\nBut everything that happened during them will be erased.\nThen your wife calls.\nYour son, who has been in a coma for six months, just woke up.\nDoctors can't guarantee it will happen again.\nYou could reverse time and stop the accident.\nOr preserve this moment with your son.\nThe machine also allows a partial reversal, but that might leave your daughter seriously injured.\nThe countdown begins.",
+  "decision": {
+    "question": "WHAT WOULD YOU DO?",
+    "choices": [
+      "Reverse all ten minutes.",
+      "Preserve the present.",
+      "Risk a partial reversal."
+    ]
+  },
+  "duration": 40,
+  "characters": [
+    {
+      "id": "character_1",
+      "description": "father — charcoal civilian coat"
+    },
+    {
+      "id": "character_2",
+      "description": "daughter — child, pale jacket"
+    },
+    {
+      "id": "character_3",
+      "description": "wife — civilian sweater"
+    },
+    {
+      "id": "character_4",
+      "description": "son — child, hospital gown"
+    },
+    {
+      "id": "character_5",
+      "description": "doctor — white coat"
+    }
+  ],
+  "story_beats": [
+    {
+      "text": "You have one chance to undo your daughter's death.",
+      "description": "Father grips a small family photograph beside an armed but unpressed reversal switch; his thumb trembles and withdraws.",
+      "environment": "reversal_lab",
+      "camera_brief": "Extreme close-up",
+      "sound": [
+        {
+          "at": 0.15,
+          "cue": "glass"
+        }
+      ]
+    },
+    {
+      "text": "Ten minutes ago, a train derailed.",
+      "description": "Show derailed carriage, damaged track and distant emergency vehicles; non-graphic, no bodies; father's hand holds the same photo in foreground.",
+      "environment": "rail_disaster",
+      "camera_brief": "High wide reveal",
+      "sound": [
+        {
+          "at": 0.15,
+          "cue": "metal"
+        }
+      ]
+    },
+    {
+      "text": "An experimental machine can reverse those ten minutes.",
+      "description": "Technician powers the circular machine; segmented status lights activate and a ten-minute time scale becomes visible.",
+      "environment": "reversal_lab",
+      "camera_brief": "Low three-quarter wide",
+      "sound": [
+        {
+          "at": 0.15,
+          "cue": "relay"
+        }
+      ]
+    },
+    {
+      "text": "But everything that happened during them will be erased.",
+      "description": "Transparent timeline display retracts the previous ten-minute segment as an explanatory simulation; no actual reversal takes place.",
+      "environment": "reversal_lab",
+      "camera_brief": "Macro insert",
+      "sound": [
+        {
+          "at": 0.15,
+          "cue": "tick"
+        }
+      ]
+    },
+    {
+      "text": "Then your wife calls.",
+      "description": "Phone vibrates; father picks it up with a solved grip and turns his gaze to the screen.",
+      "environment": "reversal_lab",
+      "camera_brief": "Over shoulder",
+      "sound": [
+        {
+          "at": 0.15,
+          "cue": "relay"
+        }
+      ]
+    },
+    {
+      "text": "Your son, who has been in a coma for six months, just woke up.",
+      "description": "Son slowly opens his eyes and curls his fingers around his mother's hand; bedside equipment and hospital bed establish continuity.",
+      "environment": "hospital_room",
+      "camera_brief": "Bedside medium",
+      "sound": [
+        {
+          "at": 0.15,
+          "cue": "tick"
+        }
+      ]
+    },
+    {
+      "text": "Doctors can't guarantee it will happen again.",
+      "description": "Doctor gently shakes his head while speaking to mother; mother squeezes the child's hand.",
+      "environment": "hospital_room",
+      "camera_brief": "Medium close-up",
+      "sound": []
+    },
+    {
+      "text": "You could reverse time and stop the accident.",
+      "description": "Father studies the train accident timestamp and the full-reversal control without pressing it.",
+      "environment": "reversal_lab",
+      "camera_brief": "Profile",
+      "sound": []
+    },
+    {
+      "text": "Or preserve this moment with your son.",
+      "description": "Phone shows the son's opened eyes; father lowers it slowly toward his chest.",
+      "environment": "reversal_lab",
+      "camera_brief": "Insert",
+      "sound": []
+    },
+    {
+      "text": "The machine also allows a partial reversal, but that might leave your daughter seriously injured.",
+      "description": "Interface reveals partial interval control and an uncertainty indicator; father traces the range but does not choose.",
+      "environment": "reversal_lab",
+      "camera_brief": "Over shoulder detail",
+      "sound": [
+        {
+          "at": 0.15,
+          "cue": "tick"
+        }
+      ]
+    },
+    {
+      "text": "The countdown begins.",
+      "description": "Countdown digits begin changing; father looks between family photograph and controls, hands held clear.",
+      "environment": "reversal_lab",
+      "camera_brief": "Tight face to control",
+      "sound": [
+        {
+          "at": 0.15,
+          "cue": "relay"
+        }
+      ]
+    }
+  ],
+  "environment": "reversal_lab",
+  "required_environments": [
+    "reversal_lab",
+    "rail_disaster",
+    "hospital_room"
+  ],
+  "visual_instructions": "Author original native Canvas sets, character rigs and assets for this exact story. Do not use relay-room fallback. Use corrected rig motion and socket contacts; obey hazard red palette, progressive reveals, 7-second equal voting card. Do not render until missing native sets are implemented.",
+  "preproduction_status": "blocked_missing_native_assets",
+  "approved": false
+}

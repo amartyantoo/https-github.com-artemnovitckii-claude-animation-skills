@@ -1,0 +1,38 @@
+{
+  "PV_91_the_bridge_of_the_dead": {
+    "preflight_run": 48074900017,
+    "input_digest": "c2d12c1c2fb28dad66a05c9613feedd92d379d7f4576a10af90818d82f50f168",
+    "visual_preflight": "pass",
+    "critical_defects": [],
+    "review_scope": "Actual corrected preflight: all shots sampled twice, checked for targeted continuity defects. Candidate review render only.",
+    "limitations": "Solid embankment, single bridge, cart on bridge deck. Simplified native props and acting remain.",
+    "approved": false
+  },
+  "PV_95_the_factory_of_dreams": {
+    "preflight_run": 48074900017,
+    "input_digest": "338c706a1bfffa276c1d0c86c379be7b37e6fdec84ebf27b29e6c043d0d2ac9d",
+    "visual_preflight": "pass",
+    "critical_defects": [],
+    "review_scope": "Actual corrected preflight: all shots sampled twice, checked for targeted continuity defects. Candidate review render only.",
+    "limitations": "Single cinema screen and single resting volunteer. Simplified native props and acting remain.",
+    "approved": false
+  },
+  "PV_98_the_city_built_on_a_graveyard": {
+    "preflight_run": 48074900017,
+    "input_digest": "29c6b57b9d5edb1283e3509993cefb5ac0bf96546062f3ebd7bf790fccc04c4d",
+    "visual_preflight": "pass",
+    "critical_defects": [],
+    "review_scope": "Actual corrected preflight: all shots sampled twice, checked for targeted continuity defects. Candidate review render only.",
+    "limitations": "Unbound ghost visible. Simplified native props and acting remain.",
+    "approved": false
+  },
+  "PV_99_the_prisoner_who_bought_the_moon": {
+    "preflight_run": 48074900017,
+    "input_digest": "1fd16043c250522f2d4fa4d11956f763d72b1c11688d2f07460e6595e119f438",
+    "visual_preflight": "pass",
+    "critical_defects": [],
+    "review_scope": "Actual corrected preflight: all shots sampled twice, checked for targeted continuity defects. Candidate review render only.",
+    "limitations": "Earth visible above lunar horizon; habitat window views corrected. Simplified native props and acting remain.",
+    "approved": false
+  }
+}

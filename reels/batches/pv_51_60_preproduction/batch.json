@@ -1,0 +1,230 @@
+{
+  "batch": "PV_51_60",
+  "approved": false,
+  "status": "preproduction_only_not_rendered",
+  "source_engine_commit": "c8a49f57154fe241109a80da4de4ce52f2b2a624",
+  "palette": {
+    "hazard_red": "#FF3B30",
+    "obsidian": "#101114",
+    "off_white": "#F5F5EF",
+    "steel_grey": "#777D87"
+  },
+  "audio": "Slow Uncertainty if available; otherwise disclose continuous D-minor substitute. No rain or noise sweeps.",
+  "retention_engine": "Exact named V1 document unavailable; apply master-spec hooks and progressive visual beats, no generic substitution.",
+  "episodes": [
+    {
+      "source_number": 51,
+      "id": "PV_51_the_second_sunrise",
+      "title": "The Second Sunrise",
+      "words": 90,
+      "estimated_duration": 40,
+      "shots": 12,
+      "required_environments": [
+        "reversal_lab",
+        "rail_disaster",
+        "hospital_room"
+      ],
+      "choice_lengths": [
+        24,
+        21,
+        24
+      ],
+      "choice_length_blockers": [],
+      "logic_review": "The machine is speculative. Establish that the entire ten-minute window is overwritten; partial reversal remains uncertain. Do not depict either child dying or recovering as an outcome of the decision.",
+      "status": "blocked_missing_native_assets"
+    },
+    {
+      "source_number": 52,
+      "id": "PV_52_the_dragon_beneath_the_city",
+      "title": "The Dragon Beneath the City",
+      "words": 91,
+      "estimated_duration": 41,
+      "shots": 12,
+      "required_environments": [
+        "dragon_vault",
+        "city_essential_services",
+        "archive_chamber"
+      ],
+      "choice_lengths": [
+        31,
+        33,
+        40
+      ],
+      "choice_length_blockers": [
+        "Maintain power until alternatives exist."
+      ],
+      "logic_review": "Fantasy heat extraction. Immediate shutdown endangers essential services; reduction is a distinct uncertain compromise. Establish consent betrayal before the vote. The longest exact choice needs wrapping, not truncation.",
+      "status": "blocked_missing_native_assets"
+    },
+    {
+      "source_number": 53,
+      "id": "PV_53_the_broadcast",
+      "title": "The Broadcast",
+      "words": 93,
+      "estimated_duration": 41,
+      "shots": 13,
+      "required_environments": [
+        "newsroom",
+        "fictional_detention_recording"
+      ],
+      "choice_lengths": [
+        30,
+        31,
+        37
+      ],
+      "choice_length_blockers": [],
+      "logic_review": "Fictional government, no real politician or country. Treat evidence as a protected fictional recording. Redaction reduces evidentiary context, not necessarily every proof. Avoid procedural instructions for illegal activity.",
+      "status": "blocked_missing_native_assets"
+    },
+    {
+      "source_number": 54,
+      "id": "PV_54_the_crown_of_obedience",
+      "title": "The Crown of Obedience",
+      "words": 95,
+      "estimated_duration": 42,
+      "shots": 12,
+      "required_environments": [
+        "throne_hall",
+        "royal_archive",
+        "castle_rampart",
+        "council_chamber"
+      ],
+      "choice_lengths": [
+        30,
+        28,
+        32
+      ],
+      "choice_length_blockers": [],
+      "logic_review": "Fantasy compulsion. Council option transfers authority, not the enchantment's harm; preserve that distinction. No tactical combat guidance, no graphic violence.",
+      "status": "blocked_missing_native_assets"
+    },
+    {
+      "source_number": 55,
+      "id": "PV_55_the_passenger_who_cannot_land",
+      "title": "The Passenger Who Cannot Land",
+      "words": 104,
+      "estimated_duration": 45,
+      "shots": 13,
+      "required_environments": [
+        "spacecraft_lab",
+        "spacecraft_bridge"
+      ],
+      "choice_lengths": [
+        23,
+        30,
+        29
+      ],
+      "choice_length_blockers": [],
+      "logic_review": "Speculative alien biology. Unknown contamination risk is explicit; orbital containment is not guaranteed. Keep child-sized creature nonhuman, vulnerable, not grotesque; no lethal outcome depicted.",
+      "status": "blocked_missing_native_assets"
+    },
+    {
+      "source_number": 56,
+      "id": "PV_56_the_city_of_borrowed_luck",
+      "title": "The City of Borrowed Luck",
+      "words": 99,
+      "estimated_duration": 43,
+      "shots": 13,
+      "required_environments": [
+        "apartment",
+        "antique_shop",
+        "memory_office",
+        "memory_hospital"
+      ],
+      "choice_lengths": [
+        34,
+        26,
+        32
+      ],
+      "choice_length_blockers": [],
+      "logic_review": "Supernatural transfer premise. The meaning of surrendering accrued benefits is deliberately uncertain; do not imply daughter must die unless the script states it. No gambling promotion.",
+      "status": "blocked_missing_native_assets"
+    },
+    {
+      "source_number": 57,
+      "id": "PV_57_the_match_you_must_lose",
+      "title": "The Match You Must Lose",
+      "words": 98,
+      "estimated_duration": 43,
+      "shots": 12,
+      "required_environments": [
+        "arena_tunnel",
+        "locker_room",
+        "arena_concourse"
+      ],
+      "choice_lengths": [
+        32,
+        35,
+        23
+      ],
+      "choice_length_blockers": [],
+      "logic_review": "Fictional sports corruption. Avoid gambling promotion and actionable match-fixing advice. Creditors' threat remains offscreen. Do not portray an actual fight outcome.",
+      "status": "blocked_missing_native_assets"
+    },
+    {
+      "source_number": 58,
+      "id": "PV_58_the_last_seed",
+      "title": "The Last Seed",
+      "words": 99,
+      "estimated_duration": 43,
+      "shots": 12,
+      "required_environments": [
+        "plant_lab",
+        "glacier_sample_site",
+        "food_distribution",
+        "contained_greenhouse"
+      ],
+      "choice_lengths": [
+        30,
+        27,
+        35
+      ],
+      "choice_length_blockers": [],
+      "logic_review": "Speculative plant, not a real scientific claim. Allelopathy is a real mechanism but global ecosystem destruction is a hypothetical risk, not certainty. Avoid actual propagation or modification instructions.",
+      "status": "blocked_missing_native_assets"
+    },
+    {
+      "source_number": 59,
+      "id": "PV_59_the_soldier_who_remembers_tomorrow",
+      "title": "The Soldier Who Remembers Tomorrow",
+      "words": 97,
+      "estimated_duration": 43,
+      "shots": 13,
+      "required_environments": [
+        "future_vision",
+        "field_quarters",
+        "command_post",
+        "evacuation_staging"
+      ],
+      "choice_lengths": [
+        27,
+        35,
+        31
+      ],
+      "choice_length_blockers": [],
+      "logic_review": "Fictional war and supernatural prediction. Keep battle imagery symbolic/non-graphic; avoid tactical operational details. Evacuation stakes must be clear before vote. No new plan selected.",
+      "status": "blocked_missing_native_assets"
+    },
+    {
+      "source_number": 60,
+      "id": "PV_60_the_hotel_for_the_dead",
+      "title": "The Hotel for the Dead",
+      "words": 100,
+      "estimated_duration": 44,
+      "shots": 13,
+      "required_environments": [
+        "hotel_corridor",
+        "hotel_lobby",
+        "hotel_room"
+      ],
+      "choice_lengths": [
+        20,
+        26,
+        26
+      ],
+      "choice_length_blockers": [],
+      "logic_review": "Fictional afterlife. Keep option B as supernatural separation from living family, never imply or depict a real-world self-harm method. Tender, unsettling atmosphere rather than glamorizing death.",
+      "status": "blocked_missing_native_assets"
+    }
+  ]
+}

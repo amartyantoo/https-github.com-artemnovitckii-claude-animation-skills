@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "brand": "Perilvote",
+  "brand_slug": "perilvote",
+  "video_id": "PV_59_the_soldier_who_remembers_tomorrow",
+  "story_id": "PV_59_the_soldier_who_remembers_tomorrow",
+  "sequence": 59,
+  "source_number": 59,
+  "internal_title": "The Soldier Who Remembers Tomorrow",
+  "language": "en",
+  "category": "interactive fiction",
+  "hook": "You've already watched every soldier under your command die.",
+  "summary": "Knowing tomorrow's tragedy doesn't tell you how to prevent it. Whose lives would you put first?",
+  "keywords": [
+    "The Soldier Who Remembers Tomorrow",
+    "Future Vision",
+    "War Dilemma",
+    "Moral Choice",
+    "interactive dilemma"
+  ],
+  "part": 1,
+  "total_parts": 1,
+  "approved": false,
+  "ai_generated": true,
+  "commercial_content": false,
+  "id_status": "provisional_source_number_not_reconciled",
+  "status": "preproduction_draft_not_publishable",
+  "hashtags": [
+    "#Perilvote",
+    "#FutureVision",
+    "#WarDilemma",
+    "#MoralChoice"
+  ],
+  "instagram": {
+    "caption": "Knowing tomorrow's tragedy doesn't tell you how to prevent it. Whose lives would you put first? Vote A, B or C and explain why.",
+    "hashtags": [
+      "#Perilvote",
+      "#FutureVision",
+      "#WarDilemma",
+      "#MoralChoice"
+    ],
+    "pinned_comment": "A, B or C — which cost could you live with?",
+    "cover_text": "YOU REMEMBER TOMORROW"
+  },
+  "tiktok": {
+    "caption": "You've seen tomorrow. The people who trust you won't survive it. A, B or C?",
+    "hashtags": [
+      "#Perilvote",
+      "#FutureVision",
+      "#WarDilemma",
+      "#MoralChoice"
+    ],
+    "pinned_comment": "Vote and explain your reason.",
+    "cover_text": "YOU REMEMBER TOMORROW"
+  },
+  "youtube": {
+    "title": "Would You Disobey Orders to Save Your Soldiers?",
+    "description": "Knowing tomorrow's tragedy doesn't tell you how to prevent it. Whose lives would you put first?\n\nChoose A, B or C and explain your decision in the comments. An original fictional interactive dilemma.\n#Perilvote #FutureVision #WarDilemma #MoralChoice",
+    "hashtags": [
+      "#Perilvote",
+      "#FutureVision",
+      "#WarDilemma",
+      "#MoralChoice"
+    ],
+    "search_tags": [
+      "The Soldier Who Remembers Tomorrow",
+      "Perilvote",
+      "FutureVision",
+      "WarDilemma",
+      "MoralChoice"
+    ],
+    "pinned_comment": "Which option would you choose, and why?",
+    "category": "Entertainment"
+  },
+  "instagram_caption": "Knowing tomorrow's tragedy doesn't tell you how to prevent it. Whose lives would you put first? Vote A, B or C and explain why.",
+  "tiktok_caption": "You've seen tomorrow. The people who trust you won't survive it. A, B or C?",
+  "youtube_title": "Would You Disobey Orders to Save Your Soldiers?",
+  "youtube_description": "Knowing tomorrow's tragedy doesn't tell you how to prevent it. Whose lives would you put first?\n\nChoose A, B or C and explain your decision in the comments. An original fictional interactive dilemma.\n#Perilvote #FutureVision #WarDilemma #MoralChoice"
+}

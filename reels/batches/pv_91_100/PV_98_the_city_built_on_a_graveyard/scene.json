@@ -1,0 +1,758 @@
+{
+  "episode_id": "PV_98_the_city_built_on_a_graveyard",
+  "brand": "perilvote",
+  "title": "The City Built on a Graveyard",
+  "duration": 45,
+  "characters": [
+    {
+      "id": "c0",
+      "description": "city archivist — civilian coat"
+    },
+    {
+      "id": "c1",
+      "description": "resident — civilian"
+    },
+    {
+      "id": "c2",
+      "description": "elder spirit — elderly civilian"
+    }
+  ],
+  "shots": [
+    {
+      "start": 0,
+      "end": 4.1,
+      "environment": "grave_street",
+      "transition": "cut",
+      "camera": {
+        "preset": "wide"
+      },
+      "assets": [
+        {
+          "id": "exposed_graves"
+        }
+      ],
+      "actors": [
+        {
+          "id": "c0",
+          "action": "look"
+        }
+      ],
+      "caption": {
+        "text": "An earthquake exposes thousands of graves beneath your city’s streets."
+      },
+      "sound": [],
+      "effects": [],
+      "visual": {
+        "asset": "exposed_graves",
+        "label": "",
+        "layout": "wide",
+        "intensity": 0.34,
+        "side": -1
+      },
+      "source_direction": "Show exposed graves in grave street for An earthquake exposes thousands of graves beneath your city’s streets."
+    },
+    {
+      "start": 4.1,
+      "end": 7.766666666666667,
+      "environment": "neighbor_home",
+      "transition": "cut",
+      "camera": {
+        "preset": "wide"
+      },
+      "assets": [
+        {
+          "id": "forgotten_spirits"
+        }
+      ],
+      "actors": [
+        {
+          "id": "c1",
+          "action": "look"
+        }
+      ],
+      "caption": {
+        "text": "That night, the dead begin appearing in people’s homes."
+      },
+      "sound": [],
+      "effects": [],
+      "visual": {
+        "asset": "forgotten_spirits",
+        "label": "",
+        "layout": "wide",
+        "intensity": 0.34,
+        "side": 1
+      },
+      "source_direction": "Show forgotten spirits in neighbor home for That night, the dead begin appearing in people’s homes."
+    },
+    {
+      "start": 7.766666666666667,
+      "end": 9.4,
+      "environment": "neighbor_home",
+      "transition": "cut",
+      "camera": {
+        "preset": "medium"
+      },
+      "assets": [
+        {
+          "id": "grandfather_spirit"
+        }
+      ],
+      "actors": [
+        {
+          "id": "c1",
+          "action": "look"
+        }
+      ],
+      "caption": {
+        "text": "They aren’t attacking anyone."
+      },
+      "sound": [],
+      "effects": [],
+      "visual": {
+        "asset": "grandfather_spirit",
+        "label": "",
+        "layout": "medium",
+        "intensity": 0.34,
+        "side": -1
+      },
+      "source_direction": "Show grandfather spirit in neighbor home for They aren’t attacking anyone."
+    },
+    {
+      "start": 9.4,
+      "end": 11.433333333333334,
+      "environment": "neighbor_home",
+      "transition": "cut",
+      "camera": {
+        "preset": "macro"
+      },
+      "assets": [
+        {
+          "id": "nameless_marker"
+        }
+      ],
+      "actors": [
+        {
+          "id": "c0",
+          "action": "look"
+        }
+      ],
+      "caption": {
+        "text": "They’re demanding their names back."
+      },
+      "sound": [],
+      "effects": [],
+      "visual": {
+        "asset": "nameless_marker",
+        "label": "",
+        "layout": "macro",
+        "intensity": 0.34,
+        "side": 1
+      },
+      "source_direction": "Show nameless marker in neighbor home for They’re demanding their names back."
+    },
+    {
+      "start": 11.433333333333334,
+      "end": 14.7,
+      "environment": "ancient_archive",
+      "transition": "cut",
+      "camera": {
+        "preset": "wide"
+      },
+      "assets": [
+        {
+          "id": "old_ruins"
+        }
+      ],
+      "actors": [
+        {
+          "id": "c0",
+          "action": "look"
+        }
+      ],
+      "caption": {
+        "text": "Your city was built after an ancient massacre."
+      },
+      "sound": [],
+      "effects": [],
+      "visual": {
+        "asset": "old_ruins",
+        "label": "",
+        "layout": "wide",
+        "intensity": 0.34,
+        "side": -1
+      },
+      "source_direction": "Show old ruins in ancient archive for Your city was built after an ancient massacre."
+    },
+    {
+      "start": 14.7,
+      "end": 17.966666666666665,
+      "environment": "ancient_archive",
+      "transition": "cut",
+      "camera": {
+        "preset": "macro"
+      },
+      "assets": [
+        {
+          "id": "erased_register"
+        }
+      ],
+      "actors": [
+        {
+          "id": "c0",
+          "action": "look"
+        }
+      ],
+      "caption": {
+        "text": "Its founders erased every record of the victims."
+      },
+      "sound": [
+        {
+          "at": 0.12,
+          "cue": "metal"
+        }
+      ],
+      "effects": [],
+      "visual": {
+        "asset": "erased_register",
+        "label": "",
+        "layout": "macro",
+        "intensity": 0.34,
+        "side": 1
+      },
+      "source_direction": "Show erased register in ancient archive for Its founders erased every record of the victims."
+    },
+    {
+      "start": 17.966666666666665,
+      "end": 22.866666666666667,
+      "environment": "ancient_archive",
+      "transition": "cut",
+      "camera": {
+        "preset": "macro"
+      },
+      "assets": [
+        {
+          "id": "name_register"
+        }
+      ],
+      "actors": [
+        {
+          "id": "c0",
+          "action": "look"
+        }
+      ],
+      "caption": {
+        "text": "You discover that restoring their names would allow the spirits to rest."
+      },
+      "sound": [
+        {
+          "at": 0.12,
+          "cue": "metal"
+        }
+      ],
+      "effects": [],
+      "visual": {
+        "asset": "name_register",
+        "label": "VICTIMS",
+        "layout": "macro",
+        "intensity": 0.34,
+        "side": -1
+      },
+      "source_direction": "Show name register in ancient archive for You discover that restoring their names would allow the spirits to rest."
+    },
+    {
+      "start": 22.866666666666667,
+      "end": 26.966666666666665,
+      "environment": "ancient_archive",
+      "transition": "cut",
+      "camera": {
+        "preset": "macro"
+      },
+      "assets": [
+        {
+          "id": "name_register"
+        }
+      ],
+      "actors": [
+        {
+          "id": "c0",
+          "action": "look"
+        }
+      ],
+      "caption": {
+        "text": "But many surviving records also identify families whose ancestors participated."
+      },
+      "sound": [
+        {
+          "at": 0.12,
+          "cue": "metal"
+        }
+      ],
+      "effects": [],
+      "visual": {
+        "asset": "name_register",
+        "label": "FAMILY RECORDS",
+        "layout": "macro",
+        "intensity": 0.34,
+        "side": 1
+      },
+      "source_direction": "Show name register in ancient archive for But many surviving records also identify families whose ancestors participated."
+    },
+    {
+      "start": 26.966666666666665,
+      "end": 29.833333333333332,
+      "environment": "grave_street",
+      "transition": "cut",
+      "camera": {
+        "preset": "wide"
+      },
+      "assets": [
+        {
+          "id": "quiet_group"
+        }
+      ],
+      "actors": [],
+      "caption": {
+        "text": "Publicizing everything could trigger generations of conflict."
+      },
+      "sound": [],
+      "effects": [],
+      "visual": {
+        "asset": "quiet_group",
+        "label": "",
+        "layout": "wide",
+        "intensity": 0.34,
+        "side": -1
+      },
+      "source_direction": "Show quiet group in grave street for Publicizing everything could trigger generations of conflict."
+    },
+    {
+      "start": 29.833333333333332,
+      "end": 35.13333333333333,
+      "environment": "memorial_square",
+      "transition": "cut",
+      "camera": {
+        "preset": "wide"
+      },
+      "assets": [
+        {
+          "id": "nameless_marker"
+        }
+      ],
+      "actors": [
+        {
+          "id": "c0",
+          "action": "point"
+        }
+      ],
+      "caption": {
+        "text": "An anonymous memorial might satisfy some spirits, but others demand the complete truth."
+      },
+      "sound": [],
+      "effects": [],
+      "visual": {
+        "asset": "nameless_marker",
+        "label": "",
+        "layout": "wide",
+        "intensity": 0.34,
+        "side": 1
+      },
+      "source_direction": "Show nameless marker in memorial square for An anonymous memorial might satisfy some spirits, but others demand the complete truth."
+    },
+    {
+      "start": 35.13333333333333,
+      "end": 38,
+      "environment": "ancient_archive",
+      "transition": "cut",
+      "camera": {
+        "preset": "macro"
+      },
+      "assets": [
+        {
+          "id": "name_register"
+        }
+      ],
+      "actors": [
+        {
+          "id": "c0",
+          "action": "look"
+        }
+      ],
+      "caption": {
+        "text": "Your own surname appears in the records."
+      },
+      "sound": [
+        {
+          "at": 0.12,
+          "cue": "metal"
+        }
+      ],
+      "effects": [],
+      "visual": {
+        "asset": "name_register",
+        "label": "YOUR SURNAME",
+        "layout": "macro",
+        "intensity": 0.34,
+        "side": -1
+      },
+      "source_direction": "Show name register in ancient archive for Your own surname appears in the records."
+    },
+    {
+      "start": 38,
+      "end": 45,
+      "environment": "ancient_archive",
+      "transition": "cut",
+      "camera": {
+        "preset": "decision"
+      },
+      "assets": [
+        {
+          "id": "name_register"
+        }
+      ],
+      "actors": [
+        {
+          "id": "c0",
+          "action": "look"
+        }
+      ],
+      "caption": {
+        "text": ""
+      },
+      "sound": [],
+      "effects": [],
+      "visual": {
+        "asset": "name_register",
+        "label": "YOUR SURNAME",
+        "layout": "wide",
+        "intensity": 0.34,
+        "side": -1
+      },
+      "source_direction": "Show name register in ancient archive for Your own surname appears in the records."
+    }
+  ],
+  "decision": {
+    "question": "WHAT WOULD YOU DO?",
+    "choices": [
+      "Publish every surviving record.",
+      "Build an anonymous memorial.",
+      "Reveal the victims’ identities only."
+    ]
+  },
+  "native_compiler": "perilvote_production_v1",
+  "registry": {
+    "worlds": {
+      "spirit_bridge": {
+        "family": "landscape",
+        "feature": "spirit_bridge",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "bridge_underpass": {
+        "family": "landscape",
+        "feature": "bridge_underpass",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "bridge_works": {
+        "family": "landscape",
+        "feature": "bridge_works",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "ancient_archive": {
+        "family": "vault",
+        "feature": "ancient_archive",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "silent_street": {
+        "family": "city",
+        "feature": "silent_street",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "subterranean_tunnel": {
+        "family": "corridor",
+        "feature": "subterranean_tunnel",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "evacuation_office": {
+        "family": "office",
+        "feature": "evacuation_office",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "rescue_harbor": {
+        "family": "landscape",
+        "feature": "rescue_harbor",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "silent_factory": {
+        "family": "warehouse",
+        "feature": "silent_factory",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "debt_lab": {
+        "family": "lab",
+        "feature": "debt_lab",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "neighbor_home": {
+        "family": "home",
+        "feature": "neighbor_home",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "debt_office": {
+        "family": "office",
+        "feature": "debt_office",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "passenger_ship": {
+        "family": "corridor",
+        "feature": "passenger_ship",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "ship_medbay": {
+        "family": "lab",
+        "feature": "ship_medbay",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "ship_bridge": {
+        "family": "office",
+        "feature": "ship_bridge",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "dream_cinema": {
+        "family": "gallery",
+        "feature": "dream_cinema",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "dream_lab": {
+        "family": "lab",
+        "feature": "dream_lab",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "volunteer_home": {
+        "family": "home",
+        "feature": "volunteer_home",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "dream_office": {
+        "family": "office",
+        "feature": "dream_office",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "winter_granary": {
+        "family": "warehouse",
+        "feature": "winter_granary",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "burned_fields": {
+        "family": "landscape",
+        "feature": "burned_fields",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "enemy_village": {
+        "family": "landscape",
+        "feature": "enemy_village",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "medieval_council": {
+        "family": "palace",
+        "feature": "medieval_council",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "clock_workshop": {
+        "family": "home",
+        "feature": "clock_workshop",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "grave_street": {
+        "family": "city",
+        "feature": "grave_street",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "memorial_square": {
+        "family": "landscape",
+        "feature": "memorial_square",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "lunar_surface": {
+        "family": "landscape",
+        "feature": "lunar_surface",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "lunar_habitat": {
+        "family": "lab",
+        "feature": "lunar_habitat",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "prison_meeting": {
+        "family": "corridor",
+        "feature": "prison_meeting",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "polling_hall": {
+        "family": "office",
+        "feature": "polling_hall",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "election_office": {
+        "family": "office",
+        "feature": "election_office",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "aid_warehouse": {
+        "family": "warehouse",
+        "feature": "winter_granary",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "giant_village": {
+        "family": "landscape",
+        "feature": "giant_village",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "mountain_pass": {
+        "family": "landscape",
+        "feature": "mountain_pass",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "sealed_archive": {
+        "family": "vault",
+        "feature": "ancient_archive",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "field_tent": {
+        "family": "tent",
+        "feature": "briefing",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "medieval_square": {
+        "family": "landscape",
+        "feature": "medieval_square",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "evacuation_street": {
+        "family": "city",
+        "feature": "silent_street",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "hospital_room": {
+        "family": "ward",
+        "feature": "bedside",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "river_village": {
+        "family": "landscape",
+        "feature": "river_village",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "river_valley": {
+        "family": "landscape",
+        "feature": "river_valley",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "royal_treasury": {
+        "family": "vault",
+        "feature": "royal_treasury",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "mountain_mine": {
+        "family": "landscape",
+        "feature": "mountain_mine",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "wrecked_coast": {
+        "family": "landscape",
+        "feature": "rescue_harbor",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "rescue_office": {
+        "family": "office",
+        "feature": "evacuation_office",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "virtual_cell": {
+        "family": "corridor",
+        "feature": "virtual_cell",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "home_entry": {
+        "family": "home",
+        "feature": "home_entry",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "sacred_temple": {
+        "family": "palace",
+        "feature": "sacred_temple",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "reconstruction_lab": {
+        "family": "lab",
+        "feature": "reconstruction_lab",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "restricted_archive": {
+        "family": "vault",
+        "feature": "restricted_archive",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "forgotten_street": {
+        "family": "city",
+        "feature": "forgotten_street",
+        "light": "#51545a",
+        "dark": "#25272d"
+      },
+      "broadcast_tower": {
+        "family": "office",
+        "feature": "broadcast_tower",
+        "light": "#51545a",
+        "dark": "#25272d"
+      }
+    }
+  }
+}

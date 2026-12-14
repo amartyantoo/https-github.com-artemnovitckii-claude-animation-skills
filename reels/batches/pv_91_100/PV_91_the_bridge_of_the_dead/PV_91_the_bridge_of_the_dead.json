@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "brand": "Perilvote",
+  "brand_slug": "perilvote",
+  "video_id": "PV_91_the_bridge_of_the_dead",
+  "story_id": "PV_91_the_bridge_of_the_dead",
+  "sequence": 91,
+  "source_number": 91,
+  "internal_title": "The Bridge of the Dead",
+  "language": "en",
+  "category": "interactive fiction",
+  "hook": "The dead are holding your city’s bridge together.",
+  "summary": "The dead are holding your city’s bridge together. Every stone contains the spirit of a former citizen. For centuries, people believed their ancestors volunteered.",
+  "keywords": [
+    "The Bridge of the Dead",
+    "Supernatural fantasy",
+    "interactive dilemma"
+  ],
+  "part": 1,
+  "total_parts": 1,
+  "approved": false,
+  "ai_generated": true,
+  "commercial_content": false,
+  "id_status": "provisional_source_number_not_reconciled",
+  "status": "unapproved_preflight",
+  "decision": {
+    "question": "WHAT WOULD YOU DO?",
+    "choices": [
+      "Free every spirit immediately.",
+      "Release them gradually.",
+      "Wait for a replacement bridge."
+    ]
+  },
+  "show_outcome": false,
+  "hashtags": [
+    "#Perilvote",
+    "#InteractiveStory",
+    "#MoralDilemma",
+    "#DarkFantasy"
+  ],
+  "instagram": {
+    "caption": "The dead are holding your city’s bridge together. Who would you protect? Vote A, B or C and explain why.",
+    "hashtags": [
+      "#Perilvote",
+      "#InteractiveStory",
+      "#MoralDilemma",
+      "#DarkFantasy"
+    ],
+    "pinned_comment": "A, B or C — which cost could you live with?",
+    "cover_text": "THE BRIDGE OF THE DEAD"
+  },
+  "tiktok": {
+    "caption": "The dead are holding your city’s bridge together. Your decision: A, B or C?",
+    "hashtags": [
+      "#Perilvote",
+      "#InteractiveStory",
+      "#MoralDilemma",
+      "#DarkFantasy"
+    ],
+    "pinned_comment": "Explain your choice.",
+    "cover_text": "THE BRIDGE OF THE DEAD"
+  },
+  "youtube": {
+    "title": "The Bridge of the Dead — What Would You Do?",
+    "description": "The dead are holding your city’s bridge together. Every stone contains the spirit of a former citizen. For centuries, people believed their ancestors volunteered.\n\nAn original fictional interactive dilemma. Choose A, B or C and explain your decision.\n#Perilvote #InteractiveStory #MoralDilemma #DarkFantasy",
+    "hashtags": [
+      "#Perilvote",
+      "#InteractiveStory",
+      "#MoralDilemma",
+      "#DarkFantasy"
+    ],
+    "search_tags": [
+      "The Bridge of the Dead",
+      "Perilvote",
+      "Supernatural fantasy"
+    ],
+    "pinned_comment": "Which option would you choose?",
+    "category": "Entertainment"
+  },
+  "instagram_caption": "The dead are holding your city’s bridge together. Who would you protect? Vote A, B or C and explain why.",
+  "tiktok_caption": "The dead are holding your city’s bridge together. Your decision: A, B or C?",
+  "youtube_title": "The Bridge of the Dead — What Would You Do?",
+  "youtube_description": "The dead are holding your city’s bridge together. Every stone contains the spirit of a former citizen. For centuries, people believed their ancestors volunteered.\n\nAn original fictional interactive dilemma. Choose A, B or C and explain your decision.\n#Perilvote #InteractiveStory #MoralDilemma #DarkFantasy"
+}

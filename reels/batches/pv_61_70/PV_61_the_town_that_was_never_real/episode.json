@@ -1,0 +1,38 @@
+{
+  "episode_id": "PV_61_the_town_that_was_never_real",
+  "brand": "perilvote",
+  "internal_title": "The Town That Was Never Real",
+  "source_number": 61,
+  "genre": "Psychological thriller · Privacy versus prosperity",
+  "narration": "Your entire childhood was a television show.\nYou discover hidden cameras while renovating your house.\nThen you find recordings of your first birthday.\nYour parents signed a contract before you were born.\nEvery resident receives money from the show's profits.\nBut the children never consented.\nThe producers offer you control of the show when your father retires.\nYou could remove the cameras from children's homes.\nCancel everything, and hundreds of families lose their income.\nExpose the recordings publicly, and everyone's private lives become searchable forever.\nYour daughter is asleep beneath another camera.",
+  "decision": {
+    "question": "WHAT WOULD YOU DO?",
+    "choices": [
+      "Cancel the show.",
+      "Take control. Protect the children.",
+      "Publicly expose the entire operation."
+    ]
+  },
+  "characters": [
+    {
+      "id": "c0",
+      "description": "parent — civilian coat"
+    },
+    {
+      "id": "c1",
+      "description": "father — older civilian"
+    },
+    {
+      "id": "c2",
+      "description": "producer — uniform"
+    },
+    {
+      "id": "c3",
+      "description": "daughter — child pale pajamas"
+    }
+  ],
+  "story_beats": [],
+  "dialogue": [],
+  "visual_instructions": "Native Canvas, corrected rig, story-specific set and prop assets, no outcomes. Unapproved review.",
+  "approved": false
+}

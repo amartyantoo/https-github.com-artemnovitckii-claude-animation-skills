@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "brand": "Perilvote",
+  "brand_slug": "perilvote",
+  "video_id": "PV_104_the_border_that_moves_at_dawn",
+  "story_id": "PV_104_the_border_that_moves_at_dawn",
+  "sequence": 104,
+  "source_number": 104,
+  "internal_title": "The Border That Moves at Dawn",
+  "language": "en",
+  "category": "interactive fiction",
+  "hook": "Your family wakes up in a different country every morning.",
+  "summary": "Your family wakes up in a different country every morning. An enchanted river forms the border between two kingdoms. Every night, its course changes.",
+  "keywords": [
+    "The Border That Moves at Dawn",
+    "Fantasy geopolitics",
+    "interactive dilemma"
+  ],
+  "part": 1,
+  "total_parts": 1,
+  "approved": false,
+  "ai_generated": true,
+  "commercial_content": false,
+  "id_status": "provisional_source_number_not_reconciled",
+  "status": "unapproved_preflight",
+  "decision": {
+    "question": "WHAT WOULD YOU DO?",
+    "choices": [
+      "Establish a permanent border.",
+      "Create shared administration.",
+      "Establish an independent territory."
+    ]
+  },
+  "show_outcome": false,
+  "hashtags": [
+    "#Perilvote",
+    "#InteractiveStory",
+    "#MoralDilemma",
+    "#DarkFantasy"
+  ],
+  "instagram": {
+    "caption": "Your family wakes up in a different country every morning. Which cost could you live with? Vote A, B or C and explain why.",
+    "hashtags": [
+      "#Perilvote",
+      "#InteractiveStory",
+      "#MoralDilemma",
+      "#DarkFantasy"
+    ],
+    "pinned_comment": "A, B or C — which cost could you live with?",
+    "cover_text": "THE BORDER THAT MOVES AT DAWN"
+  },
+  "tiktok": {
+    "caption": "Your family wakes up in a different country every morning. Your decision: A, B or C?",
+    "hashtags": [
+      "#Perilvote",
+      "#InteractiveStory",
+      "#MoralDilemma",
+      "#DarkFantasy"
+    ],
+    "pinned_comment": "Explain your choice.",
+    "cover_text": "THE BORDER THAT MOVES AT DAWN"
+  },
+  "youtube": {
+    "title": "The Border That Moves at Dawn — What Would You Do?",
+    "description": "Your family wakes up in a different country every morning. An enchanted river forms the border between two kingdoms. Every night, its course changes.\n\nAn original fictional interactive dilemma. Choose A, B or C and explain your decision.\n#Perilvote #InteractiveStory #MoralDilemma #DarkFantasy",
+    "hashtags": [
+      "#Perilvote",
+      "#InteractiveStory",
+      "#MoralDilemma",
+      "#DarkFantasy"
+    ],
+    "search_tags": [
+      "The Border That Moves at Dawn",
+      "Perilvote",
+      "Fantasy geopolitics"
+    ],
+    "pinned_comment": "Which option would you choose?",
+    "category": "Entertainment"
+  },
+  "instagram_caption": "Your family wakes up in a different country every morning. Which cost could you live with? Vote A, B or C and explain why.",
+  "tiktok_caption": "Your family wakes up in a different country every morning. Your decision: A, B or C?",
+  "youtube_title": "The Border That Moves at Dawn — What Would You Do?",
+  "youtube_description": "Your family wakes up in a different country every morning. An enchanted river forms the border between two kingdoms. Every night, its course changes.\n\nAn original fictional interactive dilemma. Choose A, B or C and explain your decision.\n#Perilvote #InteractiveStory #MoralDilemma #DarkFantasy"
+}

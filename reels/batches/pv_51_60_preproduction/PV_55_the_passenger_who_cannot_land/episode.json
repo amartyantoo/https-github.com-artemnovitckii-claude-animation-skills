@@ -1,0 +1,164 @@
+{
+  "episode_id": "PV_55_the_passenger_who_cannot_land",
+  "brand": "perilvote",
+  "internal_title": "The Passenger Who Cannot Land",
+  "source_number": 55,
+  "genre": "Science fiction · Biological horror",
+  "narration": "Something aboard your spacecraft has learned to speak.\nIt was discovered inside a rock collected from another planet.\nScientists initially believed it was microscopic.\nNow it's the size of a child.\nIt understands your language.\nAnd it's terrified of being destroyed.\nEarth refuses to let your spacecraft land until the organism is eliminated.\nBut your researchers discover that its biology could revolutionize medicine.\nAn orbital laboratory offers to contain it.\nUnfortunately, transferring it carries an unknown contamination risk.\nYou could return it to its original planet, but your crew would spend another eight years in space.\nIt asks whether it's being punished for existing.",
+  "decision": {
+    "question": "WHAT WOULD YOU DO?",
+    "choices": [
+      "Eliminate the organism.",
+      "Transfer it to the laboratory.",
+      "Return it to its home planet."
+    ]
+  },
+  "duration": 45,
+  "characters": [
+    {
+      "id": "character_1",
+      "description": "captain — dark spacesuit"
+    },
+    {
+      "id": "character_2",
+      "description": "researcher — laboratory suit"
+    },
+    {
+      "id": "character_3",
+      "description": "organism — child-size nonhuman articulated creature"
+    },
+    {
+      "id": "character_4",
+      "description": "crew — spacesuits"
+    }
+  ],
+  "story_beats": [
+    {
+      "text": "Something aboard your spacecraft has learned to speak.",
+      "description": "Translucent containment wall, small alien face turns toward microphone; waveform changes into a speech pattern.",
+      "environment": "spacecraft_lab",
+      "camera_brief": "Close-up",
+      "sound": [
+        {
+          "at": 0.15,
+          "cue": "relay"
+        }
+      ]
+    },
+    {
+      "text": "It was discovered inside a rock collected from another planet.",
+      "description": "Gloved researcher places a split alien rock sample beneath microscope; sample label shows fictional planet.",
+      "environment": "spacecraft_lab",
+      "camera_brief": "Insert flashback",
+      "sound": [
+        {
+          "at": 0.15,
+          "cue": "metal"
+        }
+      ]
+    },
+    {
+      "text": "Scientists initially believed it was microscopic.",
+      "description": "Microscope image and archival scale bar show tiny sample, match cut to growth record.",
+      "environment": "spacecraft_lab",
+      "camera_brief": "Macro",
+      "sound": [
+        {
+          "at": 0.15,
+          "cue": "tick"
+        }
+      ]
+    },
+    {
+      "text": "Now it's the size of a child.",
+      "description": "Camera reveals creature upright beside measurement grid, human researcher behind barrier; it steps back cautiously.",
+      "environment": "spacecraft_lab",
+      "camera_brief": "Wide reveal",
+      "sound": []
+    },
+    {
+      "text": "It understands your language.",
+      "description": "Researcher speaks through intercom; creature tilts head and responds with expressive gestures.",
+      "environment": "spacecraft_lab",
+      "camera_brief": "Medium",
+      "sound": []
+    },
+    {
+      "text": "And it's terrified of being destroyed.",
+      "description": "Creature recoils from an alarm and clutches its own arms; researcher lowers hand gently.",
+      "environment": "spacecraft_lab",
+      "camera_brief": "Tight face",
+      "sound": [
+        {
+          "at": 0.15,
+          "cue": "tick"
+        }
+      ]
+    },
+    {
+      "text": "Earth refuses to let your spacecraft land until the organism is eliminated.",
+      "description": "Earth visible through viewport; landing request denied with quarantine condition on monitor.",
+      "environment": "spacecraft_bridge",
+      "camera_brief": "Over shoulder",
+      "sound": [
+        {
+          "at": 0.15,
+          "cue": "relay"
+        }
+      ]
+    },
+    {
+      "text": "But your researchers discover that its biology could revolutionize medicine.",
+      "description": "Researcher compares tissue sample readouts showing potential repair activity, marked hypothetical.",
+      "environment": "spacecraft_lab",
+      "camera_brief": "Evidence insert",
+      "sound": []
+    },
+    {
+      "text": "An orbital laboratory offers to contain it.",
+      "description": "Orbital station outside window; inbound containment offer appears on communication panel.",
+      "environment": "spacecraft_bridge",
+      "camera_brief": "Wide window",
+      "sound": [
+        {
+          "at": 0.15,
+          "cue": "relay"
+        }
+      ]
+    },
+    {
+      "text": "Unfortunately, transferring it carries an unknown contamination risk.",
+      "description": "Transfer simulation shows uncertain containment boundary; no specific real biological procedure.",
+      "environment": "spacecraft_bridge",
+      "camera_brief": "Macro display",
+      "sound": [
+        {
+          "at": 0.15,
+          "cue": "tick"
+        }
+      ]
+    },
+    {
+      "text": "You could return it to its original planet, but your crew would spend another eight years in space.",
+      "description": "Navigation map displays return route and eight-year transit, crew exchange worried looks.",
+      "environment": "spacecraft_bridge",
+      "camera_brief": "Medium",
+      "sound": []
+    },
+    {
+      "text": "It asks whether it's being punished for existing.",
+      "description": "Creature reaches toward the transparent barrier; captain raises open palm opposite without contact.",
+      "environment": "spacecraft_lab",
+      "camera_brief": "Intimate close-up",
+      "sound": []
+    }
+  ],
+  "environment": "spacecraft_lab",
+  "required_environments": [
+    "spacecraft_lab",
+    "spacecraft_bridge"
+  ],
+  "visual_instructions": "Author original native Canvas sets, character rigs and assets for this exact story. Do not use relay-room fallback. Use corrected rig motion and socket contacts; obey hazard red palette, progressive reveals, 7-second equal voting card. Do not render until missing native sets are implemented.",
+  "preproduction_status": "blocked_missing_native_assets",
+  "approved": false
+}

@@ -1,0 +1,18 @@
+{
+  "batch": "pv_91_100",
+  "preflight_run": 48073253628,
+  "blocked": [
+    91,
+    95,
+    98,
+    99
+  ],
+  "corrections": [
+    "Dry stone bank and actual bridge-deck cart placement; remove duplicate bridge in 91.",
+    "One movie screen and one recorded sleeper in 95.",
+    "Unbound ghost in 98.",
+    "Lunar horizon with Earth, no second moon, distinct habitat windows in 99."
+  ],
+  "state": "corrected_source_requires_actual_frame_recheck",
+  "approved": false
+}

@@ -1,0 +1,34 @@
+{
+  "episode_id": "PV_100_the_last_honest_election",
+  "brand": "perilvote",
+  "internal_title": "The Last Honest Election",
+  "source_number": 100,
+  "genre": "Fictional political dilemma",
+  "narration": "Tomorrow, your country will hold its first perfectly honest election.\nYou designed the voting system.\nEvery ballot is secure and impossible to change.\nThen you discover that the current government secretly promised essential foreign aid in exchange for remaining in power.\nIf it loses, that aid could disappear.\nMillions depend on imported food.\nYou could allow the election to proceed without revealing the agreement.\nYou could publish the evidence, although voters might feel forced to support the government.\nOr request a postponement while alternative supplies are negotiated.\nThe polling stations are ready.",
+  "decision": {
+    "question": "WHAT WOULD YOU DO?",
+    "choices": [
+      "Hold the election as planned.",
+      "Reveal the secret agreement.",
+      "Seek a temporary postponement."
+    ]
+  },
+  "characters": [
+    {
+      "id": "c0",
+      "description": "system designer — engineer"
+    },
+    {
+      "id": "c1",
+      "description": "official — uniform"
+    },
+    {
+      "id": "c2",
+      "description": "voter — civilian"
+    }
+  ],
+  "story_beats": [],
+  "dialogue": [],
+  "visual_instructions": "Original externally supplied script. Native cinematic candidate. No outcome. All three options simultaneous seven seconds.",
+  "approved": false
+}

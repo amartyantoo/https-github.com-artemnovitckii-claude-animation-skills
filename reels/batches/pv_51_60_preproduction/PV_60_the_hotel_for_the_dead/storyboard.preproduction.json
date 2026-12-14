@@ -1,0 +1,184 @@
+{
+  "timing_source": "provisional word-count estimate at 165 words/min; not Kokoro aligned",
+  "duration": 44,
+  "decision_start": 37,
+  "shots": [
+    {
+      "shot": 1,
+      "start": 0,
+      "end": 3.3333333333333335,
+      "environment": "hotel_corridor",
+      "camera": "Close-up",
+      "narration": "Your dead daughter is waiting inside a hotel room.",
+      "action": "Parent holds a faded family photograph beside a hotel door; small familiar silhouette behind frosted glass.",
+      "sound": [],
+      "status": "requires_native_asset_and_scene_implementation"
+    },
+    {
+      "shot": 2,
+      "start": 3.3333333333333335,
+      "end": 7.4,
+      "environment": "hotel_lobby",
+      "camera": "Wide",
+      "narration": "The receptionist explains that the hotel exists between life and death.",
+      "action": "Empty ornate lobby, receptionist gestures to an impossible clock with two uneven hands; luggage and keys establish hotel.",
+      "sound": [
+        {
+          "at": 0.15,
+          "cue": "tick"
+        }
+      ],
+      "status": "requires_native_asset_and_scene_implementation"
+    },
+    {
+      "shot": 3,
+      "start": 7.4,
+      "end": 11.833333333333334,
+      "environment": "hotel_lobby",
+      "camera": "Over shoulder",
+      "narration": "Guests can remain until someone they love visits them one final time.",
+      "action": "Receptionist points to guest register with visit/farewell marks and slides room key across counter.",
+      "sound": [
+        {
+          "at": 0.15,
+          "cue": "metal"
+        }
+      ],
+      "status": "requires_native_asset_and_scene_implementation"
+    },
+    {
+      "shot": 4,
+      "start": 11.833333333333334,
+      "end": 13.333333333333334,
+      "environment": "hotel_corridor",
+      "camera": "Hand insert",
+      "narration": "You open her door.",
+      "action": "Parent turns key and slowly opens door with proper hand attachment and hinge movement.",
+      "sound": [
+        {
+          "at": 0.15,
+          "cue": "hinge"
+        }
+      ],
+      "status": "requires_native_asset_and_scene_implementation"
+    },
+    {
+      "shot": 5,
+      "start": 13.333333333333334,
+      "end": 15.166666666666666,
+      "environment": "hotel_room",
+      "camera": "Reveal",
+      "narration": "She's exactly as you remember.",
+      "action": "Daughter sits on bed in same clothes as photograph; she stands and turns toward parent.",
+      "sound": [],
+      "status": "requires_native_asset_and_scene_implementation"
+    },
+    {
+      "shot": 6,
+      "start": 15.166666666666666,
+      "end": 17.4,
+      "environment": "hotel_room",
+      "camera": "Two-shot",
+      "narration": "But she tells you something unexpected.",
+      "action": "Daughter looks up, then gestures to stacked calendars; parent kneels to her height.",
+      "sound": [],
+      "status": "requires_native_asset_and_scene_implementation"
+    },
+    {
+      "shot": 7,
+      "start": 17.4,
+      "end": 19.6,
+      "environment": "hotel_room",
+      "camera": "Evidence insert",
+      "narration": "She's been waiting for seventeen years.",
+      "action": "Seventeen year markers in the room's dated calendar sequence; parent slowly absorbs the count.",
+      "sound": [
+        {
+          "at": 0.15,
+          "cue": "tick"
+        }
+      ],
+      "status": "requires_native_asset_and_scene_implementation"
+    },
+    {
+      "shot": 8,
+      "start": 19.6,
+      "end": 21.833333333333332,
+      "environment": "hotel_room",
+      "camera": "Clock close-up",
+      "narration": "Time inside the hotel moves differently.",
+      "action": "Two clocks progress at distinct rates in a symbolic comparison, no invented conversion ratio.",
+      "sound": [],
+      "status": "requires_native_asset_and_scene_implementation"
+    },
+    {
+      "shot": 9,
+      "start": 21.833333333333332,
+      "end": 25.533333333333335,
+      "environment": "hotel_room",
+      "camera": "Medium",
+      "narration": "You could say goodbye and allow her to move on.",
+      "action": "Parent sees open doorway to soft neutral light; daughter holds hand, no farewell enacted.",
+      "sound": [],
+      "status": "requires_native_asset_and_scene_implementation"
+    },
+    {
+      "shot": 10,
+      "start": 25.533333333333335,
+      "end": 29.6,
+      "environment": "hotel_room",
+      "camera": "Insert",
+      "narration": "You could stay with her permanently, leaving your living family behind.",
+      "action": "Living family photograph inside parent's coat and two untouched room chairs; parent looks between them.",
+      "sound": [],
+      "status": "requires_native_asset_and_scene_implementation"
+    },
+    {
+      "shot": 11,
+      "start": 29.6,
+      "end": 35.53333333333333,
+      "environment": "hotel_room",
+      "camera": "Over shoulder",
+      "narration": "Or you could postpone the farewell and visit again, knowing she might experience decades of waiting.",
+      "action": "Calendar and room key frame the risk of another long wait; no future shown.",
+      "sound": [],
+      "status": "requires_native_asset_and_scene_implementation"
+    },
+    {
+      "shot": 12,
+      "start": 35.53333333333333,
+      "end": 37,
+      "environment": "hotel_room",
+      "camera": "Extreme close-up",
+      "narration": "She takes your hand.",
+      "action": "Child's small hand closes around parent's hand with stable wrist alignment; hold before vote.",
+      "sound": [],
+      "status": "requires_native_asset_and_scene_implementation"
+    },
+    {
+      "shot": 13,
+      "start": 37,
+      "end": 44,
+      "environment": "hotel_room",
+      "camera": "Stable cinematic decision composition",
+      "action": "Maintain the unresolved final pose and subtle environmental movement. Display all three choices simultaneously, equal typography and emphasis, wrap long text; no outcome.",
+      "decision": {
+        "question": "WHAT WOULD YOU DO?",
+        "choices": [
+          "Say goodbye forever.",
+          "Stay with her permanently.",
+          "Return to visit her again."
+        ]
+      },
+      "sound": [],
+      "status": "requires_visual_QA"
+    }
+  ],
+  "review_note": "Fictional afterlife. Keep option B as supernatural separation from living family, never imply or depict a real-world self-harm method. Tender, unsettling atmosphere rather than glamorizing death.",
+  "blocking_missing_environments": [
+    "hotel_corridor",
+    "hotel_lobby",
+    "hotel_room"
+  ],
+  "choice_length_blockers": []
+}

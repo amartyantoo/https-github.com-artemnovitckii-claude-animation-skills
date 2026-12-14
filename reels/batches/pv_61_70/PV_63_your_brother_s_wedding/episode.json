@@ -1,0 +1,38 @@
+{
+  "episode_id": "PV_63_your_brother_s_wedding",
+  "brand": "perilvote",
+  "internal_title": "Your Brother's Wedding",
+  "source_number": 63,
+  "genre": "Medieval political thriller · Family versus peace",
+  "narration": "Your wedding could prevent a war.\nBut you're marrying the person your brother loves.\nTwo kingdoms have agreed to peace through a royal marriage.\nYour future spouse privately reveals that they've been secretly meeting your brother for years.\nNeither wanted this arrangement.\nYour father refuses to cancel it.\nThe opposing kingdom considers a rejected marriage a deliberate humiliation.\nYour brother offers to disappear so the treaty can proceed.\nAlternatively, you could reveal their relationship and propose a new marriage agreement.\nBut neither royal court has agreed to accept your brother.\nThousands are celebrating outside.",
+  "decision": {
+    "question": "WHAT WOULD YOU DO?",
+    "choices": [
+      "Complete the arranged marriage.",
+      "Propose your brother as the groom.",
+      "Reject the marriage treaty."
+    ]
+  },
+  "characters": [
+    {
+      "id": "c0",
+      "description": "royal protagonist — formal uniform"
+    },
+    {
+      "id": "c1",
+      "description": "brother — royal armor"
+    },
+    {
+      "id": "c2",
+      "description": "future spouse — pale formal cloak"
+    },
+    {
+      "id": "c3",
+      "description": "father — monarch"
+    }
+  ],
+  "story_beats": [],
+  "dialogue": [],
+  "visual_instructions": "Native Canvas, corrected rig, story-specific set and prop assets, no outcomes. Unapproved review.",
+  "approved": false
+}

@@ -1,0 +1,178 @@
+{
+  "timing_source": "provisional word-count estimate at 165 words/min; not Kokoro aligned",
+  "duration": 43,
+  "decision_start": 36,
+  "shots": [
+    {
+      "shot": 1,
+      "start": 0,
+      "end": 2.933333333333333,
+      "environment": "arena_tunnel",
+      "camera": "Close-up",
+      "narration": "Winning tonight's championship could destroy your younger brother.",
+      "action": "Fighter's wrapped fist tightens beside championship belt; brother waits in shadow.",
+      "sound": [
+        {
+          "at": 0.15,
+          "cue": "metal"
+        }
+      ],
+      "status": "requires_native_asset_and_scene_implementation"
+    },
+    {
+      "shot": 2,
+      "start": 2.933333333333333,
+      "end": 4.4,
+      "environment": "locker_room",
+      "camera": "Wide",
+      "narration": "You're a professional fighter.",
+      "action": "Coach adjusts fighter's gloves; equipment, benches and event poster identify setting.",
+      "sound": [],
+      "status": "requires_native_asset_and_scene_implementation"
+    },
+    {
+      "shot": 3,
+      "start": 4.4,
+      "end": 8.8,
+      "environment": "locker_room",
+      "camera": "Two-shot",
+      "narration": "Hours before the final, your brother admits he's accumulated enormous gambling debts.",
+      "action": "Brother enters, shoulders hunched, shows debt notice; fighter stops wrapping hands.",
+      "sound": [
+        {
+          "at": 0.15,
+          "cue": "tick"
+        }
+      ],
+      "status": "requires_native_asset_and_scene_implementation"
+    },
+    {
+      "shot": 4,
+      "start": 8.8,
+      "end": 12.866666666666667,
+      "environment": "locker_room",
+      "camera": "Phone evidence insert",
+      "narration": "His creditors have forced him to arrange a bet against you.",
+      "action": "A fictional message shows coercion and bet against fighter, no real wagering instructions.",
+      "sound": [
+        {
+          "at": 0.15,
+          "cue": "relay"
+        }
+      ],
+      "status": "requires_native_asset_and_scene_implementation"
+    },
+    {
+      "shot": 5,
+      "start": 12.866666666666667,
+      "end": 16.166666666666668,
+      "environment": "locker_room",
+      "camera": "Reaction",
+      "narration": "If you win, they'll demand money he cannot repay.",
+      "action": "Brother looks down at debt total; fighter's fist relaxes.",
+      "sound": [],
+      "status": "requires_native_asset_and_scene_implementation"
+    },
+    {
+      "shot": 6,
+      "start": 16.166666666666668,
+      "end": 20.566666666666666,
+      "environment": "arena_tunnel",
+      "camera": "Wide reveal",
+      "narration": "If you deliberately lose, you'll betray your supporters and risk your career.",
+      "action": "Fighter looks through tunnel at supporters holding banners and championship lights; career contract in locker memory.",
+      "sound": [],
+      "status": "requires_native_asset_and_scene_implementation"
+    },
+    {
+      "shot": 7,
+      "start": 20.566666666666666,
+      "end": 22.766666666666666,
+      "environment": "locker_room",
+      "camera": "Macro",
+      "narration": "You could report everything to investigators.",
+      "action": "Fighter holds phone above investigator contact but does not call.",
+      "sound": [
+        {
+          "at": 0.15,
+          "cue": "tick"
+        }
+      ],
+      "status": "requires_native_asset_and_scene_implementation"
+    },
+    {
+      "shot": 8,
+      "start": 22.766666666666666,
+      "end": 28.666666666666668,
+      "environment": "locker_room",
+      "camera": "Medium",
+      "narration": "But the championship would probably be suspended, and your brother could face prosecution for his involvement.",
+      "action": "Fighter and brother study hearing/suspension possibilities on a fictional official notice; no outcome displayed.",
+      "sound": [],
+      "status": "requires_native_asset_and_scene_implementation"
+    },
+    {
+      "shot": 9,
+      "start": 28.666666666666668,
+      "end": 31.966666666666665,
+      "environment": "locker_room",
+      "camera": "Tight two-shot",
+      "narration": "He tells you he's ready to accept the consequences.",
+      "action": "Brother lifts his gaze, hands open; fighter meets his eyes.",
+      "sound": [],
+      "status": "requires_native_asset_and_scene_implementation"
+    },
+    {
+      "shot": 10,
+      "start": 31.966666666666665,
+      "end": 33.8,
+      "environment": "arena_concourse",
+      "camera": "Medium",
+      "narration": "Your mother doesn't know anything.",
+      "action": "Mother in crowd holding a supportive sign, unaware of the private conversation.",
+      "sound": [],
+      "status": "requires_native_asset_and_scene_implementation"
+    },
+    {
+      "shot": 11,
+      "start": 33.8,
+      "end": 36,
+      "environment": "arena_tunnel",
+      "camera": "Behind fighter",
+      "narration": "The arena begins chanting your name.",
+      "action": "Arena entrance lights rise, crowd gestures in rhythm; fighter takes a breath but stays at threshold.",
+      "sound": [
+        {
+          "at": 0.15,
+          "cue": "motor"
+        }
+      ],
+      "status": "requires_native_asset_and_scene_implementation"
+    },
+    {
+      "shot": 12,
+      "start": 36,
+      "end": 43,
+      "environment": "arena_tunnel",
+      "camera": "Stable cinematic decision composition",
+      "action": "Maintain the unresolved final pose and subtle environmental movement. Display all three choices simultaneously, equal typography and emphasis, wrap long text; no outcome.",
+      "decision": {
+        "question": "WHAT WOULD YOU DO?",
+        "choices": [
+          "Fight honestly. Risk his safety.",
+          "Deliberately lose the championship.",
+          "Expose the arrangement."
+        ]
+      },
+      "sound": [],
+      "status": "requires_visual_QA"
+    }
+  ],
+  "review_note": "Fictional sports corruption. Avoid gambling promotion and actionable match-fixing advice. Creditors' threat remains offscreen. Do not portray an actual fight outcome.",
+  "blocking_missing_environments": [
+    "arena_tunnel",
+    "locker_room",
+    "arena_concourse"
+  ],
+  "choice_length_blockers": []
+}

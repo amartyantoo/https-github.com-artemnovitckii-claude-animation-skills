@@ -1,0 +1,14 @@
+{
+  "episode_id": "drill-wing",
+  "brand": "clue_after_dark",
+  "internal_title": "The drill wing",
+  "narration": "A shadow moved in the closed wing. A key on the cabinet was tagged for drills. The door swung inward. A training dummy was turning on a motorized base.",
+  "duration": 12,
+  "characters": [{"id":"dummy","look":"training mannequin"}],
+  "story_beats": [
+    {"caption":"A light was still on."},
+    {"caption":"A motion behind the glass."},
+    {"caption":"A drill key on the cabinet."},
+    {"caption":"The dummy stood on a turntable."}
+  ]
+}

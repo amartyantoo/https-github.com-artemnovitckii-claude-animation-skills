@@ -1,0 +1,25 @@
+109. The Museum of Forbidden Technology
+
+You discover a machine capable of rebuilding any object from its smallest surviving fragment.
+
+A broken satellite becomes operational again.
+
+An ancient manuscript is restored completely.
+
+Then your team realizes the machine can also reconstruct dangerous technologies that humanity deliberately destroyed.
+
+Even a tiny surviving component would be enough.
+
+Destroying the machine would permanently eliminate that danger, but sacrifice its enormous scientific benefits.
+
+A restricted facility could preserve it under international supervision.
+
+You could instead release only its harmless reconstruction capabilities, although researchers might eventually reverse the restrictions.
+
+Your discovery is still secret.
+
+WHAT WOULD YOU DO?
+
+A — Destroy the machine.
+B — Establish a restricted facility.
+C — Release a limited version publicly.

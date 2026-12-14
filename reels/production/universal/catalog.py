@@ -1,0 +1,78 @@
+"""Authored native production components and shot details for the staged scripts."""
+
+# Each set defines a structural family, a material palette, and a set dressing key.
+WORLDS = {
+    "reversal_lab": ("lab", "#313846", "#15191f", "chronometer"),
+    "rail_disaster": ("landscape", "#465360", "#25292f", "derailment"),
+    "hospital_room": ("ward", "#5f6267", "#2d333b", "bedside"),
+    "dragon_vault": ("vault", "#51464a", "#201d26", "thermal"),
+    "city_essential_services": ("city", "#394858", "#181e29", "power_grid"),
+    "archive_chamber": ("gallery", "#514440", "#211e23", "scrolls"),
+    "newsroom": ("office", "#3b414e", "#171b24", "editing"),
+    "fictional_detention_recording": ("corridor", "#515951", "#222831", "bars"),
+    "throne_hall": ("palace", "#50383a", "#271d23", "throne"),
+    "royal_archive": ("gallery", "#524950", "#29212a", "reliefs"),
+    "castle_rampart": ("landscape", "#4b5362", "#2b303a", "battlement"),
+    "council_chamber": ("palace", "#47414f", "#24212c", "council"),
+    "spacecraft_lab": ("space", "#4b5361", "#222633", "containment"),
+    "spacecraft_bridge": ("space", "#3d4758", "#161c2a", "viewport"),
+    "apartment": ("home", "#534347", "#28232b", "apartment"),
+    "antique_shop": ("gallery", "#584b43", "#29232a", "antiques"),
+    "memory_office": ("office", "#494953", "#22242d", "contract"),
+    "memory_hospital": ("ward", "#5c5760", "#2c3039", "recovery"),
+    "arena_tunnel": ("corridor", "#493e4a", "#181a23", "arena_gate"),
+    "locker_room": ("ward", "#414957", "#20252c", "lockers"),
+    "arena_concourse": ("city", "#464251", "#26242e", "arena_crowd"),
+    "plant_lab": ("lab", "#404c4d", "#1f282d", "root_chamber"),
+    "glacier_sample_site": ("landscape", "#667686", "#374752", "glacier"),
+    "food_distribution": ("warehouse", "#4d4d53", "#262833", "crates"),
+    "contained_greenhouse": ("greenhouse", "#465753", "#212e32", "planters"),
+    "future_vision": ("landscape", "#434451", "#292630", "dream"),
+    "field_quarters": ("tent", "#4c494d", "#29282f", "bunks"),
+    "command_post": ("tent", "#4a4b53", "#252630", "briefing"),
+    "evacuation_staging": ("landscape", "#4d515b", "#2a2f39", "evacuation"),
+    "hotel_corridor": ("corridor", "#51424f", "#252131", "hotel_doors"),
+    "hotel_lobby": ("palace", "#50434f", "#2d242e", "reception"),
+    "hotel_room": ("home", "#514957", "#2a2431", "hotel_bed"),
+    "acoustic_archive": ("vault", "#434858", "#232332", "sound_archive"),
+}
+# Per-beat prop and legible story-world lettering. The action and framing are
+# taken from the staged shot brief, while the narration remains its own track.
+INSERTS = {
+    51: [("photo","FAMILY"),("train","10 MIN AGO"),("clock","REVERSAL SYSTEM"),("trace","TEN-MINUTE WINDOW"),("phone","INCOMING CALL"),("bed","BEDSIDE"),("bed","BEDSIDE"),("panel","FULL REVERSAL"),("phone","WARD VIDEO"),("trace","PARTIAL REVERSAL"),("clock","COUNTDOWN")],
+    52: [("dragon","THERMAL VAULT"),("pipe","HEAT EXCHANGER"),("trace","IRREGULAR PULSE"),("panel","VITALITY / OUTPUT"),("switch","SHUTDOWN"),("grid","ESSENTIAL SERVICES"),("scroll","CITY SEAL"),("scroll","THE ORIGINAL AGREEMENT"),("ledger","EXTRACTION LIMITS"),("trace","UNCERTAIN RECOVERY"),("dragon_eye","")],
+    53: [("monitor","PROTECTED RECORDING"),("photo","FAMILY PHOTO"),("monitor","EDIT SUITE"),("bars","ARCHIVE RECORDING"),("monitor","IDENTIFIED FRAME"),("letter","FOLDED LETTER"),("monitor","ORIGINAL FOOTAGE"),("monitor","PUBLICATION PENDING"),("compare","ORIGINAL / REDACTED"),("phone","CONFIDENTIAL INQUIRY"),("calendar","CASE REVIEW"),("panel","AWAITING EDITOR")],
+    54: [("crown","CROWN OF OBEDIENCE"),("crown",""),("scroll","CAMPAIGN RECORD"),("thread","OATH RECORD"),("thread","THE BINDING"),("crown","CEREMONIAL ANVIL"),("flag","OUTER RAMPART"),("map","DEFENSE RECORD"),("scroll","COUNCIL TRANSFER"),("thread","ROYAL OATH"),("crown","")],
+    55: [("alien","CONTAINMENT"),("sample","ARCHIVED SAMPLE"),("scope","GROWTH RECORD"),("alien","MEASUREMENT GRID"),("alien","INTERCOM"),("alien","CONTAINMENT ALARM"),("screen","LANDING DENIED"),("trace","REPAIR POTENTIAL"),("station","ORBITAL STATION"),("map","TRANSFER SIMULATION"),("map","EIGHT-YEAR TRANSIT"),("alien","")],
+    56: [("coin",""),("paper","WINNING TICKET"),("ledger","THE TRANSFER"),("paper","SIGNED CONTRACT"),("bed","RECOVERY"),("blanket",""),("mirror",""),("coin","UNLIT CRUCIBLE"),("ledger","PAST ENTRIES"),("photo","FAMILY"),("paper","POSSIBLE COMPENSATION"),("photo","")],
+    57: [("belt","CHAMPIONSHIP"),("glove",""),("paper","DEBT NOTICE"),("phone","PRIVATE MESSAGE"),("paper","DEBT TOTAL"),("flag","CHAMPIONSHIP NIGHT"),("phone","INVESTIGATOR"),("paper","HEARING NOTICE"),("glove",""),("flag","SUPPORTERS"),("belt","")],
+    58: [("seed",""),("plant","NEIGHBORING SEEDLINGS"),("sample","SEALED ICE SAMPLE"),("plant","CONTAINED GROWTH"),("fruit","NUTRIENT PROFILE"),("root","ROOT CROSS-SECTION"),("crate","DISTRIBUTION"),("map","UNCERTAIN SPREAD"),("plant","LIMITED CAPACITY"),("trace","RESERVES"),("crate","LAST CRATES")],
+    59: [("helmet",""),("clock","TODAY"),("calendar","TOMORROW"),("helmet","FUTURE VISION"),("paper","CANCELLATION REQUEST"),("letter","REQUEST DENIED"),("calendar","EVACUATION SCHEDULE"),("bus","EVACUATION ROUTE"),("bus","BOARDING"),("compare","ORIGINAL / ALTERNATIVE"),("bag",""),("letter","SEALED ORDERS")],
+    60: [("photo","FAMILY"),("clock",""),("ledger","GUEST REGISTER"),("key","ROOM KEY"),("bed",""),("calendar",""),("calendar","SEVENTEEN YEARS"),("clock","TWO CLOCKS"),("key",""),("photo","LIVING FAMILY"),("calendar","ANOTHER VISIT"),("hands","")],
+    61: [("spool","A VOICE FROM TOMORROW"),("phone","PRIVATE RECORDING"),("trace","TIMESTAMP: TOMORROW"),("letter","ORIGINAL SEAL"),("spool","ORIGINAL RECORDING")],
+}
+# Deliberate casting for each visual. Numbers index the exact source identities.
+CAST = {
+    51: [(0,),(0,),(0,),(0,),(0,),(3,2),(4,2),(0,),(0,),(0,),(0,)],
+    52: [(0,2),(2,),(0,),(0,),(0,),(3,),(0,),(0,),(0,),(1,),(2,)],
+    53: [(0,),(0,),(0,2),(3,4),(1,),(1,4),(0,),(0,),(0,),(0,),(0,),(0,2)],
+    54: [(0,3),(0,2),(0,),(1,3),(2,),(0,),(2,3),(0,),(0,4),(0,3),(0,2)],
+    55: [(2,),(1,),(1,),(1,2),(1,2),(2,1),(0,3),(1,),(0,),(0,),(0,3),(0,2)],
+    56: [(0,),(0,),(0,2),(0,),(0,),(0,1),(0,3),(0,2),(0,2),(0,),(0,),(0,)],
+    57: [(0,1),(0,3),(0,1),(1,),(1,0),(0,4),(0,),(0,1),(0,1),(2,4),(0,)],
+    58: [(0,),(0,),(0,1),(0,),(1,),(0,),(3,2),(0,),(1,),(0,1),(3,0)],
+    59: [(0,2),(0,),(0,),(2,),(0,1),(1,0),(0,),(3,2),(3,0),(0,),(2,),(2,0)],
+    60: [(0,),(0,2),(2,0),(0,),(1,0),(0,1),(0,),(0,),(0,1),(0,),(0,),(0,1)],
+    61: [(0,),(0,),(0,1),(1,),(0,1)],
+}
+MOTION = {
+    "photo":"hold", "train":"look", "clock":"look", "trace":"point", "phone":"grab", "bed":"sit",
+    "dragon":"look", "pipe":"point", "panel":"reach", "switch":"reach", "grid":"look",
+    "scroll":"pull", "ledger":"point", "dragon_eye":"look", "monitor":"point", "bars":"walk",
+    "letter":"hold", "compare":"look", "calendar":"point", "crown":"hold", "thread":"kneel",
+    "flag":"look", "map":"point", "alien":"reach", "sample":"hold", "scope":"look", "screen":"point",
+    "station":"look", "coin":"hold", "paper":"hold", "blanket":"sit", "mirror":"look", "belt":"hold",
+    "glove":"grab", "seed":"hold", "plant":"point", "fruit":"hold", "root":"point",
+    "crate":"push", "helmet":"look", "bus":"walk", "bag":"pull", "key":"hold", "hands":"reach",
+    "spool":"pull",
+}

@@ -1,0 +1,87 @@
+name: Reels native production review
+on:
+  workflow_dispatch:
+  push:
+    branches: [reels-production]
+    paths:
+      - '.github/workflows/reels-universal-production.yml'
+      - 'reels/produce.py'
+      - 'reels/production/reviews/render-authorizations.json'
+permissions:
+  contents: read
+jobs:
+  contracts:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: |
+          node reels/tests/animation.test.mjs
+          node reels/tests/vote.test.mjs
+          python3 -m unittest discover -s reels/tests
+          python3 reels/prepare_episode.py --check
+  render:
+    needs: contracts
+    runs-on: ubuntu-latest
+    timeout-minutes: 26
+    strategy:
+      fail-fast: false
+      max-parallel: 5
+      matrix:
+        episode: [51, 52, 53, 54, 55, 56, 57, 58, 59, 60, autonomous]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Set up native Canvas and export tools
+        run: |
+          if ! command -v ffmpeg >/dev/null || ! fc-match 'DejaVu Sans' -f '%{family}' | grep -q 'DejaVu Sans'; then
+            sudo apt-get -o Acquire::Retries=2 -o Acquire::http::Timeout=15 -o Acquire::https::Timeout=15 update -qq
+            sudo apt-get -o Acquire::Retries=2 -o Acquire::http::Timeout=15 -o Acquire::https::Timeout=15 install -y ffmpeg fonts-dejavu-core
+          fi
+          npm ci --prefix kit
+          if browser=$(command -v google-chrome || command -v chromium); then
+            printf 'CHROME=%s\n' "$browser" >> "$GITHUB_ENV"
+          else
+            cd kit
+            npx playwright install --with-deps chromium
+          fi
+      - uses: actions/setup-python@v5
+        if: matrix.episode == 'autonomous'
+        with:
+          python-version: '3.12'
+      - name: Set up local voice timing
+        if: matrix.episode == 'autonomous'
+        run: bash kit/setup.sh --voice
+      - name: Render authorized unapproved review copy
+        env:
+          EPISODE: ${{ matrix.episode }}
+        run: |
+          set -euo pipefail
+          out="$RUNNER_TEMP/reels-production"
+          flags=(--batch --episode "$EPISODE")
+          if [[ "$EPISODE" == autonomous ]]; then flags=(--autonomous --timing kokoro); fi
+          python3 reels/produce.py "$out" "${flags[@]}" --review reels/production/reviews/render-authorizations.json
+          python3 - "$out" <<'PY'
+          import json, sys
+          from pathlib import Path
+          p=Path(sys.argv[1])
+          report=json.loads((p/"batch-manifest.json").read_text())
+          if len(report)!=1 or any(x["stage"]!="packaged" for x in report.values()):
+              raise SystemExit(f"Review package did not complete: {report}")
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: Reels-Review-${{ matrix.episode }}
+          path: |
+            ${{ runner.temp }}/reels-production/
+            !${{ runner.temp }}/reels-production/*/private-preflight/**
+            !${{ runner.temp }}/reels-production/*/preflight-sheet*.jpg
+            !${{ runner.temp }}/reels-production/*/.work/**
+            !${{ runner.temp }}/reels-production/*/voice/audio/line_*.wav
+          compression-level: 0
+          retention-days: 30

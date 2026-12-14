@@ -1,0 +1,34 @@
+{
+  "episode_id": "PV_105_the_mountain_that_demands_payment",
+  "brand": "perilvote",
+  "internal_title": "The Mountain That Demands Payment",
+  "source_number": 105,
+  "genre": "Fantasy economy",
+  "narration": "Every object made from your city’s gold has started crawling toward the mountains.\nJewelry slides across tables.\nCoins disappear from locked vaults.\nAn ancient mining agreement explains why.\nYour ancestors borrowed the mountain’s gold for exactly three hundred years.\nThe agreement expires tomorrow.\nReturning everything voluntarily would prevent the mountain from reclaiming it by force, but destroy your city’s financial reserves.\nIts guardian offers another century in exchange for permanently closing your profitable mines.\nYou could also return the gold gradually, paying additional interest.\nThe palace treasury begins shaking.",
+  "decision": {
+    "question": "WHAT WOULD YOU DO?",
+    "choices": [
+      "Return all the gold immediately.",
+      "Close the mines permanently.",
+      "Negotiate gradual repayment."
+    ]
+  },
+  "characters": [
+    {
+      "id": "c0",
+      "description": "treasurer — royal uniform"
+    },
+    {
+      "id": "c1",
+      "description": "miner — work jacket"
+    },
+    {
+      "id": "c2",
+      "description": "guardian — elderly civilian"
+    }
+  ],
+  "story_beats": [],
+  "dialogue": [],
+  "visual_instructions": "Original externally supplied script. Native cinematic candidate. No outcome. All three options simultaneous seven seconds.",
+  "approved": false
+}

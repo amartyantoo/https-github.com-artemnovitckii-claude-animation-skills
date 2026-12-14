@@ -1,0 +1,90 @@
+{
+  "batch": "pv_91_100",
+  "source_commit": "09dba7a13e884dc9c5d335b990263541c852bd88",
+  "episodes": [
+    {
+      "episode": 91,
+      "id": "PV_91_the_bridge_of_the_dead",
+      "words": 89,
+      "shots": 11,
+      "approved": false,
+      "review_notes": "Preserve source, check every actual shot and balanced vote; no outcomes."
+    },
+    {
+      "episode": 92,
+      "id": "PV_92_the_city_that_must_stay_silent",
+      "words": 91,
+      "shots": 11,
+      "approved": false,
+      "review_notes": "Preserve source, check every actual shot and balanced vote; no outcomes."
+    },
+    {
+      "episode": 93,
+      "id": "PV_93_the_forgiven_debt",
+      "words": 95,
+      "shots": 13,
+      "approved": false,
+      "review_notes": "Preserve source, check every actual shot and balanced vote; no outcomes."
+    },
+    {
+      "episode": 94,
+      "id": "PV_94_the_last_passenger_seat",
+      "words": 96,
+      "shots": 12,
+      "approved": false,
+      "review_notes": "Preserve source, check every actual shot and balanced vote; no outcomes."
+    },
+    {
+      "episode": 95,
+      "id": "PV_95_the_factory_of_dreams",
+      "words": 95,
+      "shots": 12,
+      "approved": false,
+      "review_notes": "Preserve source, check every actual shot and balanced vote; no outcomes."
+    },
+    {
+      "episode": 96,
+      "id": "PV_96_the_enemys_harvest",
+      "words": 93,
+      "shots": 11,
+      "approved": false,
+      "review_notes": "Preserve source, check every actual shot and balanced vote; no outcomes."
+    },
+    {
+      "episode": 97,
+      "id": "PV_97_the_clock_that_measures_friendship",
+      "words": 94,
+      "shots": 12,
+      "approved": false,
+      "review_notes": "Preserve source, check every actual shot and balanced vote; no outcomes."
+    },
+    {
+      "episode": 98,
+      "id": "PV_98_the_city_built_on_a_graveyard",
+      "words": 93,
+      "shots": 12,
+      "approved": false,
+      "review_notes": "Preserve source, check every actual shot and balanced vote; no outcomes."
+    },
+    {
+      "episode": 99,
+      "id": "PV_99_the_prisoner_who_bought_the_moon",
+      "words": 85,
+      "shots": 11,
+      "approved": false,
+      "review_notes": "Preserve source, check every actual shot and balanced vote; no outcomes."
+    },
+    {
+      "episode": 100,
+      "id": "PV_100_the_last_honest_election",
+      "words": 92,
+      "shots": 11,
+      "approved": false,
+      "review_notes": "Fictional country, generic ballots and no real political actors; preserve exact dilemma without advocacy."
+    }
+  ],
+  "approved": false,
+  "source": "user-supplied Retention Engine V1 stories; standalone engine reference unavailable",
+  "soundtrack": "temporary original substitute",
+  "drive_delivery": "QA-gated, not automatic publishing"
+}

@@ -1,0 +1,127 @@
+name: Reels animation and script validation
+on:
+  workflow_dispatch:
+  push:
+    branches: [reels-production]
+    paths:
+      - '.github/workflows/reels-animation-validation.yml'
+      - 'reels/art_v2/**'
+      - 'reels/render_art_v2.py'
+      - 'reels/production/**'
+      - 'reels/tests/**'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  contracts:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: |
+          node reels/tests/animation.test.mjs
+          python3 -m unittest discover -s reels/tests
+          python3 reels/prepare_episode.py --check
+  render:
+    needs: contracts
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - name: Rig-Demo
+            variant: rig
+            video: Perilvote_Rig_Demo.mp4
+          - name: Flood-Control
+            variant: flood
+            video: Perilvote_Flood_Control.mp4
+          - name: External-Relay-Dispatch
+            script: reels/production/examples/relay-dispatch.md
+            video: relay-dispatch.mp4
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Set up native Canvas renderer
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y ffmpeg
+          npm ci --prefix kit
+          cd kit
+          npx playwright install --with-deps chromium
+      - uses: actions/setup-python@v5
+        if: matrix.script != ''
+        with:
+          python-version: '3.12'
+      - name: Set up local narration and alignment models
+        if: matrix.script != ''
+        run: bash kit/setup.sh --voice
+      - name: Render and validate Perilvote
+        env:
+          VARIANT: ${{ matrix.variant }}
+          SCRIPT: ${{ matrix.script }}
+        run: |
+          args=()
+          if [[ -n "$VARIANT" ]]; then args=(--variant "$VARIANT"); fi
+          if [[ -n "$SCRIPT" ]]; then args=(--script "$SCRIPT" --voice); fi
+          python3 reels/render_art_v2.py perilvote "$RUNNER_TEMP/animation-validation" "${args[@]}"
+      - name: Download dynamic flood-control baseline
+        id: baseline
+        if: matrix.variant == 'flood'
+        continue-on-error: true
+        uses: actions/download-artifact@v4
+        with:
+          name: Reels-V2-Perilvote-Package
+          path: ${{ runner.temp }}/dynamic-baseline
+          run-id: 47864579415
+          github-token: ${{ github.token }}
+      - name: Compare corrected arms against the dynamic baseline
+        if: steps.baseline.outcome == 'success'
+        run: |
+          python3 reels/render_art_v2.py perilvote "$RUNNER_TEMP/animation-validation" --compare "$RUNNER_TEMP/dynamic-baseline/Perilvote_V2_Preview.mp4"
+          mv "$RUNNER_TEMP/animation-validation/V1-top_V2-bottom.jpg" "$RUNNER_TEMP/animation-validation/Dynamic-before-top_Corrected-bottom.jpg"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: Perilvote-${{ matrix.name }}-Package
+          path: ${{ runner.temp }}/animation-validation/
+          retention-days: 30
+          if-no-files-found: warn
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Perilvote-${{ matrix.name }}-MP4
+          path: ${{ runner.temp }}/animation-validation/${{ matrix.video }}
+          compression-level: 0
+          retention-days: 30
+          if-no-files-found: error
+  external-engine-smoke:
+    needs: contracts
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Set up original engines
+        run: |
+          sudo apt-get -o Acquire::Retries=2 -o Acquire::http::Timeout=15 update -qq
+          sudo apt-get -o Acquire::Retries=2 -o Acquire::http::Timeout=15 install -y ffmpeg
+          npm ci --prefix kit
+          (cd kit && npx playwright install --with-deps chromium)
+          mkdir -p kit/vendor
+          curl -fsSL --max-time 60 --retry 3 https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js -o kit/vendor/gsap.min.js
+      - name: Stage and render matching external scripts
+        run: |
+          python3 reels/render_art_v2.py whyomaly "$RUNNER_TEMP/engine-smoke/whyomaly" --script reels/production/examples/pendulum.txt --stills-only
+          python3 reels/render_art_v2.py clue_after_dark "$RUNNER_TEMP/engine-smoke/clue-after-dark" --script reels/production/examples/drill-wing.json --stills-only
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: External-Whyomaly-and-Clue-Stills
+          path: ${{ runner.temp }}/engine-smoke/
+          retention-days: 30

@@ -1,0 +1,9 @@
+# Perilvote 51–60 — blocked preproduction source
+
+These ten original externally supplied scripts are staged with verbatim narration and decisions, episode manifests, story-specific shot direction, provisional timing and unapproved metadata drafts. **No videos are rendered by this commit.** Do not put these files in publishing folders.
+
+Engine baseline: c8a49f57154fe241109a80da4de4ce52f2b2a624. The current native scene catalog supports control_room and relay_room only. Each manifest deliberately names its required environment rather than falling back to those rooms. Author reusable native sets, props, costumes and nonhuman rigs for each required setting, extend scene validation and playback, implement two-line equally sized choice cards where necessary, then create executable scene.json files. Do not bypass catalog validation or silently shorten choices. Use corrected native actor/motion APIs, actual word timing from Kokoro if available, and exclude narration from preview mix. Render private preflight, inspect each shot and intermediate pose, then render full video. Retain clean master, subtitle sources, music/SFX, exact narration, source assets, individually verified publishing JSON, and QA. Do not invoke IndiePost or ContentPublisher.
+
+Estimated times are provisional, not verified speech alignment. The exact Retention Engine V1 document, Witness List benchmark and approved original soundtrack are not available in this repository. Do not claim exact compliance until retrieved and compared. Check ID inventory and actual ContentPublisher schema before final delivery. Draft metadata deliberately uses a .metadata-draft.json suffix and approved:false.
+
+Total: 10 scripts, 125 planned shots including seven-second decision cards. Source notes flag story logic concerns without altering user text.

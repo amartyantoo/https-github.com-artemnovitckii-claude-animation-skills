@@ -1,0 +1,34 @@
+{
+  "episode_id": "PV_96_the_enemys_harvest",
+  "brand": "perilvote",
+  "internal_title": "The Enemy’s Harvest",
+  "source_number": 96,
+  "genre": "Medieval moral dilemma",
+  "narration": "Your enemy has surrendered because his people are starving.\nYou’re responsible for distributing your kingdom’s grain reserves.\nHis army burned your farms last winter.\nNow his civilians are eating their seed grain.\nWithout assistance, they cannot plant next spring.\nYour own kingdom has enough food to survive, but barely.\nYou could send emergency supplies and risk shortages at home.\nYou could exchange food for military concessions, although negotiations would delay relief.\nOr provide seeds rather than food, protecting their future harvest while leaving immediate hunger unresolved.\nTheir ambassador arrives carrying an empty sack.",
+  "decision": {
+    "question": "WHAT WOULD YOU DO?",
+    "choices": [
+      "Send emergency food.",
+      "Exchange food for disarmament.",
+      "Provide seeds for rebuilding."
+    ]
+  },
+  "characters": [
+    {
+      "id": "c0",
+      "description": "grain steward — work jacket"
+    },
+    {
+      "id": "c1",
+      "description": "ambassador — royal uniform"
+    },
+    {
+      "id": "c2",
+      "description": "farmer — civilian coat"
+    }
+  ],
+  "story_beats": [],
+  "dialogue": [],
+  "visual_instructions": "Original externally supplied script. Native cinematic candidate. No outcome. All three options simultaneous seven seconds.",
+  "approved": false
+}

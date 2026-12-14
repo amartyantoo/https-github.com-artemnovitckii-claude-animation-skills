@@ -1,0 +1,759 @@
+{
+  "episode_id": "PV_68_the_school_that_owns_your_future",
+  "brand": "perilvote",
+  "title": "The School That Owns Your Future",
+  "duration": 47,
+  "characters": [
+    {
+      "id": "c0",
+      "description": "parent — civilian coat"
+    },
+    {
+      "id": "c1",
+      "description": "daughter — child pale uniform"
+    },
+    {
+      "id": "c2",
+      "description": "teacher — pale work jacket"
+    },
+    {
+      "id": "c3",
+      "description": "administrator — uniform"
+    }
+  ],
+  "shots": [
+    {
+      "start": 0,
+      "end": 3.6333333333333333,
+      "environment": "career_school",
+      "transition": "cut",
+      "camera": {
+        "preset": "medium"
+      },
+      "assets": [
+        {
+          "id": "career_card"
+        }
+      ],
+      "actors": [
+        {
+          "id": "c0",
+          "action": "hold"
+        },
+        {
+          "id": "c1",
+          "action": "hold"
+        }
+      ],
+      "caption": {
+        "text": "Your twelve-year-old daughter has been assigned her lifelong career."
+      },
+      "sound": [
+        {
+          "at": 0.12,
+          "cue": "relay"
+        }
+      ],
+      "effects": [],
+      "visual": {
+        "asset": "career_card",
+        "label": "CAREER ASSIGNMENT",
+        "layout": "medium",
+        "intensity": 0.38,
+        "side": -1
+      },
+      "source_direction": "Show career card in career school to communicate: Your twelve-year-old daughter has been assigned her lifelong career."
+    },
+    {
+      "start": 3.6333333333333333,
+      "end": 6.066666666666666,
+      "environment": "art_room",
+      "transition": "cut",
+      "camera": {
+        "preset": "medium"
+      },
+      "assets": [
+        {
+          "id": "easel"
+        }
+      ],
+      "actors": [
+        {
+          "id": "c1",
+          "action": "look"
+        }
+      ],
+      "caption": {
+        "text": "She wants to become an artist."
+      },
+      "sound": [],
+      "effects": [],
+      "visual": {
+        "asset": "easel",
+        "label": "",
+        "layout": "medium",
+        "intensity": 0.38,
+        "side": 1
+      },
+      "source_direction": "Show easel in art room to communicate: She wants to become an artist."
+    },
+    {
+      "start": 6.066666666666666,
+      "end": 10.1,
+      "environment": "career_school",
+      "transition": "cut",
+      "camera": {
+        "preset": "macro"
+      },
+      "assets": [
+        {
+          "id": "diving_helmet"
+        }
+      ],
+      "actors": [
+        {
+          "id": "c1",
+          "action": "point"
+        }
+      ],
+      "caption": {
+        "text": "But the government's aptitude system selected her for deep-sea engineering."
+      },
+      "sound": [
+        {
+          "at": 0.12,
+          "cue": "metal"
+        }
+      ],
+      "effects": [],
+      "visual": {
+        "asset": "diving_helmet",
+        "label": "DEEP-SEA ENGINEERING",
+        "layout": "macro",
+        "intensity": 0.38,
+        "side": -1
+      },
+      "source_direction": "Show diving helmet in career school to communicate: But the government's aptitude system selected her for deep-sea engineering."
+    },
+    {
+      "start": 10.1,
+      "end": 13.333333333333334,
+      "environment": "career_school",
+      "transition": "cut",
+      "camera": {
+        "preset": "wide"
+      },
+      "assets": [
+        {
+          "id": "benefits_board"
+        }
+      ],
+      "actors": [
+        {
+          "id": "c0",
+          "action": "look"
+        },
+        {
+          "id": "c3",
+          "action": "look"
+        }
+      ],
+      "caption": {
+        "text": "The system guarantees employment, housing and financial security."
+      },
+      "sound": [],
+      "effects": [],
+      "visual": {
+        "asset": "benefits_board",
+        "label": "",
+        "layout": "wide",
+        "intensity": 0.38,
+        "side": 1
+      },
+      "source_direction": "Show benefits board in career school to communicate: The system guarantees employment, housing and financial security."
+    },
+    {
+      "start": 13.333333333333334,
+      "end": 15.366666666666667,
+      "environment": "career_school",
+      "transition": "cut",
+      "camera": {
+        "preset": "macro"
+      },
+      "assets": [
+        {
+          "id": "career_card"
+        }
+      ],
+      "actors": [
+        {
+          "id": "c0",
+          "action": "hold"
+        }
+      ],
+      "caption": {
+        "text": "Refusing means losing those guarantees."
+      },
+      "sound": [
+        {
+          "at": 0.12,
+          "cue": "tick"
+        }
+      ],
+      "effects": [],
+      "visual": {
+        "asset": "career_card",
+        "label": "BENEFITS CONDITIONAL",
+        "layout": "macro",
+        "intensity": 0.38,
+        "side": -1
+      },
+      "source_direction": "Show career card in career school to communicate: Refusing means losing those guarantees."
+    },
+    {
+      "start": 15.366666666666667,
+      "end": 18.6,
+      "environment": "art_room",
+      "transition": "cut",
+      "camera": {
+        "preset": "over"
+      },
+      "assets": [
+        {
+          "id": "paper"
+        }
+      ],
+      "actors": [
+        {
+          "id": "c0",
+          "action": "hold"
+        },
+        {
+          "id": "c2",
+          "action": "hold"
+        }
+      ],
+      "caption": {
+        "text": "Then her teacher shows you a confidential report."
+      },
+      "sound": [
+        {
+          "at": 0.12,
+          "cue": "metal"
+        }
+      ],
+      "effects": [],
+      "visual": {
+        "asset": "paper",
+        "label": "CONFIDENTIAL APTITUDE",
+        "layout": "over",
+        "intensity": 0.38,
+        "side": 1
+      },
+      "source_direction": "Show paper in art room to communicate: Then her teacher shows you a confidential report."
+    },
+    {
+      "start": 18.6,
+      "end": 20.6,
+      "environment": "art_room",
+      "transition": "cut",
+      "camera": {
+        "preset": "wide"
+      },
+      "assets": [
+        {
+          "id": "easel"
+        }
+      ],
+      "actors": [
+        {
+          "id": "c1",
+          "action": "look"
+        },
+        {
+          "id": "c2",
+          "action": "look"
+        }
+      ],
+      "caption": {
+        "text": "Your daughter is exceptionally creative."
+      },
+      "sound": [],
+      "effects": [],
+      "visual": {
+        "asset": "easel",
+        "label": "",
+        "layout": "wide",
+        "intensity": 0.38,
+        "side": -1
+      },
+      "source_direction": "Show easel in art room to communicate: Your daughter is exceptionally creative."
+    },
+    {
+      "start": 20.6,
+      "end": 25.066666666666666,
+      "environment": "career_school",
+      "transition": "cut",
+      "camera": {
+        "preset": "macro"
+      },
+      "assets": [
+        {
+          "id": "allocation_chart"
+        }
+      ],
+      "actors": [
+        {
+          "id": "c0",
+          "action": "point"
+        },
+        {
+          "id": "c2",
+          "action": "point"
+        }
+      ],
+      "caption": {
+        "text": "The system deliberately assigns creative children to industries experiencing labor shortages."
+      },
+      "sound": [
+        {
+          "at": 0.12,
+          "cue": "relay"
+        }
+      ],
+      "effects": [],
+      "visual": {
+        "asset": "allocation_chart",
+        "label": "LABOR SHORTAGES",
+        "layout": "macro",
+        "intensity": 0.38,
+        "side": 1
+      },
+      "source_direction": "Show allocation chart in career school to communicate: The system deliberately assigns creative children to industries experiencing labor shortages."
+    },
+    {
+      "start": 25.066666666666666,
+      "end": 27.066666666666666,
+      "environment": "career_school",
+      "transition": "cut",
+      "camera": {
+        "preset": "medium"
+      },
+      "assets": [
+        {
+          "id": "career_card"
+        }
+      ],
+      "actors": [
+        {
+          "id": "c0",
+          "action": "hold"
+        },
+        {
+          "id": "c1",
+          "action": "hold"
+        }
+      ],
+      "caption": {
+        "text": "You can accept her placement."
+      },
+      "sound": [],
+      "effects": [],
+      "visual": {
+        "asset": "career_card",
+        "label": "PLACEMENT PENDING",
+        "layout": "medium",
+        "intensity": 0.38,
+        "side": -1
+      },
+      "source_direction": "Show career card in career school to communicate: You can accept her placement."
+    },
+    {
+      "start": 27.066666666666666,
+      "end": 30.7,
+      "environment": "home_entry",
+      "transition": "cut",
+      "camera": {
+        "preset": "macro"
+      },
+      "assets": [
+        {
+          "id": "ledger"
+        }
+      ],
+      "actors": [
+        {
+          "id": "c0",
+          "action": "hold"
+        }
+      ],
+      "caption": {
+        "text": "You can withdraw her and personally finance her education."
+      },
+      "sound": [],
+      "effects": [],
+      "visual": {
+        "asset": "ledger",
+        "label": "EDUCATION COSTS",
+        "layout": "macro",
+        "intensity": 0.38,
+        "side": 1
+      },
+      "source_direction": "Show ledger in home entry to communicate: You can withdraw her and personally finance her education."
+    },
+    {
+      "start": 30.7,
+      "end": 37.56666666666667,
+      "environment": "career_school",
+      "transition": "cut",
+      "camera": {
+        "preset": "over"
+      },
+      "assets": [
+        {
+          "id": "monitor"
+        }
+      ],
+      "actors": [
+        {
+          "id": "c0",
+          "action": "point"
+        }
+      ],
+      "caption": {
+        "text": "Or challenge the assignment publicly, potentially changing the system but putting your family's existing benefits at risk."
+      },
+      "sound": [],
+      "effects": [],
+      "visual": {
+        "asset": "monitor",
+        "label": "PUBLIC CHALLENGE",
+        "layout": "over",
+        "intensity": 0.38,
+        "side": -1
+      },
+      "source_direction": "Show monitor in career school to communicate: Or challenge the assignment publicly, potentially changing the system but putting your family's existing benefits at risk."
+    },
+    {
+      "start": 37.56666666666667,
+      "end": 40,
+      "environment": "art_room",
+      "transition": "cut",
+      "camera": {
+        "preset": "medium"
+      },
+      "assets": [
+        {
+          "id": "diving_helmet"
+        }
+      ],
+      "actors": [
+        {
+          "id": "c1",
+          "action": "point"
+        },
+        {
+          "id": "c0",
+          "action": "point"
+        }
+      ],
+      "caption": {
+        "text": "She has already received her uniform."
+      },
+      "sound": [],
+      "effects": [],
+      "visual": {
+        "asset": "diving_helmet",
+        "label": "",
+        "layout": "medium",
+        "intensity": 0.38,
+        "side": 1
+      },
+      "source_direction": "Show diving helmet in art room to communicate: She has already received her uniform."
+    },
+    {
+      "start": 40,
+      "end": 47,
+      "environment": "art_room",
+      "transition": "cut",
+      "camera": {
+        "preset": "decision"
+      },
+      "assets": [
+        {
+          "id": "diving_helmet"
+        }
+      ],
+      "actors": [
+        {
+          "id": "c1",
+          "action": "look"
+        },
+        {
+          "id": "c0",
+          "action": "look"
+        }
+      ],
+      "caption": {
+        "text": ""
+      },
+      "sound": [],
+      "effects": [],
+      "visual": {
+        "asset": "diving_helmet",
+        "label": "",
+        "layout": "wide",
+        "intensity": 0.38,
+        "side": 1
+      },
+      "source_direction": "Show diving helmet in art room to communicate: She has already received her uniform."
+    }
+  ],
+  "decision": {
+    "question": "WHAT WOULD YOU DO?",
+    "choices": [
+      "Accept her assigned career.",
+      "Withdraw her from the system.",
+      "Publicly challenge the assignment."
+    ]
+  },
+  "native_compiler": "perilvote_production_v1",
+  "registry": {
+    "worlds": {
+      "tv_archive": {
+        "family": "gallery",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "film_archive"
+      },
+      "renovation_house": {
+        "family": "home",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "renovation"
+      },
+      "studio_street": {
+        "family": "city",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "studio_street"
+      },
+      "child_bedroom": {
+        "family": "home",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "child_room"
+      },
+      "tv_control": {
+        "family": "office",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "broadcast_wall"
+      },
+      "enchanted_gate": {
+        "family": "landscape",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "enchanted_gate"
+      },
+      "monster_valley": {
+        "family": "landscape",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "monster_valley"
+      },
+      "healer_room": {
+        "family": "ward",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "healer_room"
+      },
+      "aqueduct": {
+        "family": "corridor",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "aqueduct"
+      },
+      "wedding_hall": {
+        "family": "palace",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "wedding_hall"
+      },
+      "palace_garden": {
+        "family": "landscape",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "palace_garden"
+      },
+      "treaty_chamber": {
+        "family": "palace",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "treaty_chamber"
+      },
+      "wedding_square": {
+        "family": "city",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "wedding_square"
+      },
+      "simulation_lab": {
+        "family": "lab",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "simulation_lab"
+      },
+      "virtual_cell": {
+        "family": "corridor",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "virtual_cell"
+      },
+      "home_entry": {
+        "family": "home",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "home_entry"
+      },
+      "policy_office": {
+        "family": "office",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "policy_office"
+      },
+      "release_yard": {
+        "family": "landscape",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "release_yard"
+      },
+      "farm_field": {
+        "family": "landscape",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "farm_field"
+      },
+      "wildfire_ridge": {
+        "family": "landscape",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "wildfire_ridge"
+      },
+      "farm_fence": {
+        "family": "landscape",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "farm_fence"
+      },
+      "farm_kitchen": {
+        "family": "home",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "farm_kitchen"
+      },
+      "neighbor_fields": {
+        "family": "landscape",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "neighbor_fields"
+      },
+      "voice_studio": {
+        "family": "vault",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "voice_studio"
+      },
+      "ad_street": {
+        "family": "city",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "ad_street"
+      },
+      "school_corridor": {
+        "family": "corridor",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "school_corridor"
+      },
+      "legal_office": {
+        "family": "office",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "legal_office"
+      },
+      "lighthouse_cliff": {
+        "family": "landscape",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "lighthouse_cliff"
+      },
+      "sea_cliff": {
+        "family": "landscape",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "sea_cliff"
+      },
+      "keeper_cottage": {
+        "family": "home",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "keeper_cottage"
+      },
+      "lamp_room": {
+        "family": "vault",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "lamp_room"
+      },
+      "career_school": {
+        "family": "office",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "career_school"
+      },
+      "art_room": {
+        "family": "home",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "art_room"
+      },
+      "pain_lab": {
+        "family": "lab",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "pain_lab"
+      },
+      "boardroom": {
+        "family": "office",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "boardroom"
+      },
+      "construction_site": {
+        "family": "landscape",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "construction_site"
+      },
+      "housing_estate": {
+        "family": "city",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "housing_estate"
+      },
+      "design_workshop": {
+        "family": "warehouse",
+        "light": "#454952",
+        "dark": "#202126",
+        "feature": "design_workshop"
+      },
+      "hospital_room": {
+        "family": "ward",
+        "light": "#5f6267",
+        "dark": "#2d333b",
+        "feature": "bedside"
+      }
+    }
+  }
+}

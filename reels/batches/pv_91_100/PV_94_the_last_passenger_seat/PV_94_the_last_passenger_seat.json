@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "brand": "Perilvote",
+  "brand_slug": "perilvote",
+  "video_id": "PV_94_the_last_passenger_seat",
+  "story_id": "PV_94_the_last_passenger_seat",
+  "sequence": 94,
+  "source_number": 94,
+  "internal_title": "The Last Passenger Seat",
+  "language": "en",
+  "category": "interactive fiction",
+  "hook": "Your spaceship has one passenger nobody remembers boarding.",
+  "summary": "Your spaceship has one passenger nobody remembers boarding. His documents are perfect. But your medical scanner reveals that he isn’t human.",
+  "keywords": [
+    "The Last Passenger Seat",
+    "First-contact thriller",
+    "interactive dilemma"
+  ],
+  "part": 1,
+  "total_parts": 1,
+  "approved": false,
+  "ai_generated": true,
+  "commercial_content": false,
+  "id_status": "provisional_source_number_not_reconciled",
+  "status": "unapproved_preflight",
+  "decision": {
+    "question": "WHAT WOULD YOU DO?",
+    "choices": [
+      "Report him to the authorities.",
+      "Request asylum at your destination.",
+      "Divert to a neutral colony."
+    ]
+  },
+  "show_outcome": false,
+  "hashtags": [
+    "#Perilvote",
+    "#InteractiveStory",
+    "#MoralDilemma",
+    "#ScienceFiction"
+  ],
+  "instagram": {
+    "caption": "Your spaceship has one passenger nobody remembers boarding. Which responsibility comes first? Vote A, B or C and explain why.",
+    "hashtags": [
+      "#Perilvote",
+      "#InteractiveStory",
+      "#MoralDilemma",
+      "#ScienceFiction"
+    ],
+    "pinned_comment": "A, B or C — which cost could you live with?",
+    "cover_text": "THE LAST PASSENGER SEAT"
+  },
+  "tiktok": {
+    "caption": "Your spaceship has one passenger nobody remembers boarding. Your decision: A, B or C?",
+    "hashtags": [
+      "#Perilvote",
+      "#InteractiveStory",
+      "#MoralDilemma",
+      "#ScienceFiction"
+    ],
+    "pinned_comment": "Explain your choice.",
+    "cover_text": "THE LAST PASSENGER SEAT"
+  },
+  "youtube": {
+    "title": "The Last Passenger Seat — What Would You Do?",
+    "description": "Your spaceship has one passenger nobody remembers boarding. His documents are perfect. But your medical scanner reveals that he isn’t human.\n\nAn original fictional interactive dilemma. Choose A, B or C and explain your decision.\n#Perilvote #InteractiveStory #MoralDilemma #ScienceFiction",
+    "hashtags": [
+      "#Perilvote",
+      "#InteractiveStory",
+      "#MoralDilemma",
+      "#ScienceFiction"
+    ],
+    "search_tags": [
+      "The Last Passenger Seat",
+      "Perilvote",
+      "First-contact thriller"
+    ],
+    "pinned_comment": "Which option would you choose?",
+    "category": "Entertainment"
+  },
+  "instagram_caption": "Your spaceship has one passenger nobody remembers boarding. Which responsibility comes first? Vote A, B or C and explain why.",
+  "tiktok_caption": "Your spaceship has one passenger nobody remembers boarding. Your decision: A, B or C?",
+  "youtube_title": "The Last Passenger Seat — What Would You Do?",
+  "youtube_description": "Your spaceship has one passenger nobody remembers boarding. His documents are perfect. But your medical scanner reveals that he isn’t human.\n\nAn original fictional interactive dilemma. Choose A, B or C and explain your decision.\n#Perilvote #InteractiveStory #MoralDilemma #ScienceFiction"
+}

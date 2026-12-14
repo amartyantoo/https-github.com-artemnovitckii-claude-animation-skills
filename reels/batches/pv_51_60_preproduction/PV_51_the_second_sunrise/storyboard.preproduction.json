@@ -1,0 +1,193 @@
+{
+  "timing_source": "provisional word-count estimate at 165 words/min; not Kokoro aligned",
+  "duration": 40,
+  "decision_start": 33,
+  "shots": [
+    {
+      "shot": 1,
+      "start": 0,
+      "end": 3.3,
+      "environment": "reversal_lab",
+      "camera": "Extreme close-up",
+      "narration": "You have one chance to undo your daughter's death.",
+      "action": "Father grips a small family photograph beside an armed but unpressed reversal switch; his thumb trembles and withdraws.",
+      "sound": [
+        {
+          "at": 0.15,
+          "cue": "glass"
+        }
+      ],
+      "status": "requires_native_asset_and_scene_implementation"
+    },
+    {
+      "shot": 2,
+      "start": 3.3,
+      "end": 5.5,
+      "environment": "rail_disaster",
+      "camera": "High wide reveal",
+      "narration": "Ten minutes ago, a train derailed.",
+      "action": "Show derailed carriage, damaged track and distant emergency vehicles; non-graphic, no bodies; father's hand holds the same photo in foreground.",
+      "sound": [
+        {
+          "at": 0.15,
+          "cue": "metal"
+        }
+      ],
+      "status": "requires_native_asset_and_scene_implementation"
+    },
+    {
+      "shot": 3,
+      "start": 5.5,
+      "end": 8.433333333333334,
+      "environment": "reversal_lab",
+      "camera": "Low three-quarter wide",
+      "narration": "An experimental machine can reverse those ten minutes.",
+      "action": "Technician powers the circular machine; segmented status lights activate and a ten-minute time scale becomes visible.",
+      "sound": [
+        {
+          "at": 0.15,
+          "cue": "relay"
+        }
+      ],
+      "status": "requires_native_asset_and_scene_implementation"
+    },
+    {
+      "shot": 4,
+      "start": 8.433333333333334,
+      "end": 11.733333333333333,
+      "environment": "reversal_lab",
+      "camera": "Macro insert",
+      "narration": "But everything that happened during them will be erased.",
+      "action": "Transparent timeline display retracts the previous ten-minute segment as an explanatory simulation; no actual reversal takes place.",
+      "sound": [
+        {
+          "at": 0.15,
+          "cue": "tick"
+        }
+      ],
+      "status": "requires_native_asset_and_scene_implementation"
+    },
+    {
+      "shot": 5,
+      "start": 11.733333333333333,
+      "end": 13.2,
+      "environment": "reversal_lab",
+      "camera": "Over shoulder",
+      "narration": "Then your wife calls.",
+      "action": "Phone vibrates; father picks it up with a solved grip and turns his gaze to the screen.",
+      "sound": [
+        {
+          "at": 0.15,
+          "cue": "relay"
+        }
+      ],
+      "status": "requires_native_asset_and_scene_implementation"
+    },
+    {
+      "shot": 6,
+      "start": 13.2,
+      "end": 18.333333333333332,
+      "environment": "hospital_room",
+      "camera": "Bedside medium",
+      "narration": "Your son, who has been in a coma for six months, just woke up.",
+      "action": "Son slowly opens his eyes and curls his fingers around his mother's hand; bedside equipment and hospital bed establish continuity.",
+      "sound": [
+        {
+          "at": 0.15,
+          "cue": "tick"
+        }
+      ],
+      "status": "requires_native_asset_and_scene_implementation"
+    },
+    {
+      "shot": 7,
+      "start": 18.333333333333332,
+      "end": 20.9,
+      "environment": "hospital_room",
+      "camera": "Medium close-up",
+      "narration": "Doctors can't guarantee it will happen again.",
+      "action": "Doctor gently shakes his head while speaking to mother; mother squeezes the child's hand.",
+      "sound": [],
+      "status": "requires_native_asset_and_scene_implementation"
+    },
+    {
+      "shot": 8,
+      "start": 20.9,
+      "end": 23.833333333333332,
+      "environment": "reversal_lab",
+      "camera": "Profile",
+      "narration": "You could reverse time and stop the accident.",
+      "action": "Father studies the train accident timestamp and the full-reversal control without pressing it.",
+      "sound": [],
+      "status": "requires_native_asset_and_scene_implementation"
+    },
+    {
+      "shot": 9,
+      "start": 23.833333333333332,
+      "end": 26.4,
+      "environment": "reversal_lab",
+      "camera": "Insert",
+      "narration": "Or preserve this moment with your son.",
+      "action": "Phone shows the son's opened eyes; father lowers it slowly toward his chest.",
+      "sound": [],
+      "status": "requires_native_asset_and_scene_implementation"
+    },
+    {
+      "shot": 10,
+      "start": 26.4,
+      "end": 31.9,
+      "environment": "reversal_lab",
+      "camera": "Over shoulder detail",
+      "narration": "The machine also allows a partial reversal, but that might leave your daughter seriously injured.",
+      "action": "Interface reveals partial interval control and an uncertainty indicator; father traces the range but does not choose.",
+      "sound": [
+        {
+          "at": 0.15,
+          "cue": "tick"
+        }
+      ],
+      "status": "requires_native_asset_and_scene_implementation"
+    },
+    {
+      "shot": 11,
+      "start": 31.9,
+      "end": 33,
+      "environment": "reversal_lab",
+      "camera": "Tight face to control",
+      "narration": "The countdown begins.",
+      "action": "Countdown digits begin changing; father looks between family photograph and controls, hands held clear.",
+      "sound": [
+        {
+          "at": 0.15,
+          "cue": "relay"
+        }
+      ],
+      "status": "requires_native_asset_and_scene_implementation"
+    },
+    {
+      "shot": 12,
+      "start": 33,
+      "end": 40,
+      "environment": "reversal_lab",
+      "camera": "Stable cinematic decision composition",
+      "action": "Maintain the unresolved final pose and subtle environmental movement. Display all three choices simultaneously, equal typography and emphasis, wrap long text; no outcome.",
+      "decision": {
+        "question": "WHAT WOULD YOU DO?",
+        "choices": [
+          "Reverse all ten minutes.",
+          "Preserve the present.",
+          "Risk a partial reversal."
+        ]
+      },
+      "sound": [],
+      "status": "requires_visual_QA"
+    }
+  ],
+  "review_note": "The machine is speculative. Establish that the entire ten-minute window is overwritten; partial reversal remains uncertain. Do not depict either child dying or recovering as an outcome of the decision.",
+  "blocking_missing_environments": [
+    "reversal_lab",
+    "rail_disaster",
+    "hospital_room"
+  ],
+  "choice_length_blockers": []
+}

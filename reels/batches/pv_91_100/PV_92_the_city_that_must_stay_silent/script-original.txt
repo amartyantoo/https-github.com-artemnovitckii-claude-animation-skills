@@ -1,0 +1,27 @@
+92. The City That Must Stay Silent
+
+Your entire city has been silent for three days.
+
+Creatures underground hunt by following vibrations.
+
+Even starting a car could attract them.
+
+Then an emergency message arrives.
+
+A rescue fleet is waiting offshore, but reaching it requires thousands of people to move simultaneously.
+
+Engineers propose using an abandoned factory to draw the creatures away with machinery.
+
+Unfortunately, workers would need to remain inside to operate it.
+
+You could evacuate small groups quietly instead, but supplies are running out.
+
+Or wait for military assistance, whose arrival remains uncertain.
+
+You’re coordinating the evacuation.
+
+WHAT WOULD YOU DO?
+
+A — Use the factory as a distraction.
+B — Evacuate in small, quiet groups.
+C — Shelter and await military aid.

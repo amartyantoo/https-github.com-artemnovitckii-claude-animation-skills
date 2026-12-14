@@ -1,0 +1,65 @@
+name: Native animation smoke tests
+on:
+  workflow_dispatch:
+  push:
+    branches: [reels-production]
+    paths: ['.github/workflows/native-preview.yml']
+permissions:
+  contents: read
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        skill: [stick-figure, zach-d-films, low-poly, kurzgesagt]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install original dependencies
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y ffmpeg
+          bash kit/setup.sh
+          cd kit
+          npx playwright install-deps chromium
+      - name: Render native sample
+        env:
+          SKILL: ${{ matrix.skill }}
+          GL: swiftshader
+        run: |
+          set -euxo pipefail
+          OUT="$GITHUB_WORKSPACE/native-previews"
+          mkdir -p "$OUT"
+          case "$SKILL" in
+            stick-figure)
+              export NODE_PATH="$GITHUB_WORKSPACE/kit/node_modules"
+              cd skills/stick-figure/engine/template
+              node ../tools/render.js stills 1.5,4.2,9,13,18,23,29,34
+              cp stills/*.jpg "$OUT/"
+              node ../tools/render.js segments 0
+              cp seg/shot_00.mp4 "$OUT/stick-figure.mp4"
+              ;;
+            zach-d-films)
+              cd skills/zach-d-films/engine
+              ln -s "$GITHUB_WORKSPACE/kit/node_modules" node_modules
+              node render.mjs stills 1.5,6.8,14,20,26 "$OUT"
+              node render.mjs video "$OUT/zach-d-films.mp4" 24 0 3
+              ;;
+            low-poly|kurzgesagt)
+              printf '{"out":"%s/%s.mp4"}\n' "$OUT" "$SKILL" > "$OUT/spec.json"
+              python3 "skills/$SKILL/build.py" "$OUT/spec.json"
+              ;;
+          esac
+          ffprobe -v error -show_format -show_streams "$OUT/$SKILL.mp4" > "$OUT/ffprobe.txt"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: native-${{ matrix.skill }}
+          path: native-previews/
+          retention-days: 1
+          if-no-files-found: warn

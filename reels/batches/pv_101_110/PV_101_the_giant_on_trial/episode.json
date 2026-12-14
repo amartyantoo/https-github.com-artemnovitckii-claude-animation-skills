@@ -1,0 +1,34 @@
+{
+  "episode_id": "PV_101_the_giant_on_trial",
+  "brand": "perilvote",
+  "internal_title": "The Giant on Trial",
+  "source_number": 101,
+  "genre": "Dark fantasy justice",
+  "narration": "A giant accidentally destroyed your village.\nNow he’s rebuilding it with his bare hands.\nHe was walking through the mountains and mistook your houses for abandoned structures.\nSix people died.\nWhen he understood what happened, he returned voluntarily.\nHe’s capable of rebuilding every destroyed home within days.\nBut the victims’ families demand imprisonment.\nNo existing prison can contain him, and building one would consume your kingdom’s resources.\nExile would protect your village but expose other settlements to the same danger.\nThe giant asks how he can make things right.",
+  "decision": {
+    "question": "WHAT WOULD YOU DO?",
+    "choices": [
+      "Build a prison for him.",
+      "Require supervised reconstruction.",
+      "Exile him from your kingdom."
+    ]
+  },
+  "characters": [
+    {
+      "id": "c0",
+      "description": "village judge — royal uniform"
+    },
+    {
+      "id": "c1",
+      "description": "builder — work jacket"
+    },
+    {
+      "id": "c2",
+      "description": "resident — civilian coat"
+    }
+  ],
+  "story_beats": [],
+  "dialogue": [],
+  "visual_instructions": "Original externally supplied script. Native cinematic candidate. No outcome. All three options simultaneous seven seconds.",
+  "approved": false
+}

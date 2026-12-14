@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "brand": "Perilvote",
+  "brand_slug": "perilvote",
+  "video_id": "PV_101_the_giant_on_trial",
+  "story_id": "PV_101_the_giant_on_trial",
+  "sequence": 101,
+  "source_number": 101,
+  "internal_title": "The Giant on Trial",
+  "language": "en",
+  "category": "interactive fiction",
+  "hook": "A giant accidentally destroyed your village.",
+  "summary": "A giant accidentally destroyed your village. Now he’s rebuilding it with his bare hands. He was walking through the mountains and mistook your houses for abandoned structures.",
+  "keywords": [
+    "The Giant on Trial",
+    "Dark fantasy justice",
+    "interactive dilemma"
+  ],
+  "part": 1,
+  "total_parts": 1,
+  "approved": false,
+  "ai_generated": true,
+  "commercial_content": false,
+  "id_status": "provisional_source_number_not_reconciled",
+  "status": "unapproved_preflight",
+  "decision": {
+    "question": "WHAT WOULD YOU DO?",
+    "choices": [
+      "Build a prison for him.",
+      "Require supervised reconstruction.",
+      "Exile him from your kingdom."
+    ]
+  },
+  "show_outcome": false,
+  "hashtags": [
+    "#Perilvote",
+    "#InteractiveStory",
+    "#MoralDilemma",
+    "#DarkFantasy"
+  ],
+  "instagram": {
+    "caption": "A giant accidentally destroyed your village. Where would you draw the line? Vote A, B or C and explain why.",
+    "hashtags": [
+      "#Perilvote",
+      "#InteractiveStory",
+      "#MoralDilemma",
+      "#DarkFantasy"
+    ],
+    "pinned_comment": "A, B or C — which cost could you live with?",
+    "cover_text": "THE GIANT ON TRIAL"
+  },
+  "tiktok": {
+    "caption": "A giant accidentally destroyed your village. Your decision: A, B or C?",
+    "hashtags": [
+      "#Perilvote",
+      "#InteractiveStory",
+      "#MoralDilemma",
+      "#DarkFantasy"
+    ],
+    "pinned_comment": "Explain your choice.",
+    "cover_text": "THE GIANT ON TRIAL"
+  },
+  "youtube": {
+    "title": "The Giant on Trial — What Would You Do?",
+    "description": "A giant accidentally destroyed your village. Now he’s rebuilding it with his bare hands. He was walking through the mountains and mistook your houses for abandoned structures.\n\nAn original fictional interactive dilemma. Choose A, B or C and explain your decision.\n#Perilvote #InteractiveStory #MoralDilemma #DarkFantasy",
+    "hashtags": [
+      "#Perilvote",
+      "#InteractiveStory",
+      "#MoralDilemma",
+      "#DarkFantasy"
+    ],
+    "search_tags": [
+      "The Giant on Trial",
+      "Perilvote",
+      "Dark fantasy justice"
+    ],
+    "pinned_comment": "Which option would you choose?",
+    "category": "Entertainment"
+  },
+  "instagram_caption": "A giant accidentally destroyed your village. Where would you draw the line? Vote A, B or C and explain why.",
+  "tiktok_caption": "A giant accidentally destroyed your village. Your decision: A, B or C?",
+  "youtube_title": "The Giant on Trial — What Would You Do?",
+  "youtube_description": "A giant accidentally destroyed your village. Now he’s rebuilding it with his bare hands. He was walking through the mountains and mistook your houses for abandoned structures.\n\nAn original fictional interactive dilemma. Choose A, B or C and explain your decision.\n#Perilvote #InteractiveStory #MoralDilemma #DarkFantasy"
+}

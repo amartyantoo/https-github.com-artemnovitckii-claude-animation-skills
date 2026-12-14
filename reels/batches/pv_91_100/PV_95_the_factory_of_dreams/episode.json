@@ -1,0 +1,34 @@
+{
+  "episode_id": "PV_95_the_factory_of_dreams",
+  "brand": "perilvote",
+  "internal_title": "The Factory of Dreams",
+  "source_number": 95,
+  "genre": "Privacy thriller",
+  "narration": "Your nightmares are making someone millions.\nA company pays volunteers to record their dreams.\nYou joined to escape poverty.\nThen you recognize your recurring nightmare in a bestselling movie.\nThe company owns every dream you record.\nBut the film also contains private experiences belonging to other volunteers.\nYour contract permits their commercial use.\nYou could expose the company using those recordings, violating the volunteers’ privacy again.\nYou could organize a boycott, but many participants depend on the income.\nOr accept a settlement that gives volunteers royalties without restoring ownership.\nThe next recording session begins tonight.",
+  "decision": {
+    "question": "WHAT WOULD YOU DO?",
+    "choices": [
+      "Expose the company’s recordings.",
+      "Organize a volunteer boycott.",
+      "Negotiate shared royalties."
+    ]
+  },
+  "characters": [
+    {
+      "id": "c0",
+      "description": "volunteer — civilian coat"
+    },
+    {
+      "id": "c1",
+      "description": "producer — uniform"
+    },
+    {
+      "id": "c2",
+      "description": "other volunteer — civilian"
+    }
+  ],
+  "story_beats": [],
+  "dialogue": [],
+  "visual_instructions": "Original externally supplied script. Native cinematic candidate. No outcome. All three options simultaneous seven seconds.",
+  "approved": false
+}

@@ -1,0 +1,38 @@
+{
+  "episode_id": "PV_69_the_hospital_of_shared_pain",
+  "brand": "perilvote",
+  "internal_title": "The Hospital of Shared Pain",
+  "source_number": 69,
+  "genre": "Science fiction · Sacrifice versus exploitation",
+  "narration": "You can remove someone's pain by experiencing it yourself.\nYou're testing a device that transfers pain between two people without transferring their injuries.\nYour daughter suffers from a condition that doctors cannot yet cure.\nFor the first time in years, she sleeps peacefully.\nThen the manufacturer reveals its business model.\nWealthy patients will pay struggling families to experience their pain.\nSome volunteers could escape poverty.\nOthers might feel pressured into unbearable suffering.\nYour research is essential for the device's approval.\nReject it, and your daughter loses access.\nYou could demand strict medical restrictions, but the manufacturer might abandon the project.",
+  "decision": {
+    "question": "WHAT WOULD YOU DO?",
+    "choices": [
+      "Approve voluntary paid transfers.",
+      "Reject the technology.",
+      "Demand strict medical restrictions."
+    ]
+  },
+  "characters": [
+    {
+      "id": "c0",
+      "description": "researcher — laboratory coat"
+    },
+    {
+      "id": "c1",
+      "description": "daughter — child pale pajamas"
+    },
+    {
+      "id": "c2",
+      "description": "manufacturer — uniform"
+    },
+    {
+      "id": "c3",
+      "description": "volunteer — civilian"
+    }
+  ],
+  "story_beats": [],
+  "dialogue": [],
+  "visual_instructions": "Native Canvas, corrected rig, story-specific set and prop assets, no outcomes. Unapproved review.",
+  "approved": false
+}

@@ -1,0 +1,163 @@
+{
+  "episode_id": "PV_53_the_broadcast",
+  "brand": "perilvote",
+  "internal_title": "The Broadcast",
+  "source_number": 53,
+  "genre": "Realistic psychological thriller",
+  "narration": "You have evidence that could bring down your government.\nBut publishing it could get your sister killed.\nYou're an investigative journalist.\nYour source recorded officials illegally imprisoning political opponents.\nYour sister appears in the footage.\nShe's secretly helping prisoners communicate with their families.\nPublishing the original recording would prove everything.\nIt would also reveal her involvement.\nYou could conceal her identity, but the missing footage weakens the evidence.\nAn international organization offers to investigate privately.\nThat could take months, during which more prisoners might disappear.\nYour editor is waiting for permission to publish.",
+  "decision": {
+    "question": "WHAT WOULD YOU DO?",
+    "choices": [
+      "Publish the original evidence.",
+      "Conceal your sister's identity.",
+      "Request a confidential investigation."
+    ]
+  },
+  "duration": 41,
+  "characters": [
+    {
+      "id": "character_1",
+      "description": "journalist — charcoal jacket"
+    },
+    {
+      "id": "character_2",
+      "description": "sister — pale coat with distinctive collar"
+    },
+    {
+      "id": "character_3",
+      "description": "editor — dark shirt"
+    },
+    {
+      "id": "character_4",
+      "description": "officials — unidentifiable fictional uniforms"
+    },
+    {
+      "id": "character_5",
+      "description": "prisoners — silhouettes"
+    }
+  ],
+  "story_beats": [
+    {
+      "text": "You have evidence that could bring down your government.",
+      "description": "Reporter opens a protected video on editing monitor; timestamp and indistinct prison corridor visible.",
+      "environment": "newsroom",
+      "camera_brief": "Close-up",
+      "sound": [
+        {
+          "at": 0.15,
+          "cue": "relay"
+        }
+      ]
+    },
+    {
+      "text": "But publishing it could get your sister killed.",
+      "description": "Reporter freezes on sister's recognizable face and looks toward a family photograph.",
+      "environment": "newsroom",
+      "camera_brief": "Reaction close-up",
+      "sound": [
+        {
+          "at": 0.15,
+          "cue": "tick"
+        }
+      ]
+    },
+    {
+      "text": "You're an investigative journalist.",
+      "description": "Reveal editing suite, research folders, press badge and deadline clock; reporter turns to keyboard.",
+      "environment": "newsroom",
+      "camera_brief": "Wide establishing",
+      "sound": []
+    },
+    {
+      "text": "Your source recorded officials illegally imprisoning political opponents.",
+      "description": "Show fictional detention corridor, indistinct officials escorting prisoners through barred door; no explicit violence.",
+      "environment": "fictional_detention_recording",
+      "camera_brief": "In-world video insert",
+      "sound": [
+        {
+          "at": 0.15,
+          "cue": "metal"
+        }
+      ]
+    },
+    {
+      "text": "Your sister appears in the footage.",
+      "description": "Sister's distinctive collar and face enter recorded frame; freeze on her.",
+      "environment": "fictional_detention_recording",
+      "camera_brief": "Zoomed evidence insert",
+      "sound": []
+    },
+    {
+      "text": "She's secretly helping prisoners communicate with their families.",
+      "description": "Sister passes a folded letter to a prisoner through an opening; hand contact visible, no operational detail.",
+      "environment": "fictional_detention_recording",
+      "camera_brief": "Medium",
+      "sound": []
+    },
+    {
+      "text": "Publishing the original recording would prove everything.",
+      "description": "Reporter moves cursor over original clip; continuous context remains visible.",
+      "environment": "newsroom",
+      "camera_brief": "Over shoulder",
+      "sound": [
+        {
+          "at": 0.15,
+          "cue": "tick"
+        }
+      ]
+    },
+    {
+      "text": "It would also reveal her involvement.",
+      "description": "Original frame shows sister beside the prisoners; reporter's hand stops before publication.",
+      "environment": "newsroom",
+      "camera_brief": "Tight insert",
+      "sound": []
+    },
+    {
+      "text": "You could conceal her identity, but the missing footage weakens the evidence.",
+      "description": "Show original and redacted versions equally; obscured frames remove context; no actual upload.",
+      "environment": "newsroom",
+      "camera_brief": "Split editing preview",
+      "sound": [
+        {
+          "at": 0.15,
+          "cue": "relay"
+        }
+      ]
+    },
+    {
+      "text": "An international organization offers to investigate privately.",
+      "description": "A fictional neutral organization message offers confidential investigation; reporter reads it.",
+      "environment": "newsroom",
+      "camera_brief": "Phone insert",
+      "sound": [
+        {
+          "at": 0.15,
+          "cue": "tick"
+        }
+      ]
+    },
+    {
+      "text": "That could take months, during which more prisoners might disappear.",
+      "description": "Calendar pages and case folders indicate months of delay; no invented specific future victims or outcomes.",
+      "environment": "newsroom",
+      "camera_brief": "Slow push-in",
+      "sound": []
+    },
+    {
+      "text": "Your editor is waiting for permission to publish.",
+      "description": "Editor stands at desk, waiting; reporter's hand hovers over keyboard, then holds still.",
+      "environment": "newsroom",
+      "camera_brief": "Two-shot",
+      "sound": []
+    }
+  ],
+  "environment": "newsroom",
+  "required_environments": [
+    "newsroom",
+    "fictional_detention_recording"
+  ],
+  "visual_instructions": "Author original native Canvas sets, character rigs and assets for this exact story. Do not use relay-room fallback. Use corrected rig motion and socket contacts; obey hazard red palette, progressive reveals, 7-second equal voting card. Do not render until missing native sets are implemented.",
+  "preproduction_status": "blocked_missing_native_assets",
+  "approved": false
+}

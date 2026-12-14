@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "brand": "Perilvote",
+  "brand_slug": "perilvote",
+  "video_id": "PV_103_the_emergency_that_wasnt_real",
+  "story_id": "PV_103_the_emergency_that_wasnt_real",
+  "sequence": 103,
+  "source_number": 103,
+  "internal_title": "The Emergency That Wasn’t Real",
+  "language": "en",
+  "category": "interactive fiction",
+  "hook": "Your city survived a disaster that never happened.",
+  "summary": "Your city survived a disaster that never happened. Emergency services evacuated thousands after receiving a catastrophic earthquake warning. But you discover the warning was fabricated by the emergency director.",
+  "keywords": [
+    "The Emergency That Wasn’t Real",
+    "Emergency ethics",
+    "interactive dilemma"
+  ],
+  "part": 1,
+  "total_parts": 1,
+  "approved": false,
+  "ai_generated": true,
+  "commercial_content": false,
+  "id_status": "provisional_source_number_not_reconciled",
+  "status": "unapproved_preflight",
+  "decision": {
+    "question": "WHAT WOULD YOU DO?",
+    "choices": [
+      "Expose the fabricated emergency.",
+      "Conceal it. Implement the reforms.",
+      "Request a confidential investigation."
+    ]
+  },
+  "show_outcome": false,
+  "hashtags": [
+    "#Perilvote",
+    "#InteractiveStory",
+    "#MoralDilemma",
+    "#EthicalChoice"
+  ],
+  "instagram": {
+    "caption": "Your city survived a disaster that never happened. Who would you protect? Vote A, B or C and explain why.",
+    "hashtags": [
+      "#Perilvote",
+      "#InteractiveStory",
+      "#MoralDilemma",
+      "#EthicalChoice"
+    ],
+    "pinned_comment": "A, B or C — which cost could you live with?",
+    "cover_text": "THE EMERGENCY THAT WASN’T REAL"
+  },
+  "tiktok": {
+    "caption": "Your city survived a disaster that never happened. Your decision: A, B or C?",
+    "hashtags": [
+      "#Perilvote",
+      "#InteractiveStory",
+      "#MoralDilemma",
+      "#EthicalChoice"
+    ],
+    "pinned_comment": "Explain your choice.",
+    "cover_text": "THE EMERGENCY THAT WASN’T REAL"
+  },
+  "youtube": {
+    "title": "The Emergency That Wasn’t Real — What Would You Do?",
+    "description": "Your city survived a disaster that never happened. Emergency services evacuated thousands after receiving a catastrophic earthquake warning. But you discover the warning was fabricated by the emergency director.\n\nAn original fictional interactive dilemma. Choose A, B or C and explain your decision.\n#Perilvote #InteractiveStory #MoralDilemma #EthicalChoice",
+    "hashtags": [
+      "#Perilvote",
+      "#InteractiveStory",
+      "#MoralDilemma",
+      "#EthicalChoice"
+    ],
+    "search_tags": [
+      "The Emergency That Wasn’t Real",
+      "Perilvote",
+      "Emergency ethics"
+    ],
+    "pinned_comment": "Which option would you choose?",
+    "category": "Entertainment"
+  },
+  "instagram_caption": "Your city survived a disaster that never happened. Who would you protect? Vote A, B or C and explain why.",
+  "tiktok_caption": "Your city survived a disaster that never happened. Your decision: A, B or C?",
+  "youtube_title": "The Emergency That Wasn’t Real — What Would You Do?",
+  "youtube_description": "Your city survived a disaster that never happened. Emergency services evacuated thousands after receiving a catastrophic earthquake warning. But you discover the warning was fabricated by the emergency director.\n\nAn original fictional interactive dilemma. Choose A, B or C and explain your decision.\n#Perilvote #InteractiveStory #MoralDilemma #EthicalChoice"
+}

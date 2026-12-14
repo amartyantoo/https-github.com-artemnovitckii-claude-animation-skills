@@ -1,0 +1,38 @@
+{
+  "PV_61_the_town_that_was_never_real": {
+    "preflight_run": 48029846048,
+    "input_digest": "09a28e50159a58084244467a2f89aad9caa49fbe3fb5c7662763065fdee0b838",
+    "visual_preflight": "pass",
+    "critical_defects": [],
+    "review_scope": "Actual corrected contact sheets examined, two sampled times per shot; candidate review render, not benchmark approval.",
+    "limitations": "Sleeping child and overhead camera now visible; standing duplicate removed. Representative acting and stylized assets remain simplified.",
+    "approved": false
+  },
+  "PV_62_the_city_that_cannot_open_its_gates": {
+    "preflight_run": 48029846048,
+    "input_digest": "29cb1df6903d4d18a872516631b70fe282f57f5fd7a3e8db6316cab152073987",
+    "visual_preflight": "pass",
+    "critical_defects": [],
+    "review_scope": "Actual corrected contact sheets examined, two sampled times per shot; candidate review render, not benchmark approval.",
+    "limitations": "Injured child resting in ward; separated two adults. Representative acting and stylized assets remain simplified.",
+    "approved": false
+  },
+  "PV_63_your_brother_s_wedding": {
+    "preflight_run": 48029846048,
+    "input_digest": "91135a9cfff2e0f9546a425075e726fe7f0837da5d56f2fc1b161ed789973525",
+    "visual_preflight": "pass",
+    "critical_defects": [],
+    "review_scope": "Actual corrected contact sheets examined, two sampled times per shot; candidate review render, not benchmark approval.",
+    "limitations": "Medieval castle square replaces modern skyline; three actors separated. Representative acting and stylized assets remain simplified.",
+    "approved": false
+  },
+  "PV_69_the_hospital_of_shared_pain": {
+    "preflight_run": 48029846048,
+    "input_digest": "f1950c811ee1d60ae4021aa96dc9a1818eafb29cd9bf1c5ebf4fa3f1d94b6163",
+    "visual_preflight": "pass",
+    "critical_defects": [],
+    "review_scope": "Actual corrected contact sheets examined, two sampled times per shot; candidate review render, not benchmark approval.",
+    "limitations": "Bedside duplicate removed; child resting in actual bed; device inserts remain simplified. Representative acting and stylized assets remain simplified.",
+    "approved": false
+  }
+}

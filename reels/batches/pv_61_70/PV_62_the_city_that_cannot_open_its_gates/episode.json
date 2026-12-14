@@ -1,0 +1,38 @@
+{
+  "episode_id": "PV_62_the_city_that_cannot_open_its_gates",
+  "brand": "perilvote",
+  "internal_title": "The City That Cannot Open Its Gates",
+  "source_number": 62,
+  "genre": "Dark fantasy · Protection versus freedom",
+  "narration": "Your city's walls won't let your injured daughter leave.\nAn ancient enchantment prevents anyone from crossing whenever monsters surround the city.\nNormally, that's what keeps everyone alive.\nBut your daughter needs surgery across the valley.\nThe city's healer cannot save her.\nYou discover that the enchantment can be temporarily lifted at one gate.\nUnfortunately, every creature nearby would sense the opening.\nDestroying the enchantment would let everyone evacuate but leave the city defenseless.\nYour final option is bringing the surgeon through the underground aqueduct, which the creatures also inhabit.\nYour daughter's condition is worsening.",
+  "decision": {
+    "question": "WHAT WOULD YOU DO?",
+    "choices": [
+      "Temporarily open the gate.",
+      "Break the city's enchantment.",
+      "Bring the surgeon underground."
+    ]
+  },
+  "characters": [
+    {
+      "id": "c0",
+      "description": "parent — civilian coat"
+    },
+    {
+      "id": "c1",
+      "description": "daughter — child pale cloak"
+    },
+    {
+      "id": "c2",
+      "description": "healer — pale robe"
+    },
+    {
+      "id": "c3",
+      "description": "surgeon — doctor"
+    }
+  ],
+  "story_beats": [],
+  "dialogue": [],
+  "visual_instructions": "Native Canvas, corrected rig, story-specific set and prop assets, no outcomes. Unapproved review.",
+  "approved": false
+}

@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "brand": "Perilvote",
+  "brand_slug": "perilvote",
+  "video_id": "PV_110_the_parade_of_the_forgotten",
+  "story_id": "PV_110_the_parade_of_the_forgotten",
+  "sequence": 110,
+  "source_number": 110,
+  "internal_title": "The Parade of the Forgotten",
+  "language": "en",
+  "category": "interactive fiction",
+  "hook": "Once every hundred years, forgotten people return to your city for one night.",
+  "summary": "Once every hundred years, forgotten people return to your city for one night. Nobody recognizes them. You discover that they disappear permanently unless someone publicly tells their true story.",
+  "keywords": [
+    "The Parade of the Forgotten",
+    "Supernatural memory",
+    "interactive dilemma"
+  ],
+  "part": 1,
+  "total_parts": 1,
+  "approved": false,
+  "ai_generated": true,
+  "commercial_content": false,
+  "id_status": "provisional_source_number_not_reconciled",
+  "status": "unapproved_preflight",
+  "decision": {
+    "question": "WHAT WOULD YOU DO?",
+    "choices": [
+      "Broadcast every person’s true story.",
+      "Recognize the unjustly forgotten.",
+      "Let residents choose whom to remember."
+    ]
+  },
+  "show_outcome": false,
+  "hashtags": [
+    "#Perilvote",
+    "#InteractiveStory",
+    "#MoralDilemma",
+    "#DarkFantasy"
+  ],
+  "instagram": {
+    "caption": "Once every hundred years, forgotten people return to your city for one night. Which responsibility comes first? Vote A, B or C and explain why.",
+    "hashtags": [
+      "#Perilvote",
+      "#InteractiveStory",
+      "#MoralDilemma",
+      "#DarkFantasy"
+    ],
+    "pinned_comment": "A, B or C — which cost could you live with?",
+    "cover_text": "THE PARADE OF THE FORGOTTEN"
+  },
+  "tiktok": {
+    "caption": "Once every hundred years, forgotten people return to your city for one night. Your decision: A, B or C?",
+    "hashtags": [
+      "#Perilvote",
+      "#InteractiveStory",
+      "#MoralDilemma",
+      "#DarkFantasy"
+    ],
+    "pinned_comment": "Explain your choice.",
+    "cover_text": "THE PARADE OF THE FORGOTTEN"
+  },
+  "youtube": {
+    "title": "The Parade of the Forgotten — What Would You Do?",
+    "description": "Once every hundred years, forgotten people return to your city for one night. Nobody recognizes them. You discover that they disappear permanently unless someone publicly tells their true story.\n\nAn original fictional interactive dilemma. Choose A, B or C and explain your decision.\n#Perilvote #InteractiveStory #MoralDilemma #DarkFantasy",
+    "hashtags": [
+      "#Perilvote",
+      "#InteractiveStory",
+      "#MoralDilemma",
+      "#DarkFantasy"
+    ],
+    "search_tags": [
+      "The Parade of the Forgotten",
+      "Perilvote",
+      "Supernatural memory"
+    ],
+    "pinned_comment": "Which option would you choose?",
+    "category": "Entertainment"
+  },
+  "instagram_caption": "Once every hundred years, forgotten people return to your city for one night. Which responsibility comes first? Vote A, B or C and explain why.",
+  "tiktok_caption": "Once every hundred years, forgotten people return to your city for one night. Your decision: A, B or C?",
+  "youtube_title": "The Parade of the Forgotten — What Would You Do?",
+  "youtube_description": "Once every hundred years, forgotten people return to your city for one night. Nobody recognizes them. You discover that they disappear permanently unless someone publicly tells their true story.\n\nAn original fictional interactive dilemma. Choose A, B or C and explain your decision.\n#Perilvote #InteractiveStory #MoralDilemma #DarkFantasy"
+}

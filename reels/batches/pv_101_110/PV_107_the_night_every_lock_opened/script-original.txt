@@ -1,0 +1,29 @@
+107. The Night Every Lock Opened
+
+Every lock in your city opens at midnight.
+
+Bank vaults.
+
+Prison doors.
+
+Even your own front door.
+
+An ancient locksmith reveals that a broken enchantment connects every mechanical lock in the city.
+
+His master key can restore them.
+
+But it would also give its owner permanent control over every connected door.
+
+The mayor demands the key.
+
+Destroying it would end the connection, but thousands of locks would need replacing.
+
+You could restore everything under shared control, although future disagreements could prevent emergency access.
+
+Midnight is approaching again.
+
+WHAT WOULD YOU DO?
+
+A — Give the mayor the master key.
+B — Destroy the magical connection.
+C — Establish shared control of the key.
