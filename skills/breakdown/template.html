@@ -252,7 +252,7 @@ renderAt(3.4);
   const order = ys.map((y, i) => [y, i]).sort((a, b) => a[0] - b[0]);
   let prev = -1e9; const GAP = 150; const out = [];
   order.forEach(([y, i]) => { const yy = Math.max(y, prev + GAP); out[i] = yy; prev = yy; });
-  const over = Math.max(0, prev - 1440); LY = out.map(y => Math.max(400, y - over));
+  const over = Math.max(0, prev - 1360); LY = out.map(y => Math.max(400, y - over));
   order.forEach(([y, i], k) => { labEls[i].querySelector('.n').textContent = String(k + 1).padStart(2, '0'); });
 }
 window.addEventListener('hf-seek', (e) => renderAt(e.detail.time));
